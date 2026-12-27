@@ -20,6 +20,13 @@ async function checkFiles() {
     const {path, url} = targets.pop()
     try {
       const expected = await readFile(path)
+      if (path.endsWith('.html')) {
+        if (expected.length > 65536) throw new Error('Move large inline assets out of the preview HTML')
+        const head = expected.subarray(0,4096).toString()
+        for (const tag of ['property="og:image"', 'name="twitter:image"', 'name="twitter:card" content="summary_large_image"']) {
+          if (!head.includes(tag)) throw new Error('Missing link preview tag ' + tag)
+        }
+      }
       const response = await fetch(url, {signal:AbortSignal.timeout(25000)})
       if (!response.ok) throw new Error('HTTP ' + response.status)
       if (!Buffer.from(await response.arrayBuffer()).equals(expected)) throw new Error('response differs from checkout')
