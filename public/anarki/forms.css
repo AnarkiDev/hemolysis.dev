@@ -1,0 +1,116 @@
+/* Scope the palette to a form or its enclosing region. */
+.a-form-black{color-scheme:dark;background:var(--color-canvas);color:var(--color-text)}
+.a-form-white,.a-form-red{
+ color-scheme:light;
+ background:var(--form-background);color:var(--color-ink);
+ --color-line:color-mix(in srgb,var(--color-ink) 18%,var(--form-background));
+ --color-raised:var(--color-fill);
+ --color-control:color-mix(in srgb,var(--color-ink) 55%,var(--form-background));
+ --color-muted:color-mix(in srgb,var(--color-ink) 72%,var(--form-background));
+}
+.a-form-white{
+ --form-background:var(--color-text);
+ --color-fill:color-mix(in srgb,var(--color-ink) 7%,var(--form-background));
+ --color-hover:color-mix(in srgb,var(--color-ink) 12%,var(--form-background));
+}
+.a-form-red{
+ --form-background:var(--color-signal);
+ --color-fill:color-mix(in srgb,var(--color-text) 22%,var(--form-background));
+ --color-hover:color-mix(in srgb,var(--color-text) 34%,var(--form-background));
+ --color-muted:var(--color-ink);
+}
+:is(.a-form-white,.a-form-red) :focus-visible{outline-color:var(--color-ink)}
+:is(.a-form-white,.a-form-red) .a-field input{caret-color:var(--color-ink)}
+:is(.a-form-white,.a-form-red) .a-select option{background:var(--form-background);color:var(--color-ink)}
+:is(.a-form-white,.a-form-red) .a-button.ghost:hover{color:var(--color-ink);background:var(--color-hover)}
+:is(.a-form-white,.a-form-red) .a-details summary:hover::after{color:var(--color-ink)}
+.a-form-white .a-button.primary:hover{background:var(--color-ink);color:var(--color-text)}
+.a-form-red .a-button.primary,.a-form-red .a-choice :checked{background:var(--color-ink);color:var(--color-text)}
+.a-form-red .a-button.primary:enabled:hover{background:var(--color-text);color:var(--color-ink)}
+.a-form-red .a-choice input:not([role=switch]):checked::before{border-color:var(--color-signal)}
+.a-form-red .a-choice [role=switch]:checked::before{background:var(--color-signal)}
+.a-form-red .a-choice input:not(:checked){background:var(--color-hover)}
+.a-form-red .a-choice:hover input:enabled:not(:checked){background:var(--color-text)}
+:is(.a-form-white,.a-form-red) .a-modal{background:var(--form-background);color:var(--color-ink)}
+
+/* Shared component surfaces. Leave the global palette intact for artwork. */
+:is(.a-form-white,.a-form-red){
+ --color-surface:var(--color-fill);
+ --surface-accent:var(--color-ink);
+ --surface-on-accent:var(--form-background);
+}
+:is(.a-form-white,.a-form-red) .a-card{color:inherit;border-color:transparent}
+:is(.a-form-white,.a-form-red) .a-tabs button[aria-pressed=true],
+:is(.a-form-white,.a-form-red) .a-segments button[aria-pressed=true]{
+ background:var(--surface-accent);color:var(--surface-on-accent)
+}
+:is(.a-form-white,.a-form-red) :is(.a-tabs,.a-segments) button:not([aria-pressed=true]):hover{
+ color:var(--color-ink);background:var(--color-hover)
+}
+:is(.a-form-white,.a-form-red) .a-modal .secondary:hover{background:var(--color-ink);color:var(--form-background)}
+.a-form-red .a-volume input{
+ --rail:linear-gradient(to right,var(--color-ink) var(--progress,0%),var(--color-hover) var(--progress,0%))
+}
+.a-form-red .a-volume input::-webkit-slider-thumb{background:var(--color-ink)}
+.a-form-red .a-volume input::-moz-range-thumb{background:var(--color-ink)}
+.a-form-white .a-volume input{--rail:linear-gradient(to right,var(--color-signal) var(--progress,0%),var(--color-line) var(--progress,0%))}
+.a-form-red .a-choice:hover input:checked{background:var(--color-ink)}
+.a-form-red .a-field input::placeholder{opacity:.76}
+
+/* Wide compositions retain their own signal panels, artwork and plot canvases. */
+.a-page:is(.a-form-red,.a-form-white){background:var(--form-background);color:var(--color-ink)}
+:is(.a-form-white,.a-form-red) :is(.metrics strong,nav [aria-current]){color:var(--color-ink)}
+:is(.a-form-white,.a-form-red) a.a-button:is(.secondary,.ghost):hover{color:var(--color-ink)}
+.a-form-white a.a-button.primary:hover{background:var(--color-ink);color:var(--color-text)}
+.a-form-red a.a-button.primary:hover{background:var(--color-text);color:var(--color-ink)}
+.a-form-red :is(.wordmark svg,.studio span,.kicker,.orbit,.a-display span,.analytics output,.run[data-state=Failed] i,.jump[aria-pressed=true],.endpoint b,.toc a:hover,a:hover){color:var(--color-ink)}
+.a-form-red :is(.pads button[aria-pressed=true],.reading,.duration i,.service i.outage){background:var(--color-ink)}
+.a-form-red .kicker::before{background:currentColor}
+.a-form-red .tracks progress::-webkit-progress-value{background:var(--color-ink)}
+.a-form-red .tracks progress::-moz-progress-bar{background:var(--color-ink)}
+.a-form-white .service i:not(.outage),.a-form-white .duration{background:var(--color-line)}
+.a-form-white .pads button:is(:hover,.playing){background:var(--color-ink)}
+:is(.a-form-white,.a-form-red) :is(#plot,#stage,#charts.large,.terrain canvas,.launch canvas,.globehero canvas){
+ background:var(--color-canvas);color:var(--color-text)
+}
+:is(.a-form-white,.a-form-red):is(.industry,.hg){
+ --g:var(--color-muted);--w:var(--color-ink)
+}
+.a-form-red :is(.x:not(.hot),#charts:not(.large),.intro,footer){--r:var(--color-ink)}
+.a-form-red .x:not(.hot) button[aria-pressed=true]{font-weight:800}
+:is(.a-form-red,.a-form-white) #charts.large{
+ --w:var(--color-text);--g:var(--color-text);--r:var(--color-signal)
+}
+:is(.a-form-red,.a-form-white) #charts.large :focus-visible{outline-color:var(--color-signal)}
+:is(.a-form-red,.a-form-white) #performance p{color:var(--color-ink)}
+:is(.a-form-red,.a-form-white) .x:not(.hot) svg.art path[stroke="#ffffff"]{stroke:var(--color-ink)}
+:is(.a-form-red,.a-form-white) .x:not(.hot) svg.art path[fill="#0c0c0c"]{fill:var(--form-background)}
+.a-form-red .x:not(.hot) svg.art path[stroke="#ff3d1f"]{stroke:var(--color-text)}
+.a-form-red .x:not(.hot) svg.art path[fill="#ff3d1f"]{fill:var(--color-ink)}
+:is(.a-form-red,.a-form-white) .x:not(.hot) svg.art path[fill="#ffffff"]{fill:var(--color-text)}
+.a-form-white #solar_path svg circle{fill:var(--color-ink)}
+.a-form-red #circuit_map svg circle[fill="#ff3d1f"]{fill:var(--color-hover)}
+.a-form-red .x:not(.hot) svg.art path[stroke="#ffffff"][fill="#ffffff"]{stroke:var(--color-ink)}
+
+/* When a colored section is itself the specimen, compare the section fill too. */
+.a-form-white{--surface-fg:var(--color-ink);--surface-bg:var(--color-text)}
+.a-form-black{--surface-fg:var(--color-text);--surface-bg:var(--color-canvas)}
+:is(.a-form-black,.a-form-white) .specimen :is(.signal,.poster,.poster .between>*,.x.hot,#benchmarks,.workspace-art,.workspace-art span,.workspace-art small,.quote){
+ color:var(--surface-fg);background-color:var(--surface-bg);
+ --k:var(--surface-fg);--r:var(--surface-bg)
+}
+:is(.a-form-black,.a-form-white) .specimen .poster{--color-ink:var(--surface-fg)}
+.a-form-black .specimen :is(.trace,.x.hot,#benchmarks) :focus-visible{outline-color:var(--color-signal)}
+.a-form-black .specimen :is(.hot .ledger>div,#configuration,.method){border-color:var(--color-line)}
+.a-form-black .specimen :is(.hot,.pick) button:not([aria-pressed=true]):hover{background:var(--color-raised)}
+.a-form-black .specimen #benchmarks .track{background:var(--color-fill)}
+.a-form-black .specimen #benchmarks .track:not(.primary) div{background:var(--color-muted)}
+.a-form-black .specimen .hot svg [stroke="#0c0c0c"]{stroke:var(--color-text)}
+.a-form-black .specimen .hot svg [fill="#0c0c0c"]{fill:var(--color-text)}
+.a-form-black .specimen .hot svg [stroke="#ff3d1f"]{stroke:var(--color-canvas)}
+.a-form-black .specimen .hot [type=range]{background:linear-gradient(to right,var(--color-text) var(--fill),var(--color-fill) var(--fill)) center/100% 5px no-repeat}
+.a-form-red .specimen .hot .entry input{color:var(--color-ink)}
+.a-form-white .specimen .hot .entry input{color:var(--color-ink)}
+.a-form-white .a-select-menu{background:var(--color-text);--color-hover:var(--color-fill)}
+.a-form-red .a-select-menu{background:color-mix(in srgb,var(--color-text) 24%,var(--color-signal))}
+.a-form-red .a-select-menu [aria-selected=true]::after{border-color:var(--color-ink)}

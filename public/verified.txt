@@ -1,0 +1,79 @@
+78 channels, failures 0
+323 transform boundary checks passed
+512 CMF/MFI boundary checks passed
+No events: []
+Checked 4252432 outputs over 61 channels
+225 TA-Lib channel comparisons, 921600 points, 0 mismatches
+p=14: 131/131 channels passed over 4096 bars
+p=7: 131/131 channels passed over 4096 bars
+p=23: 131/131 channels passed over 4096 bars
+100 channels 409600 points 0 mismatches
+14 173 / 173 Wickra profile checks over 171 channels and 4096 bars
+7 173 / 173 Wickra profile checks over 171 channels and 4096 bars
+23 173 / 173 Wickra profile checks over 171 channels and 4096 bars
+86 / 86 Wickra pivot channels passed over 4096 bars
+22 channels 4096 rows 0 failures
+Exercised 249 channels
+wick 45 of 45 matching
+pandas 88 of 88 matching
+quant 39 of 39 matching
+30 catalog entries, 36 Wickra comparisons, 147456 points, 0 mismatches
+wick 57 of 57 reference channels exercised
+quant 11 of 11 reference channels exercised
+pandas 25 of 25 reference channels exercised
+Exercised 189 channels
+wick 66 of 66 matching
+candleVariants 62 of 62 matching
+14 58 / 58 Wickra band checks over 58 channels and 4096 bars
+7 58 / 58 Wickra band checks over 58 channels and 4096 bars
+23 58 / 58 Wickra band checks over 58 channels and 4096 bars
+14 17 / 17 Trailing stop checks over 17 channels and 4096 bars
+7 17 / 17 Trailing stop checks over 17 channels and 4096 bars
+23 17 / 17 Trailing stop checks over 17 channels and 4096 bars
+25 channels 4096 rows 0 failures
+11 / 11 Pandas TA Classic momentum channels matched over 512 bars
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+21 / 21 secondary checks matched, including 6 derived lines
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+23 channels, 94208 observations, 0 mismatches
+wick 362 326
+quant 394 272
+pandas 443 340
+Counter({'match': 938, 'different': 261}) 135 IDs with a difference
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+28 QuanTAlib oscillator comparisons
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+QuanTAlib channel tests 93 failed 0
+13 channels 4096 rows 0 failures
+17 QuanTAlib pivot comparisons
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+Risk, statistics, signal and loss tests 164 failed 0
+{ n: 1, p: 14, flat: false, count: 1701 }
+{ n: 19, p: 2, flat: false, count: 1701 }
+{ n: 128, p: 14, flat: true, count: 1701 }
+{ n: 512, p: 512, flat: false, count: 1701 }
+{ n: 1024, p: 23, flat: false, count: 1701 }
+Scalar compatibility passed for all 795 studies
+{
+  "indicators": 795,
+  "all_channels_matched": 795,
+  "any_channel_matched": 795,
+  "any_difference": 0,
+  "no_verified_channels": 0,
+  "channels": 1701,
+  "channel_status": {
+    "matched": 1701,
+    "mixed": 0,
+    "different": 0,
+    "unverified": 0
+  },
+  "derived_only": 10,
+  "bar_comparisons": 13117712,
+  "tests": 2968,
+  "test_status": {
+    "matched": 2968,
+    "different": 0,
+    "no_observations": 0
+  },
+  "unmapped": []
+}

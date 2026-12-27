@@ -1,0 +1,42 @@
+/* Composition only. Field surfaces, type, menus and focus come from ui.css and forms.css. */
+[data-blood-studies]{container-type:inline-size}
+.study-fields{
+ display:grid;align-items:end;gap:var(--space-4);
+ grid-template-columns:auto minmax(9em,1fr) minmax(0,2fr) minmax(0,1.4fr) 6em auto;
+ padding-block:var(--space-3)
+}
+.study-fields:has([data-field=scale]:not([hidden])){grid-template-columns:auto minmax(8em,1fr) minmax(0,2fr) minmax(0,1.4fr) 6em auto 11em}
+.study-fields .a-field{width:100%}
+.study-fields .a-field[hidden]{display:none}
+.study-fields :is(.a-choice,.a-button){min-height:48px}
+.study-fields .a-choice{white-space:nowrap}
+.study-fields .a-select-trigger:hover{color:inherit}
+.study-fields .a-select-menu{white-space:normal}
+.workspace .toolbar>.a-field{width:8em}
+.workspace .group>.a-field{width:12em}
+.workspace .toolbar .a-field{max-width:100%}
+.workspace .toolbar>.a-field,.workspace .group>.a-field,.workspace .toolbar .a-select-menu:not(.pop *){color:var(--color-text)}
+.workspace .toolbar,.workspace .toolbar .group{align-items:flex-end}
+.workspace .toolbar .a-select-trigger{white-space:nowrap}
+@container(max-width:1110px){
+ .study-fields,.study-fields:has([data-field=scale]:not([hidden])){
+  grid-template-columns:auto minmax(8em,1fr) minmax(0,1.8fr) minmax(0,1.5fr) 6em;
+  gap:var(--space-3)
+ }
+ .study-fields .a-choice{grid-column:span 2}
+}
+@container(max-width:705px){
+ .study-fields,.study-fields:has([data-field=scale]:not([hidden])){
+  grid-template-columns:minmax(0,1fr) 6em
+ }
+ .study-fields [data-field=study]{grid-column:1/-1}
+ .study-fields>.a-button{grid-column:2;grid-row:1}
+ .study-fields .a-choice{grid-column:1}
+ .study-fields [data-field=scale]{grid-column:1/-1}
+}
+.workspace .study-settings{width:100%}
+.workspace .study-settings summary{display:none;padding-block:var(--space-2)}
+.study-settings summary span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:760px){
+ .workspace .study-settings summary{display:flex}
+}

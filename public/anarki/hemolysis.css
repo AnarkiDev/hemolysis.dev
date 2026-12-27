@@ -1,0 +1,151 @@
+/* Anarki 0.5.0 draft · Technical indicator explorer */
+:root{--rule:var(--shape-line) solid var(--color-line)}
+.hg header .brand{display:flex;align-items:center}
+.hg .intro p{font:var(--type-section);font-size:clamp(21px,2.1vw,42px);letter-spacing:-.03em}
+.hg .intro a.primary:hover{background:var(--color-text);color:var(--color-ink)}
+#frame{position:relative}
+#market{position:absolute;inset:0}
+#market:focus-visible{outline-offset:calc(-1 * var(--shape-focus))}
+#charts.large{overflow:auto}
+.large #frame{display:flex;flex-direction:column;flex:1}
+.large #plot{min-height:180px}
+#charts .caption{font:var(--type-compact)}
+/* Overlay projection reads the lower canvas dimensions even when collapsed.
+   Keep the canvas measurable without taking space or exposing controls. */
+#studies[aria-hidden=true]{position:absolute;inset:auto 0 0;height:0;overflow:clip;visibility:hidden;pointer-events:none}
+#studies[aria-hidden=false]{margin-top:var(--space-3);border-top:var(--rule)}
+#studyJump[aria-expanded=true] svg{transform:rotate(180deg)}
+[data-blood-studies]{font:var(--type-label)!important}
+[data-blood-studies] [role=separator]{background:linear-gradient(var(--color-control),var(--color-control)) center/var(--space-12) var(--shape-focus) no-repeat!important}
+[data-blood-studies] aside{font:var(--type-label)!important;font-weight:450!important;padding:var(--space-3)!important;border:0!important;border-radius:var(--shape-small)}
+[data-blood-studies] output{font:var(--type-compact)!important;font-variant-numeric:tabular-nums!important;line-height:1.55!important;white-space:normal!important;padding:var(--space-2) 0!important;overflow:visible!important}
+[data-blood-studies] output span{display:inline-block;margin-right:var(--space-4);overflow-wrap:anywhere;max-width:100%}
+[data-blood-studies] output span::before{content:'';display:inline-block;vertical-align:middle;border-top:var(--shape-focus) solid;width:var(--space-4);margin-right:var(--space-2)}
+[data-blood-studies] output [data-stroke=dashed]::before{border-top-style:dashed}
+[data-blood-studies] output [data-stroke=dotted]::before{border-top-style:dotted}
+#benchmarks{overflow:clip;--color-line:color-mix(in srgb,var(--color-ink) 24%,var(--color-signal))}
+#benchmarks #tabs [aria-selected=true]{background:var(--color-ink);color:var(--color-signal)}
+#benchmarks #tabs button:hover:not([aria-selected=true]){background:var(--color-fill)}
+#comparison{font-weight:500}
+#configuration,#local,#benchmarks .method{border-color:var(--color-line)}
+#cards{font-variant-numeric:tabular-nums}
+#cards .metric strong{font-size:min(10vw,1.25em + 7vw);max-width:100%;line-height:1.08;overflow-wrap:anywhere}
+#cards .metric strong.wide{font-size:6.8vw}
+#cards .track{background:var(--color-line)}
+#cards .track:not(.primary) div{background:var(--color-ink);opacity:.54}
+#cards .track.primary div{background:var(--color-ink)}
+#duel p{font:var(--type-compact)}
+#duel .metrics:not(:first-child){border-top:var(--rule);padding-top:var(--space-8)}
+#local{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-5);margin-top:var(--space-8);padding-top:var(--space-6);border-top:var(--rule)}
+#latency{flex:1 1 60%;font:var(--type-compact)}
+#latency b{font:var(--type-section);letter-spacing:-.03em}
+#liveResult{font:var(--type-label)}
+#liveResult:empty{display:none}
+#results,#benchRows{overflow:auto;margin-block:var(--space-6)}
+table{font:var(--type-compact);width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:var(--space-4) var(--space-4) var(--space-4) 0;border-bottom:var(--rule);text-align:right}
+td:first-child,th:first-child{text-align:left}
+#engine th{color:var(--color-muted);font-weight:500}
+#engine details{padding-block:var(--space-5);border-top:var(--rule);margin:0;width:100%}
+#engine details summary{padding:0;font:var(--type-body);font-weight:550}
+#engine details p{font:var(--type-compact);padding:0}
+#engine details button{min-height:var(--space-6)}
+#engine details a{text-decoration:none}
+#engine #scope{font:var(--type-compact);margin-bottom:var(--space-8)}
+#links,footer nav{display:flex;flex-wrap:wrap;gap:var(--space-5);font:var(--type-label)}
+#links{margin-top:var(--space-6);color:var(--color-muted)}
+footer{gap:var(--space-4);flex-wrap:wrap}
+footer .brand{font:var(--type-title)}
+footer nav{color:var(--color-muted)}
+@media(max-width:850px){
+ #cards .metric strong{font-size:15vw}
+ #cards .metric strong.wide{font-size:12vw}
+ #cards .metrics{grid-template-columns:1fr;gap:var(--space-6)}
+ #choose-study{max-width:100%}
+}
+@media(max-width:720px){
+ .hg .intro p{font-size:clamp(17px,4.4vw,25px)}
+ .time{display:none}
+ #ranges{gap:var(--space-3)}
+ #charts.large{padding-block:var(--space-2)}
+ [data-blood-studies] output{max-height:6.4em;overflow:auto!important}
+ #engine{padding-block:var(--space-12)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(forced-colors:active){.a-page :focus-visible{outline-color:Highlight!important}}
+.bench-header,.bench-study{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.bench-study{justify-content:flex-start;align-items:flex-end}
+.bench-study .a-field{width:min(100%,32em)}
+#benchmarks .a-select-trigger:hover,#benchmarks .a-button:hover{color:inherit}
+#benchmarks .a-button.primary:hover{color:var(--color-ink)}
+#benchmarks #choose-study{min-height:48px;color:var(--color-ink);background:none}
+#benchmarks #choose-study:hover{background:var(--color-hover)}
+#benchmarks #configuration{margin-top:var(--space-6)}
+#benchmarks #tabs{margin-bottom:var(--space-4)}
+#replay[hidden]{display:none}
+@media(max-width:600px){
+ .bench-header,.bench-study{gap:var(--space-2)}
+ #benchmarks #bench-heading{font-size:clamp(29px,8.5vw,46px)}
+ #replay{padding-inline:var(--space-2)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero h1 span{animation:slice-in var(--motion-slow) var(--motion-ease) backwards}
+ .hero h1 span+span{animation-name:slice-up}
+ @keyframes slice-in{from{translate:-6% 3%;color:var(--color-signal)}}
+ @keyframes slice-up{from{translate:6% -3%}}
+}
+
+/* Live demonstration, with the kit's performance disclosure and switch. */
+.indicator-header{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name actions" "timing status";
+ align-items:center;column-gap:var(--space-5);position:relative;padding-bottom:var(--space-2)
+}
+#charts .indicator-header h2{grid-area:name;min-width:0;margin:0;font:var(--type-section);letter-spacing:-.03em}
+#studyJump{max-width:100%;text-align:left;letter-spacing:inherit}
+#active-study{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#studyJump svg{color:var(--color-signal);flex:none}
+#charts .controls{grid-area:actions;position:static;font:var(--type-label);white-space:nowrap}
+#charts .feed-info{grid-area:status;justify-self:end;display:flex;align-items:center;gap:var(--space-4);font:var(--type-compact)}
+#position{color:var(--color-muted);font-variant-numeric:tabular-nums}
+#feed-empty{grid-area:timing;font:var(--type-compact);color:var(--color-muted);min-height:44px;align-content:center}
+#charts #performance{grid-area:timing;justify-self:start;margin:0}
+#charts #performance p{left:0;right:auto}
+#charts .controls .a-choice{gap:var(--space-2)}
+#play-market{min-width:6em;color:var(--color-text)}
+#advance-study{color:var(--color-muted)}
+#advance-study:hover{color:var(--color-text)}
+#feed-state{display:flex;align-items:center;gap:var(--space-2);white-space:nowrap;color:var(--color-muted)}
+#feed-state::before{content:'';width:var(--space-2);height:var(--space-2);background:currentColor;border-radius:var(--shape-pill)}
+#feed-state[data-running]{color:var(--color-signal)}
+#rotation-track{position:absolute;inset:auto 0 0;height:var(--shape-line);background:var(--color-line)}
+#rotation-track i{display:block;height:100%;background:var(--color-signal);transform:scaleX(0);transform-origin:left}
+#performance summary b{display:inline-block;min-width:5.3em;text-align:right;font-weight:600}
+#performance p{z-index:15}
+#performance p b{color:var(--color-text)}
+#bar-count{font-variant-numeric:tabular-nums}
+@media(max-width:980px){
+ #charts .controls{gap:var(--space-3)}
+ #charts .indicator-header h2{font:var(--type-title)}
+}
+@media(max-width:720px){
+ #charts .feed-info{flex-direction:column-reverse;align-items:end;gap:var(--space-1);white-space:nowrap}
+ .indicator-header{grid-template-areas:"name status" "timing timing" "actions actions";column-gap:var(--space-2)}
+ #charts #active-study{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+ #charts #studyJump{min-height:var(--space-12);gap:var(--space-1)}
+ #charts #studyJump svg{width:var(--space-4)}
+ #charts .controls{justify-content:space-between;gap:var(--space-2)}
+ #charts .controls button{font:var(--type-label)}
+ #charts #plot{margin-top:var(--space-3)}
+ #charts #performance{width:100%}
+ #charts #performance summary{justify-content:space-between;gap:var(--space-1)}
+ #charts #performance summary span+span{border:none;padding:0}
+ #charts #performance summary b{min-width:0}
+}
+@media(max-width:365px){
+ #advance-study svg{display:none}
+ #charts #play-market{min-width:0;padding:var(--space-2)}
+}
+@media(prefers-reduced-motion:no-preference){
+ #feed-state[data-running]::before{animation:pulse 1s ease-in-out infinite alternate}
+ @keyframes pulse{to{opacity:.42}}
+}

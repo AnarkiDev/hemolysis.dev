@@ -1,0 +1,1200 @@
+id,study,library,source,original_channel,channel,output,period,input,original_status,original_holdout,current_status,current_holdout,classification,different_values,different_gaps,holdout_different_values,holdout_different_gaps,first_joint_finite,holdout_first_joint_finite
+6,Double Exponential Moving Average (DEMA),wick,Dema,0,0,DEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+7,Elastic Volume-Weighted Moving Average,wick,Evwma,1,1,Wickra Evwma,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+8,Exponential Hull Moving Average (EHMA),wick,Ehma,1,1,Wickra Ehma,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,16,16
+9,Exponential Moving Average (EMA),wick,Ema,0,0,EMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+11,Fractal Adaptive Moving Average (FRAMA),wick,Frama,2,2,Wickra Frama,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+13,Geometric Moving Average,wick,GeometricMa,1,1,Geometric MA full,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+16,Hull Moving Average (HMA),wick,Hma,2,2,Wickra Hma,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,16,16
+18,Kaufman Adaptive Moving Average (KAMA),wick,Kama,2,2,Wickra Kama,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+20,McGinley Dynamic,wick,McGinleyDynamic,2,2,Wickra McGinleyDynamic,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+25,Rolling Median,wick,MedianMa,0,0,MEDIAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+26,Simple Moving Average (SMA),wick,Sma,0,0,SMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+27,Sine-Weighted Moving Average,wick,SineWeightedMa,0,0,SINEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+31,Triangular Moving Average (TRIMA),wick,Trima,0,0,TRIMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+32,Triple Exponential Moving Average (TEMA),wick,Tema,0,0,TEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,39,39
+33,Variable Index Dynamic Average (VIDYA),wick,Vidya,2,2,Wickra Vidya,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+36,Volume-Weighted Moving Average (VWMA),wick,Vwma,0,0,VWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+37,Weighted Moving Average (WMA),wick,Wma,0,0,WMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",wick,Smma,0,0,RMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+56,Linear Regression Angle,wick,LinRegAngle,0,0,LINEARREG_ANGLE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+57,Linear Regression Endpoint (LSMA),wick,LinearRegression,0,0,LINEARREG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+58,Linear Regression Intercept,wick,LinRegIntercept,0,0,LINEARREG_INTERCEPT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+59,Linear Regression Slope,wick,LinRegSlope,0,0,LINEARREG_SLOPE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+72,Time Series Forecast (TSF),wick,Tsf,0,0,TSF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+75,Zero-Lag EMA,wick,Zlema,0,0,ZLEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,19,19
+77,Adaptive Cycle Length,wick,AdaptiveCycle,0,0,AdaptiveCycle,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+79,Autocorrelation Periodogram,wick,AutocorrelationPeriodogram,2,2,Wickra AutocorrelationPeriodogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,50,50
+81,Center of Gravity Oscillator,wick,CenterOfGravity,2,2,Wickra CenterOfGravity,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+82,Decycler Oscillator,wick,DecyclerOscillator,1,1,Wickra DecyclerOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+87,Ehlers Cyber Cycle,wick,CyberneticCycle,0,0,CCYC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+88,Ehlers Decycler,wick,Decycler,1,1,Wickra Decycler,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+89,Ehlers Instantaneous Trendline (ITrend),wick,InstantaneousTrendline,0,0,InstantaneousTrendline,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+92,Ehlers Reflex,wick,Reflex,1,1,Wickra Reflex,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+93,Ehlers Roofing Filter,wick,RoofingFilter,2,2,Wickra RoofingFilter,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+95,Ehlers Super Smoother,wick,SuperSmoother,2,2,Wickra SuperSmoother,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+97,Ehlers Trendflex,wick,Trendflex,1,1,Wickra Trendflex,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+99,Ehlers Universal Oscillator,wick,UniversalOscillator,2,2,Wickra UniversalOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+101,Even Better Sinewave,wick,EvenBetterSinewave,1,1,Wickra EvenBetterSinewave,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+103,Hilbert Dominant Cycle Period,wick,HilbertDominantCycle,2,2,Wickra HilbertDominantCycle,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+104,Hilbert Dominant Cycle Phase,wick,HtDcPhase,2,2,Wickra HtDcPhase,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+107,Hilbert Sine Wave,wick,SineWave,3,3,Wickra SineWave,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+108,Hilbert Trend Mode,wick,HtTrendMode,2,2,Wickra HtTrendMode,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+116,Two-Pole High-Pass Filter,wick,HighpassFilter,2,2,Wickra HighpassFilter,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+118,Adaptive Laguerre Filter,wick,AdaptiveLaguerreFilter,1,1,Wickra AdaptiveLaguerreFilter,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+148,Adaptive CCI,wick,AdaptiveCci,0,0,Wickra AdaptiveCci,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+149,Adaptive RSI,wick,AdaptiveRsi,0,0,Wickra AdaptiveRsi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+150,Anchored RSI,wick,AnchoredRsi,0,0,Wickra AnchoredRsi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+151,"Chande Momentum Oscillator, Unsmoothed",wick,Cmo,0,0,CMOU,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+152,Commodity Channel Index (CCI),wick,Cci,0,0,CCI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+154,Connors RSI,wick,ConnorsRsi,0,0,CRSI,14,as supplied,different,different,different,different,values differ,411,86,411,86,101,101
+155,Coppock Curve,wick,Coppock,0,0,COPPOCK,14,as supplied,different,different,different,different,values differ,485,4,485,4,27,27
+156,Derivative Oscillator,wick,DerivativeOscillator,0,0,DOSC,14,as supplied,different,different,different,different,values differ,464,20,464,20,48,48
+157,"Disparity Index (BIAS, Kairi Relative Index)",wick,DisparityIndex,0,0,DISPARITY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+158,Dynamic Momentum Index,wick,DynamicMomentumIndex,0,0,Wickra DynamicMomentumIndex,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,30,30
+160,Fisher RSI,wick,FisherRsi,0,0,Wickra FisherRsi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+162,Intraday Momentum Index,wick,IntradayMomentumIndex,0,0,IMI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+166,Log Return,wick,LogReturn,0,0,Wickra LogReturn,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+167,Momentum (MOM),wick,Mom,0,0,MOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+168,Price Momentum Oscillator,wick,Pmo,3,3,Wickra Pmo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+169,"Price Ratio (ROCR, ROCR100)",wick,Rocr,0,0,ROCR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+169,"Price Ratio (ROCR, ROCR100)",wick,Rocr100,0,1,ROCR100,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+171,"Rate of Change (ROC, fractional or percent)",wick,Roc,0,0,ROC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+171,"Rate of Change (ROC, fractional or percent)",wick,Rocp,0,1,ROCP,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+172,Relative Momentum Index,wick,Rmi,0,0,Wickra Rmi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+173,Relative Strength Index (RSI),wick,Rsi,0,0,RSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+174,Relative Strength Xtra (RSX),wick,Rsx,0,0,Wickra Rsx,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+180,True Strength Index (TSI),wick,Tsi,0,0,TSI,14,as supplied,different,different,different,different,values differ,475,10,475,10,37,37
+182,Volume RSI,wick,VolumeRsi,0,0,Wickra VolumeRsi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+183,Absolute Price Oscillator,wick,Apo,0,0,APO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+184,Accelerator Oscillator,wick,AcceleratorOscillator,0,0,AC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,37,37
+185,Awesome Oscillator,wick,AwesomeOscillator,0,0,AO,14,as supplied,different,different,different,different,values differ,479,8,479,8,33,33
+186,Awesome Oscillator Histogram Change,wick,AwesomeOscillatorHistogram,0,0,Wickra AwesomeOscillatorHistogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,39,39
+187,Balance of Power,wick,BalanceOfPower,0,0,BOP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+189,Chande Forecast Oscillator,wick,Cfo,0,0,Wickra Cfo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+190,Detrended Price Oscillator,wick,Dpo,0,0,DPO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+192,Dorsey Inertia,wick,Inertia,0,0,Wickra Inertia,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,39,39
+196,Fisher Transform,wick,FisherTransform,0,0,FISHER Fisher,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+202,Kase Wave PM,wick,WavePm,0,0,Wickra WavePm,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+203,MACD Histogram,wick,MacdHistogram,0,0,Wickra MacdHistogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+206,Percentage Price Oscillator,wick,Ppo,0,0,PPO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+207,Percentage Price Oscillator Histogram,wick,PpoHistogram,0,0,Wickra PpoHistogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+208,Pretty Good Oscillator,wick,Pgo,0,0,Wickra Pgo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+210,Qstick,wick,Qstick,0,0,QSTICK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+211,Relative Vigor Index,wick,Rvi,0,0,Wickra Rvi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,16,16
+213,Time Series Forecast Oscillator,wick,TsfOscillator,0,0,Wickra TsfOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+214,TRIX,wick,Trix,0,0,TRIX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+217,Ultimate Oscillator,wick,UltimateOscillator,0,0,ULTOSC,14,as supplied,different,different,different,different,values differ,484,14,484,14,28,28
+223,Ehlers Filtered Stochastic,wick,EhlersStochastic,0,0,Wickra EhlersStochastic,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+232,Stochastic CCI,wick,StochasticCci,0,0,Wickra StochasticCci,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+234,Stochastic Momentum Index (SMI),wick,Smi,0,0,SMI SMI,14,as supplied,different,different,different,different,values differ,466,7,466,7,46,46
+235,Stochastic RSI,wick,StochRsi,0,0,STOCHRSI FastK,14,as supplied,different,different,different,different,values differ,355,7,326,7,27,27
+236,Widner Projection Oscillator,wick,ProjectionOscillator,0,0,Wickra ProjectionOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+237,Williams %R,wick,WilliamsR,0,0,WILLR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+240,Aroon Oscillator,wick,AroonOscillator,0,0,AROONOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+243,Average Directional Index Rating,wick,Adxr,0,0,ADXR,14,as supplied,different,different,different,different,values differ,241,0,223,0,40,40
+245,Choppiness Index,wick,ChoppinessIndex,0,0,CHOP,14,as supplied,different,different,different,different,leading gaps differ,0,1,0,1,14,14
+247,Correlation Trend Indicator,wick,CorrelationTrendIndicator,0,0,CTI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+248,Directional Movement Index (DX),wick,Dx,0,0,DX,14,as supplied,different,different,different,different,values differ,221,0,196,0,14,14
+251,Elder Impulse System,wick,ElderImpulse,0,0,Wickra ElderImpulse,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,34,34
+256,Negative Directional Indicator (−DI),wick,MinusDi,0,0,MINUS_DI,14,as supplied,different,different,different,different,values differ,185,0,179,0,14,14
+257,Negative Directional Movement (−DM),wick,MinusDm,0,0,MINUS_DM,14,as supplied,different,different,different,different,values differ,210,1,208,1,14,14
+258,Polarized Fractal Efficiency,wick,PolarizedFractalEfficiency,0,0,Wickra PolarizedFractalEfficiency,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+259,Positive Directional Indicator (+DI),wick,PlusDi,0,0,PLUS_DI,14,as supplied,different,different,different,different,values differ,196,0,191,0,14,14
+260,Positive Directional Movement (+DM),wick,PlusDm,0,0,PLUS_DM,14,as supplied,different,different,different,different,values differ,212,1,206,1,14,14
+263,Trend Direction Label,wick,TrendLabel,0,0,Wickra TrendLabel,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+264,Trend Intensity Index,wick,Tii,0,0,Wickra Tii,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+265,Trend Strength Index,wick,TrendStrengthIndex,0,0,Wickra TrendStrengthIndex,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+267,TTM Trend,wick,TtmTrend,1,1,Wickra TtmTrend,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+268,Vertical Horizontal Filter,wick,VerticalHorizontalFilter,0,0,VHF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+273,ATR Trailing Stop,wick,AtrTrailingStop,0,0,Wickra AtrTrailingStop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+279,Gann High–Low Activator,wick,HiLoActivator,0,0,Wickra HiLoActivator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+288,Time-Based Stop,wick,TimeBasedStop,0,0,Wickra TimeBasedStop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+289,Volatility Stop,wick,VoltyStop,0,0,Wickra VoltyStop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+290,Yo-Yo Exit,wick,YoyoExit,2,2,Wickra YoyoExit,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+291,DeMarker Oscillator,wick,TdDeMarker,0,0,Wickra TdDeMarker,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+292,TD Camouflage,wick,TdCamouflage,0,0,Wickra TdCamouflage,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+293,TD Clop,wick,TdClop,0,0,Wickra TdClop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+294,TD Clopwin,wick,TdClopwin,0,0,Wickra TdClopwin,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+295,TD Combo,wick,TdCombo,1,1,Wickra TdCombo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+296,TD Countdown,wick,TdCountdown,1,1,Wickra TdCountdown,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+297,TD Differential,wick,TdDifferential,0,0,Wickra TdDifferential,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+298,TD D-Wave,wick,TdDWave,0,0,Wickra TdDWave,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,90,57
+300,TD Open,wick,TdOpen,0,0,Wickra TdOpen,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+301,TD Pressure,wick,TdPressure,0,0,Wickra TdPressure,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+302,TD Propulsion,wick,TdPropulsion,0,0,Wickra TdPropulsion,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+303,TD Range Expansion Index,wick,TdRei,0,0,Wickra TdRei,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,21,21
+307,TD Setup and Consecutive Close Count,wick,TdSetup,0,0,Wickra TdSetup,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+309,TD Trap,wick,TdTrap,0,0,Wickra TdTrap,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+310,Average Daily Range (ADR),wick,AverageDailyRange,0,0,ADR,14,as supplied,different,different,different,different,values differ,488,11,488,11,24,24
+311,Average True Range (ATR),wick,Atr,0,0,ATR,14,as supplied,different,different,different,different,values differ,194,1,171,1,14,14
+312,Chaikin Volatility,wick,ChaikinVolatility,0,0,CVI,14,as supplied,different,different,different,different,values differ,485,4,485,4,27,27
+313,Coefficient of Variation,wick,CoefficientOfVariation,0,0,Wickra CoefficientOfVariation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+314,Detrended Standard Deviation,wick,DetrendedStdDev,0,0,Wickra DetrendedStdDev,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+318,Garman–Klass Volatility,wick,GarmanKlassVolatility,0,0,Wickra GarmanKlassVolatility,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+319,Historical Close-to-Close Volatility,wick,HistoricalVolatility,0,0,HV,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+321,Mass Index,wick,MassIndex,0,0,MASSI,14,as supplied,different,different,different,different,values differ,472,1,472,1,40,40
+323,Normalized ATR,wick,Natr,0,0,NATR,14,as supplied,different,different,different,different,values differ,193,1,170,1,14,14
+325,Parkinson High–Low Volatility,wick,ParkinsonVolatility,0,0,Wickra ParkinsonVolatility,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+326,Realized Bipower Variation,wick,BipowerVariation,0,0,Wickra BipowerVariation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+327,Realized Volatility,wick,RealizedVolatility,0,0,Wickra RealizedVolatility,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+329,Relative Volatility Index,wick,RviVolatility,0,0,RVI,14,as supplied,different,different,different,different,values differ,486,4,486,4,26,26
+331,Rogers–Satchell Volatility,wick,RogersSatchellVolatility,0,0,ROGERSSATCHELL,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+332,True Range,wick,TrueRange,0,0,TRANGE,14,as supplied,different,different,different,different,leading gaps differ,0,1,0,1,1,1
+333,"Ulcer Index, Rolling High",wick,UlcerIndex,0,0,ULCER_ROLL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+336,Volatility of Volatility,wick,VolatilityOfVolatility,0,0,Wickra VolatilityOfVolatility,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+337,Volatility Ratio,wick,VolatilityRatio,0,0,Wickra VolatilityRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+338,Volatility Regime Label,wick,RegimeLabel,0,0,Wickra RegimeLabel,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+339,Yang–Zhang Volatility,wick,YangZhangVolatility,0,0,Wickra YangZhangVolatility,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+345,Bollinger %B,wick,PercentB,0,0,PERCENTB,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+348,Bollinger BandWidth,wick,BollingerBandwidth,0,1,Wickra Bandwidth ratio,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+375,Anchored VWAP,wick,AnchoredVwap,0,0,Anchored VWAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+377,Better Volume,wick,BetterVolume,0,0,Better Volume,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+378,Chaikin Accumulation/Distribution Line,wick,Adl,0,0,AD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+379,Chaikin Money Flow,wick,ChaikinMoneyFlow,0,0,CMF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+380,Chaikin Oscillator,wick,ChaikinOscillator,1,1,Chaikin 12/26,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+381,Cumulative Volume-Weighted Average Price (VWAP),wick,Vwap,0,0,VWAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+382,Ease of Movement,wick,EaseOfMovement,1,1,EOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+383,Elder Force Index (Volume Force),wick,ForceIndex,0,0,EFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+384,Intraday Intensity Index,wick,IntradayIntensity,0,0,III,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+385,Klinger Volume Oscillator,wick,Kvo,2,2,Wickra Kvo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+387,Money Flow Index,wick,Mfi,0,0,MFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+388,Negative Volume Index,wick,Nvi,0,0,NVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+389,On-Balance Volume (OBV),wick,Obv,1,1,OBV zero seed,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+391,Positive Volume Index,wick,Pvi,0,0,PVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+395,"Price–Volume Trend (PVT, VPT)",wick,VolumePriceTrend,0,0,PVT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+397,Rolling VWAP,wick,RollingVwap,0,0,Rolling VWAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+398,Session VWAP,wick,SessionVwap,0,0,Session VWAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+399,Sibbet Demand Index,wick,DemandIndex,0,0,Sibbet Demand Index,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+400,Time Segmented Volume,wick,Tsv,0,0,Time Segmented Volume,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+403,Twiggs Money Flow,wick,TwiggsMoneyFlow,0,0,Twiggs Money Flow,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+406,Volume Oscillator,wick,VolumeOscillator,0,0,VolumeOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+409,Volume Zone Oscillator,wick,Vzo,0,0,Volume Zone Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+410,Williams Accumulation/Distribution,wick,Wad,1,1,WAD with warmup,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+411,Williams Accumulation/Distribution Oscillator,wick,AdOscillator,0,0,Williams Accumulation/Distribution Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+412,Williams Market Facilitation Index,wick,MarketFacilitationIndex,0,0,MARKETFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+432,Pivot Reversal,wick,PivotReversal,0,0,Reversal,14,as supplied,different,different,different,different,values differ,53,24,63,24,28,28
+459,Overnight Gap,wick,OvernightGap,0,0,Overnight Gap,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,24,24
+461,Seasonal Z-Score,wick,SeasonalZScore,0,0,Seasonal Z-Score,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+463,Single Prints,wick,SinglePrints,0,0,Single Prints,14,as supplied,different,different,different,different,values differ,484,0,453,0,13,13
+467,Untested Point of Control,wick,NakedPoc,0,0,Untested Point of Control,14,as supplied,different,different,different,different,values differ,489,10,489,10,23,23
+470,Volume Profile Shape,wick,ProfileShape,0,0,Volume Profile Shape,14,as supplied,different,different,different,different,values differ,59,0,61,0,13,13
+472,Amihud Illiquidity,wick,AmihudIlliquidity,0,0,AmihudIlliquidity,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+473,Cumulative Volume Delta,wick,CumulativeVolumeDelta,0,0,CumulativeVolumeDelta,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+475,Hasbrouck Information Share,wick,HasbrouckInformationShare,0,0,HasbrouckInformationShare,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+477,Microprice,wick,Microprice,0,0,Microprice,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+478,Order Book Depth Slope,wick,DepthSlope,0,0,DepthSlope,14,single-level book,different,different,match,match,corrected probe,0,0,0,0,0,0
+479,Order Book Imbalance,wick,OrderBookImbalanceFull,1,1,OrderBookImbalanceFull,14,single-level book,different,different,match,match,corrected probe,0,0,0,0,0,0
+479,Order Book Imbalance,wick,OrderBookImbalanceTop1,0,0,OrderBookImbalanceTop1,14,single-level book,match,match,match,match,unchanged match,0,0,0,0,0,0
+479,Order Book Imbalance,wick,OrderBookImbalanceTopN,2,2,OrderBookImbalanceTopN,14,single-level book,different,different,match,match,corrected probe,0,0,0,0,0,0
+480,Order Flow Imbalance,wick,OrderFlowImbalance,0,0,OrderFlowImbalance,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+481,Probability of Informed Trading (PIN),wick,Pin,0,0,Pin,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+482,Quoted Spread,wick,QuotedSpread,0,0,QuotedSpread bps,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+484,Roll Implied Spread,wick,RollMeasure,0,0,RollMeasure,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+485,Signed Volume,wick,SignedVolume,0,0,SignedVolume,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+486,Trade Sign Autocorrelation,wick,TradeSignAutocorrelation,0,0,TradeSignAutocorrelation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+487,Trade Volume Imbalance,wick,TradeImbalance,0,0,TradeImbalance,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+490,Dated Futures Basis,wick,TermStructureBasis,0,0,Dated Futures Basis,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+491,Estimated Leverage Ratio,wick,EstimatedLeverageRatio,0,0,Estimated Leverage Ratio,14,generic tuple,different,different,match,match,corrected probe,0,0,0,0,0,0
+493,Funding Rate Z-Score,wick,FundingRateZScore,0,0,Funding Rate Z-Score,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+494,Futures–Perpetual Calendar Spread,wick,CalendarSpread,0,0,Futures–Perpetual Calendar Spread,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+496,Long–Short Ratio,wick,LongShortRatio,0,0,Long–Short Ratio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+497,Mean Funding Rate,wick,FundingRateMean,0,0,Mean Funding Rate,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+498,Open Interest Delta,wick,OpenInterestDelta,0,0,Open Interest Delta,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+499,Open Interest Momentum,wick,OpenInterestMomentum,0,0,Open Interest Momentum,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+500,Open Interest–Price Divergence,wick,OIPriceDivergence,0,0,Open Interest–Price Divergence,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+501,Open Interest to Volume,wick,OiToVolumeRatio,0,0,Open Interest to Volume,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+502,Open-Interest-Weighted Price,wick,OIWeighted,0,0,Open-Interest-Weighted Price,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+503,Perpetual Funding Rate,wick,FundingRate,0,0,Perpetual Funding Rate,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+504,Perpetual Premium Index (Funding Basis),wick,FundingBasis,0,0,Perpetual Premium Index (Funding Basis),14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+504,Perpetual Premium Index (Funding Basis),wick,PerpetualPremiumIndex,0,0,Perpetual Premium Index (Funding Basis),14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+505,Taker Buy–Sell Ratio,wick,TakerBuySellRatio,0,0,Taker Buy–Sell Ratio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+506,Average Price (OHLC4),wick,AvgPrice,0,0,AVGPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+508,Candle Body Percentage,wick,BodySizePct,0,0,BodySizePct,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+510,Close Versus Open,wick,CloseVsOpen,0,0,Close Versus Open,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+511,Median Price (HL2),wick,MedianPrice,0,0,MEDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+513,Relative High–Low Range,wick,HighLowRange,0,0,Relative High–Low Range,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+514,Rolling Midpoint,wick,MidPoint,0,0,MIDPOINT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+515,Rolling Midprice,wick,MidPrice,0,0,MIDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+516,Typical Price (HLC3),wick,TypicalPrice,0,0,TYPPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+517,Weighted Close,wick,WeightedClose,0,0,WCLPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+518,Wick Imbalance Ratio,wick,WickRatio,0,0,Wick Imbalance Ratio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+523,Heikin-Ashi Oscillator,wick,HeikinAshiOscillator,0,0,HeikinAshiOscillator oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+531,Three-Line Break Direction,wick,ThreeLineBreak,0,0,ThreeLineBreak direction,14,as supplied,different,different,different,different,values differ,207,0,231,0,1,1
+535,AB=CD,wick,Abcd,0,0,Abcd signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,214,61
+536,Bat,wick,Bat,0,0,Bat signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+537,Butterfly,wick,Butterfly,0,0,Butterfly signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+538,Crab,wick,Crab,0,0,Crab signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+539,Cup and Handle,wick,CupAndHandle,0,0,CupAndHandle signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,214,61
+540,Cypher,wick,Cypher,0,0,Cypher signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+541,Double Top or Bottom,wick,DoubleTopBottom,0,0,DoubleTopBottom signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,207,49
+542,Flag or Pennant,wick,FlagPennant,0,0,FlagPennant signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,207,49
+543,Gartley,wick,Gartley,0,0,Gartley signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+544,"Head and Shoulders, Including Inverse",wick,HeadAndShoulders,0,0,HeadAndShoulders signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+545,Rectangle or Trading Range,wick,RectangleRange,0,0,RectangleRange signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,214,61
+546,Shark,wick,Shark,0,0,Shark signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+547,Three Drives,wick,ThreeDrives,0,0,ThreeDrives signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,316,193
+548,Triangle,wick,Triangle,0,0,Triangle signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,214,61
+549,Triple Top or Bottom,wick,TripleTopBottom,0,0,TripleTopBottom signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,236,82
+550,Wedge,wick,Wedge,0,0,Wedge signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,214,61
+551,Abandoned Baby,wick,AbandonedBaby,1,1,AbandonedBaby,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+552,Advance Block,wick,AdvanceBlock,1,1,AdvanceBlock,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+553,Belt Hold,wick,BeltHold,1,1,BeltHold,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+554,Breakaway,wick,Breakaway,1,1,Breakaway,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+555,Closing Marubozu,wick,ClosingMarubozu,1,1,ClosingMarubozu,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+556,Concealing Baby Swallow,wick,ConcealingBabySwallow,1,1,ConcealingBabySwallow,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,3,3
+557,Counterattack Lines,wick,Counterattack,1,1,Counterattack,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+558,Dark Cloud Cover or Piercing Line,wick,PiercingDarkCloud,2,2,PiercingDarkCloud,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+559,Doji,wick,Doji,1,1,Doji,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+560,Doji Star,wick,DojiStar,1,1,DojiStar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+561,Dragonfly Doji,wick,DragonflyDoji,1,1,DragonflyDoji,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+562,Dumpling Top,wick,DumplingTop,0,0,DumplingTop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+563,Engulfing Pattern,wick,Engulfing,1,1,Engulfing,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+564,Evening Doji Star or Morning Doji Star,wick,EveningDojiStar,2,2,EveningDojiStar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+564,Evening Doji Star or Morning Doji Star,wick,MorningDojiStar,3,3,MorningDojiStar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+565,Evening Star or Morning Star,wick,MorningEveningStar,2,2,MorningEveningStar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+566,Fry Pan Bottom,wick,FryPanBottom,0,0,FryPanBottom,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+567,Gap Side-by-Side White Lines,wick,GapSideBySideWhite,1,1,GapSideBySideWhite,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+568,Gravestone Doji,wick,GravestoneDoji,1,1,GravestoneDoji,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+569,Hammer,wick,Hammer,1,1,Hammer,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+570,Hanging Man,wick,HangingMan,1,1,HangingMan,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+571,Harami,wick,Harami,1,1,Harami,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+572,Harami Cross,wick,HaramiCross,1,1,HaramiCross,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+573,High-Wave Candle,wick,HighWave,1,1,HighWave,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+574,Hikkake,wick,Hikkake,1,1,Hikkake,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+575,Homing Pigeon,wick,HomingPigeon,1,1,HomingPigeon,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+576,Identical Three Crows,wick,IdenticalThreeCrows,1,1,IdenticalThreeCrows,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+577,In-Neck Pattern,wick,InNeck,1,1,InNeck,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+579,Inverted Hammer,wick,InvertedHammer,1,1,InvertedHammer,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+580,Kicking,wick,Kicking,1,1,Kicking,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+581,Kicking by Length,wick,KickingByLength,1,1,KickingByLength,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+582,Ladder Bottom,wick,LadderBottom,1,1,LadderBottom,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+583,Long-Legged Doji,wick,LongLeggedDoji,1,1,LongLeggedDoji,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+584,Long Line,wick,LongLine,1,1,LongLine,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,5,5
+585,Marubozu,wick,Marubozu,1,1,Marubozu,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+586,Matching Low,wick,MatchingLow,1,1,MatchingLow,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+587,Mat Hold,wick,MatHold,1,1,MatHold,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+588,Modified Hikkake,wick,HikkakeModified,1,1,HikkakeModified,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,3,3
+589,New Price Lines,wick,NewPriceLines,0,0,NewPriceLines,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+590,On-Neck Pattern,wick,OnNeck,1,1,OnNeck,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+591,Opening Marubozu,wick,OpeningMarubozu,0,0,OpeningMarubozu,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+592,Rickshaw Man,wick,RickshawMan,1,1,RickshawMan,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+593,Rising Three Methods or Falling Three Methods,wick,RisingThreeMethods,1,1,RisingThreeMethods,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+593,Rising Three Methods or Falling Three Methods,wick,FallingThreeMethods,2,2,FallingThreeMethods,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,4,4
+594,Separating Lines,wick,SeparatingLines,1,1,SeparatingLines,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+595,Shooting Star,wick,ShootingStar,1,1,ShootingStar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+596,Short Line,wick,ShortLine,1,1,ShortLine,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,5,5
+597,Spinning Top,wick,SpinningTop,1,1,SpinningTop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+598,Stalled Pattern,wick,StalledPattern,1,1,StalledPattern,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+599,Stick Sandwich,wick,StickSandwich,1,1,StickSandwich,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+600,Takuri,wick,Takuri,1,1,Takuri,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+601,Tasuki Gap,wick,TasukiGap,1,1,TasukiGap,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+602,Three Black Crows or Three White Soldiers,wick,ThreeSoldiersOrCrows,2,2,ThreeSoldiersOrCrows,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+603,Three Inside Up or Down,wick,ThreeInside,1,1,ThreeInside,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+604,Three-Line Strike,wick,ThreeLineStrike,1,1,ThreeLineStrike,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,3,3
+605,Three Outside Up or Down,wick,ThreeOutside,1,1,ThreeOutside,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+606,Three Stars in the South,wick,ThreeStarsInSouth,1,1,ThreeStarsInSouth,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+607,Thrusting Pattern,wick,Thrusting,1,1,Thrusting,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+608,Tower Top or Bottom,wick,TowerTopBottom,0,0,TowerTopBottom,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+609,Tristar,wick,Tristar,1,1,Tristar,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+610,Tweezer Top or Bottom,wick,Tweezer,0,0,Tweezer,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+611,Two Crows,wick,TwoCrows,1,1,TwoCrows,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+612,Unique Three River Bottom,wick,UniqueThreeRiver,1,1,UniqueThreeRiver,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+613,Upside Gap Three Methods or Downside Gap Three Methods,wick,UpsideGapThreeMethods,1,1,UpsideGapThreeMethods,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+613,Upside Gap Three Methods or Downside Gap Three Methods,wick,DownsideGapThreeMethods,2,2,DownsideGapThreeMethods,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+614,Upside Gap Two Crows,wick,UpsideGapTwoCrows,1,1,UpsideGapTwoCrows,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,2,2
+615,Average Drawdown,wick,AverageDrawdown,0,0,AverageDrawdown,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+616,Average Gain–Loss Ratio,wick,GainLossRatio,0,0,GainLossRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+617,Burke Ratio,wick,BurkeRatio,0,0,BurkeRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+618,Calmar Ratio,wick,CalmarRatio,0,0,CalmarRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+619,Common Sense Ratio,wick,CommonSenseRatio,0,0,CommonSenseRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+620,Conditional Value at Risk (Expected Shortfall),wick,ConditionalValueAtRisk,0,0,ConditionalValueAtRisk,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+622,Gain-to-Pain Ratio,wick,GainToPainRatio,0,0,GainToPainRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+623,Historical Value at Risk (VaR),wick,ValueAtRisk,0,0,ValueAtRisk,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+624,Information Ratio,wick,InformationRatio,0,0,InformationRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+625,Jensen’s Alpha,wick,Alpha,0,0,Alpha,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+626,Kelly Criterion,wick,KellyCriterion,0,0,KellyCriterion,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+627,Kestner K-Ratio,wick,KRatio,0,0,KRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+628,Martin Ratio (Ulcer Performance Index),wick,MartinRatio,0,0,MartinRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+631,Pain Index,wick,PainIndex,0,0,PainIndex,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+632,Profit Factor,wick,ProfitFactor,0,0,ProfitFactor,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+633,Recovery Factor,wick,RecoveryFactor,0,0,RecoveryFactor,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+634,Rolling Maximum Drawdown,wick,MaxDrawdown,0,0,MAXDD,14,as supplied,different,different,different,different,values differ,498,1,498,1,14,14
+635,Running Drawdown,wick,RunningDrawdown,0,0,RunningDrawdown,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+636,Sharpe Ratio,wick,SharpeRatio,0,0,SHARPE,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+638,Sterling Ratio,wick,SterlingRatio,0,0,SterlingRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+639,Tail Ratio,wick,TailRatio,0,0,TailRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+640,Trade Expectancy,wick,Expectancy,0,0,Expectancy,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+641,Treynor Ratio,wick,TreynorRatio,0,0,TreynorRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+643,Win Rate,wick,WinRate,0,0,WinRate,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+645,Autocorrelation,wick,Autocorrelation,0,0,Autocorrelation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+647,Beta-Neutral Spread,wick,BetaNeutralSpread,0,0,BetaNeutralSpread,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+648,Beta of Supplied Series,wick,Beta,0,0,Beta,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+651,Gatev Squared Distance,wick,DistanceSsd,0,0,DistanceSsd,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+652,Granger Causality Test,wick,GrangerCausality,0,0,GrangerCausality,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+653,Hurst Exponent,wick,HurstExponent,0,0,HurstExponent,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+655,Kendall’s Tau,wick,KendallTau,0,0,KendallTau,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+657,Lo–MacKinlay Variance Ratio,wick,VarianceRatio,0,0,VarianceRatio,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+658,Ornstein–Uhlenbeck Half-Life,wick,OuHalfLife,0,0,OuHalfLife,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+659,Pair Spread Z-Score,wick,PairSpreadZScore,0,0,PairSpreadZScore,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+661,Pearson Correlation,wick,PearsonCorrelation,0,0,CORREL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+662,Return Beta,wick,PairwiseBeta,0,0,BETA,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+663,Rolling Return Correlation,wick,RollingCorrelation,0,0,RollingCorrelation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+664,Rolling Return Covariance,wick,RollingCovariance,0,0,RollingCovariance,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+665,Spearman Rank Correlation,wick,SpearmanCorrelation,0,0,SpearmanCorrelation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+666,Spread AR(1) Coefficient,wick,SpreadAr1Coefficient,0,0,SpreadAr1Coefficient,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+668,Spread Hurst Exponent,wick,SpreadHurst,0,0,SpreadHurst,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+669,Coefficient of Determination (R²),wick,RSquared,0,0,RSquared,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+671,Interpolated Quantile or Percentile,wick,RollingQuantile,0,0,RollingQuantile,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+672,Interquartile Range,wick,RollingIqr,0,0,RollingIqr,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+673,Jarque–Bera Statistic,wick,JarqueBera,0,0,JarqueBera,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+674,Kurtosis,wick,Kurtosis,0,0,KURTOSIS,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+676,Median Absolute Deviation,wick,MedianAbsoluteDeviation,0,0,MedianAbsoluteDeviation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+679,Percentile Rank,wick,RollingPercentileRank,0,0,PERCENTRANK,14,as supplied,different,different,different,different,values differ,498,1,498,1,14,14
+683,Shannon Entropy,wick,ShannonEntropy,0,0,ShannonEntropy,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+684,Skewness,wick,Skewness,0,0,SKEW,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+685,Standard Deviation,wick,StdDev,0,0,STDDEV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+686,Standard Error of Regression,wick,StandardError,0,0,StandardError,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+691,Variance,wick,Variance,0,0,VAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+693,Z-Score,wick,ZScore,0,0,ZSCORE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+736,Rolling Min–Max Normalization,wick,RollingMinMaxScaler,0,0,RollingMinMaxScaler,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+100,Empirical Mode Decomposition,wick,EMD Mean,0,0,EMD Mean,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+100,Empirical Mode Decomposition,wick,EMD Upper,1,1,EMD Upper,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+100,Empirical Mode Decomposition,wick,EMD Lower,2,2,EMD Lower,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,49,49
+1,ADX Variable Moving Average,quant,ADXVMA,0,0,ADXVMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+2,Ahrens Moving Average,quant,AHRENS,0,0,AHRENS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+3,Arnaud Legoux Moving Average (ALMA),quant,ALMA,1,1,QuanTAlib ALMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+4,Cumulative Moving Average,quant,CMA,0,0,CMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+5,Deviation-Scaled Moving Average,quant,DSMA,0,0,DSMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+6,Double Exponential Moving Average (DEMA),quant,DEMA,1,1,DEMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+6,Double Exponential Moving Average (DEMA),quant,LTMA,1,1,DEMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+7,Elastic Volume-Weighted Moving Average,quant,EVWMA,0,0,EVWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+8,Exponential Hull Moving Average (EHMA),quant,HEMA,0,0,HEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+9,Exponential Moving Average (EMA),quant,EMA,1,1,EMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+11,Fractal Adaptive Moving Average (FRAMA),quant,FRAMA,1,1,QuanTAlib FRAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+12,Generalized DEMA,quant,GDEMA,0,0,GDEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+13,Geometric Moving Average,quant,GEOMEAN,0,0,GEOMEAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+14,Holt Linear Smoothing,quant,HOLT,0,0,HOLT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+15,Holt–Winters Moving Average,quant,HWMA,0,0,HWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+16,Hull Moving Average (HMA),quant,HMA,1,1,QuanTAlib HMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+17,Jurik Moving Average (JMA),quant,JMA,0,0,JMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+18,Kaufman Adaptive Moving Average (KAMA),quant,KAMA,1,1,QuanTAlib KAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+20,McGinley Dynamic,quant,MGDI,1,1,QuanTAlib MGDI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+21,MESA Adaptive Moving Average (MAMA),quant,MAMA,2,2,QuanTAlib MAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+22,Modified Moving Average,quant,MMA,0,0,MMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+23,Natural Moving Average,quant,NMA,0,0,NMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+24,Rainbow Moving Average,quant,RAIN,0,0,RAIN composite,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+25,Rolling Median,quant,MEDIAN,1,1,QuanTAlib MEDIAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+26,Simple Moving Average (SMA),quant,SMA,1,1,QuanTAlib SMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+27,Sine-Weighted Moving Average,quant,SINEMA,1,1,QuanTAlib SINEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+28,Symmetrically Weighted Moving Average,quant,SWMA,1,1,QuanTAlib SWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+29,Tillson T3,quant,T3,1,1,T3 first close,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+30,Trend Regularity Adaptive Moving Average,quant,TRAMA,0,0,TRAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+31,Triangular Moving Average (TRIMA),quant,TRIMA,1,1,QuanTAlib TRIMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+32,Triple Exponential Moving Average (TEMA),quant,TEMA,1,1,TEMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+33,Variable Index Dynamic Average (VIDYA),quant,VIDYA,1,1,QuanTAlib VIDYA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+34,Variable-Period Moving Average,quant,MAVP,1,1,QuanTAlib MAVP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+35,Volatility Adjusted Moving Average,quant,VAMA,0,0,VAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+36,Volume-Weighted Moving Average (VWMA),quant,VWMA,1,1,QuanTAlib VWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+37,Weighted Moving Average (WMA),quant,WMA,1,1,WMA expanding,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+37,Weighted Moving Average (WMA),quant,WAVG,1,1,WMA expanding,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",quant,RMA,1,1,RMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+39,Yang-Zhang Volatility Adjusted Moving Average,quant,YZVAMA,0,0,YZVAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+40,Adaptive FIR Moving Average,quant,AFIRMA,0,0,AFIRMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+41,Bessel-Weighted Moving Average,quant,BWMA,0,0,BWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+42,Blackman Moving Average,quant,BLMA,0,0,BLMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+44,Cubic Regression Moving Average,quant,CRMA,0,0,CRMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+45,Double Weighted Moving Average,quant,DWMA,0,0,DWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+46,Ehlers Predictive Moving Average,quant,PMA,0,0,PMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+47,Fibonacci Weighted Moving Average,quant,FWMA,0,0,FWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+48,Gaussian Weighted Moving Average,quant,GWMA,0,0,GWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+48,Gaussian Weighted Moving Average,quant,GAUSS,1,1,QuanTAlib GAUSS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+49,Hamming Moving Average,quant,HAMMA,0,0,HAMMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+50,Hann Moving Average,quant,HANMA,0,0,HANMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+50,Hann Moving Average,quant,HANN,1,1,QuanTAlib HANN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+51,Henderson Moving Average,quant,HEND,0,0,HEND,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+52,Integral of Linear Regression Slope,quant,ILRS,0,0,ILRS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+53,Kaiser Window Moving Average,quant,KAISER,0,0,KAISER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+54,Lanczos Moving Average,quant,LANCZOS,0,0,LANCZOS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+55,Leader EMA,quant,LEMA,0,0,LEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+57,Linear Regression Endpoint (LSMA),quant,LINREG,1,1,QuanTAlib LSMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+57,Linear Regression Endpoint (LSMA),quant,LSMA,1,1,QuanTAlib LSMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+60,McNicholl EMA,quant,MCNMA,0,0,MCNMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+61,Non-Lag Moving Average,quant,NLMA,0,0,NLMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+62,Nyquist Moving Average,quant,NYQMA,0,0,NYQMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+63,Parzen Window Moving Average,quant,PARZEN,0,0,PARZEN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+64,Pascal Weighted Moving Average,quant,PWMA,0,0,Squared weights,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+65,Quad Exponential Moving Average,quant,QEMA,0,0,QEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+66,Quadratic Regression Moving Average,quant,QRMA,0,0,QRMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+67,Range Weighted Moving Average,quant,RWMA,0,0,RWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+68,Recursive Gaussian Moving Average,quant,RGMA,0,0,RGMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+69,Regularized EMA,quant,REMA,0,0,REMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+70,Savitzky–Golay Moving Average,quant,SGMA,0,0,SGMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+71,Spencer’s 15-Point Moving Average,quant,SP15,0,0,SP15,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+72,Time Series Forecast (TSF),quant,TSF,1,1,QuanTAlib TSF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+74,Zero-Lag DEMA,quant,ZLDEMA,0,0,ZLDEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+75,Zero-Lag EMA,quant,ZLEMA,1,1,ZLEMA bias-adjusted,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+76,Zero-Lag TEMA,quant,ZLTEMA,0,0,ZLTEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+78,Annual Solar Cycle,quant,SOLAR,0,0,SOLAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+79,Autocorrelation Periodogram,quant,ACP,0,0,ACP Dominant cycle,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+81,Center of Gravity Oscillator,quant,CG,1,1,QuanTAlib CG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+82,Decycler Oscillator,quant,DECO,0,0,DECO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+83,Detrended Synthetic Price,quant,DSP,0,0,DSP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+84,Ehlers AM and FM Detector,quant,AMFM,1,1,AMFM FM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+86,Ehlers Correlation Cycle,quant,CCOR,1,1,CCOR Real,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+87,Ehlers Cyber Cycle,quant,CCYC,1,1,QuanTAlib CCYC (unstable),14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+88,Ehlers Decycler,quant,DECYCLER,0,0,DECYCLER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+90,Ehlers Linear Predictive Filter,quant,LPF,0,0,LPF Dominant cycle,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+91,Ehlers Phasor Analysis,quant,HT_PHANA,1,1,HT_PHANA Angle,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+92,Ehlers Reflex,quant,REFLEX,0,0,REFLEX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+93,Ehlers Roofing Filter,quant,ROOFING,1,1,QuanTAlib ROOFING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+94,Ehlers Super Passband Filter,quant,SPBF,0,0,SPBF Passband,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+95,Ehlers Super Smoother,quant,SSF2,1,1,QuanTAlib SSF2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+96,Ehlers Swiss Army Knife,quant,SAK,0,0,SAK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+97,Ehlers Trendflex,quant,TRENDFLEX,0,0,TRENDFLEX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+98,Ehlers Ultimate Smoother,quant,USF,1,1,QuanTAlib USF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+99,Ehlers Universal Oscillator,quant,UO,1,1,QuanTAlib UO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+101,Even Better Sinewave,quant,EBSW,0,0,EBSW,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+102,Fourier Series Indicator,quant,FSI,0,0,FSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+103,Hilbert Dominant Cycle Period,quant,HT_DCPERIOD,1,1,QuanTAlib HT_DCPERIOD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+104,Hilbert Dominant Cycle Phase,quant,HT_DCPHASE,1,1,QuanTAlib HT_DCPHASE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+105,Hilbert Instantaneous Trendline,quant,HT_TRENDLINE,1,1,QuanTAlib HT_TRENDLINE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+106,Hilbert Phasor Components,quant,HT_PHASOR,2,2,QuanTAlib HT_PHASOR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+107,Hilbert Sine Wave,quant,HT_SINE,2,2,QuanTAlib HT_SINE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+108,Hilbert Trend Mode,quant,HT_TRENDMODE,1,1,QuanTAlib HT_TRENDMODE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+109,Homodyne Discriminator,quant,HOMOD,0,0,HOMOD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+110,Lunar Phase,quant,LUNAR,0,0,LUNAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+113,Super Smoother Detrended Synthetic Price,quant,SSFDSP,0,0,SSFDSP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+114,Three-Pole Super Smoother,quant,SSF3,0,0,SSF3,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+115,Truncated Band-Pass Filter,quant,TBF,0,0,TBF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+116,Two-Pole High-Pass Filter,quant,HPF,1,1,QuanTAlib HPF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+117,Voss Predictive Filter,quant,VOSS,0,0,VOSS Prediction,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+118,Adaptive Laguerre Filter,quant,ALAGUERRE,0,0,ALAGUERRE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+119,Automatic Gain Control,quant,AGC,0,0,AGC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+120,Baxter–King Filter,quant,BAXTERKING,0,0,BAXTERKING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+121,Bessel Filter,quant,BESSEL,0,0,BESSEL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+122,Bilateral Filter,quant,BILATERAL,0,0,BILATERAL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+123,Chebyshev Type I Filter,quant,CHEBY1,0,0,CHEBY1,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+124,Chebyshev Type II Filter,quant,CHEBY2,0,0,CHEBY2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+125,Christiano–Fitzgerald Filter,quant,CFITZ,0,0,CFITZ,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+126,Coral Trend Filter,quant,CORAL,0,0,CORAL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+127,Ehlers Distance Coefficient Filter,quant,EDCF,0,0,EDCF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+128,Ehlers Noise Elimination Technology,quant,NET,0,0,NET,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+129,Ehlers Recursive Median Filter,quant,RMED,0,0,RMED,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+130,Ehlers Reverse EMA,quant,REVERSEEMA,0,0,REVERSEEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+131,Elliptic Filter,quant,ELLIPTIC,0,0,ELLIPTIC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+132,Hodrick–Prescott Filter,quant,HP,0,0,HP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+133,Kalman Filter,quant,KALMAN,0,0,KALMAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+134,Laguerre Filter,quant,LAGUERRE,0,0,LAGUERRE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+135,Least Mean Squares Filter,quant,LMS,0,0,LMS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+136,Locally Estimated Scatterplot Smoothing,quant,LOESS,0,0,LOESS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+137,Modular Filter,quant,MODF,0,0,MODF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+138,Nadaraya–Watson Kernel Regression,quant,NW,0,0,NW,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+139,Notch Filter,quant,NOTCH,0,0,NOTCH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+140,One Euro Filter,quant,ONEEURO,0,0,ONEEURO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+141,Recursive Least Squares Filter,quant,RLS,0,0,RLS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+142,Savitzky–Golay Filter,quant,SGF,0,0,SGF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+143,Three-Pole Butterworth Filter,quant,BUTTER3,0,0,BUTTER3,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+144,Two-Pole Butterworth Filter,quant,BUTTER2,1,1,QuanTAlib BUTTER2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+146,Wavelet Denoising Filter,quant,WAVELET,0,0,WAVELET,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+147,Wiener Filter,quant,WIENER,0,0,WIENER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+151,"Chande Momentum Oscillator, Unsmoothed",quant,CMO,0,0,CMOU,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+152,Commodity Channel Index (CCI),quant,CCI,0,0,CCI,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+154,Connors RSI,quant,CRSI,0,0,CRSI,14,as supplied,different,different,different,different,leading gaps differ,0,101,0,101,101,101
+155,Coppock Curve,quant,COPPOCK,0,0,COPPOCK,14,as supplied,different,different,different,different,values differ,489,23,489,23,23,23
+156,Derivative Oscillator,quant,DOSC,0,0,DOSC,14,as supplied,different,different,different,different,values differ,231,28,215,28,28,28
+157,"Disparity Index (BIAS, Kairi Relative Index)",quant,BIAS,0,0,DISPARITY,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+157,"Disparity Index (BIAS, Kairi Relative Index)",quant,KRI,0,0,DISPARITY,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+158,Dynamic Momentum Index,quant,DYMI,0,0,Wickra DynamicMomentumIndex,14,as supplied,different,different,different,different,values differ,482,30,482,30,30,30
+161,Hann-Windowed RSI,quant,RSIH,0,0,QuanTAlib RSIH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+162,Intraday Momentum Index,quant,IMI,0,0,IMI,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+163,Jurik Velocity,quant,VEL,0,0,VEL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+164,Know Sure Thing (KST),quant,KST,0,0,KST KST,14,as supplied,different,different,different,different,values differ,460,52,460,52,52,52
+165,Laguerre RSI,quant,LRSI,0,0,LRSI,14,as supplied,different,different,different,different,values differ,28,3,23,3,3,3
+167,Momentum (MOM),quant,MOM,0,0,MOM,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+168,Price Momentum Oscillator,quant,PMO,0,0,Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+169,"Price Ratio (ROCR, ROCR100)",quant,ROCR,0,0,ROCR,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+170,Quantitative Qualitative Estimation (QQE),quant,QQE,0,0,Trailing line,14,as supplied,different,different,different,different,values differ,441,71,441,71,71,71
+171,"Rate of Change (ROC, fractional or percent)",quant,ROC,0,0,ROC,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+171,"Rate of Change (ROC, fractional or percent)",quant,ROCP,1,1,ROCP,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+171,"Rate of Change (ROC, fractional or percent)",quant,CHANGE,0,1,ROCP,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+173,Relative Strength Index (RSI),quant,RSI,0,0,RSI,14,as supplied,different,different,different,different,values differ,224,14,198,14,14,14
+174,Relative Strength Xtra (RSX),quant,RSX,0,0,Wickra Rsx,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+175,Rocket RSI,quant,RRSI,0,0,Rocket RSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+176,Slow RSI,quant,SRSI,0,0,Slow RSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+178,Smoothed Adaptive Momentum,quant,SAM,0,0,SAM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+180,True Strength Index (TSI),quant,TSI,0,0,TSI,14,as supplied,different,different,different,different,values differ,231,37,219,37,37,37
+181,Ultimate Strength Index,quant,USI,0,0,Ultimate Strength Index,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+183,Absolute Price Oscillator,quant,APO,0,0,APO,14,as supplied,different,different,different,different,values differ,242,25,225,25,25,25
+184,Accelerator Oscillator,quant,AC,0,0,AC,14,as supplied,different,different,different,different,leading gaps differ,0,37,0,37,37,37
+185,Awesome Oscillator,quant,AO,0,0,AO,14,as supplied,different,different,different,different,leading gaps differ,0,33,0,33,33,33
+187,Balance of Power,quant,BOP,0,0,BOP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+188,BRAR Sentiment Ratio,quant,BRAR,0,0,Pandas TA BR,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+189,Chande Forecast Oscillator,quant,CFO,0,0,Wickra Cfo,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+190,Detrended Price Oscillator,quant,DPO,0,0,DPO,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+191,Deviation-Scaled Oscillator,quant,DSO,0,0,Deviation-Scaled Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+192,Dorsey Inertia,quant,INERTIA,0,0,Wickra Inertia,14,as supplied,different,different,different,different,values differ,473,39,473,39,39,39
+193,Ehlers Elegant Oscillator,quant,EEO,0,0,Ehlers Elegant Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+194,Elder Ray Index,quant,ERI,0,0,ERI BullPower,14,as supplied,different,different,different,different,values differ,144,13,143,13,13,13
+196,Fisher Transform,quant,FISHER,0,0,FISHER Fisher,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+197,"Fisher Transform, 2004 Revision",quant,FISHER04,0,0,Fisher,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+204,Moving Average Convergence Divergence (MACD),quant,MACD,0,0,MACD MACD,14,as supplied,different,different,different,different,values differ,234,33,217,33,33,33
+205,Moving Average Difference with Hann,quant,MADH,0,0,Moving Average Difference with Hann,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+206,Percentage Price Oscillator,quant,PPO,0,0,PPO,14,as supplied,different,different,different,different,values differ,240,25,225,25,25,25
+208,Pretty Good Oscillator,quant,PGO,0,0,Wickra Pgo,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+209,Psychological Line,quant,PSL,0,0,PSY,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+210,Qstick,quant,QSTICK,0,0,QSTICK,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+211,Relative Vigor Index,quant,RVGI,0,0,Wickra Rvi,14,as supplied,different,different,different,different,leading gaps differ,0,16,0,16,16,16
+212,Schaff Trend Cycle,quant,STC,0,0,STC,14,as supplied,different,different,different,different,values differ,303,67,338,67,67,67
+214,TRIX,quant,TRIX,0,0,TRIX,14,as supplied,different,different,different,different,values differ,149,40,150,40,40,40
+216,TTM Wave,quant,TTM_WAVE,0,1,Wave A2,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+217,Ultimate Oscillator,quant,ULTOSC,0,0,ULTOSC,14,as supplied,different,different,different,different,leading gaps differ,0,28,0,28,28,28
+219,Volume-Weighted MACD,quant,VWMACD,0,0,Oscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+222,Bressert Double Stochastic,quant,DSTOCH,0,0,Bressert Double Stochastic,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+224,Fast Stochastic Oscillator,quant,STOCH,0,0,STOCHF FastK,14,as supplied,different,different,different,different,values differ,494,6,496,6,6,6
+224,Fast Stochastic Oscillator,quant,STOCHF,0,0,STOCHF FastK,14,as supplied,different,different,different,different,leading gaps differ,0,6,0,6,6,6
+225,Higher Highs and Lower Lows Stochastics,quant,HHLLS,0,1,Higher highs,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+227,KDJ Oscillator,quant,KDJ,0,0,KDJ K,14,as supplied,different,different,different,different,values differ,500,12,500,12,12,12
+228,MESA Stochastic,quant,MSTOCH,0,0,MESA Stochastic,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+233,Stochastic MACD,quant,STMACD,0,0,Stochastic MACD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+234,Stochastic Momentum Index (SMI),quant,SMI,0,0,SMI SMI,14,as supplied,different,different,different,different,values differ,466,46,466,46,46,46
+235,Stochastic RSI,quant,STOCHRSI,0,0,STOCHRSI FastK,14,as supplied,different,different,different,different,values differ,471,20,442,20,20,20
+237,Williams %R,quant,WILLR,0,0,WILLR,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+238,Accumulative Swing Index,quant,ASI,0,0,ASI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+239,Archer Moving Averages Trends,quant,AMAT,0,0,Pandas TA AMAT long,14,as supplied,different,different,different,different,values differ,168,22,195,22,22,22
+240,Aroon Oscillator,quant,AROONOSC,0,0,AROONOSC,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+241,Aroon Up and Down,quant,AROON,0,0,AROON AroonDown,14,as supplied,different,different,different,different,values differ,482,14,487,14,14,14
+242,Average Directional Index (ADX),quant,ADX,0,0,ADX,14,as supplied,different,different,different,different,values differ,310,27,308,27,27,27
+243,Average Directional Index Rating,quant,ADXR,0,0,ADXR,14,as supplied,different,different,different,different,values differ,307,40,303,40,40,40
+244,Bulls and Bears Index,quant,BBI,0,0,Bulls and Bears Index,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+245,Choppiness Index,quant,CHOP,0,0,CHOP,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,14,14
+246,Composite Fractal Behavior,quant,CFB,0,0,CFB,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+247,Correlation Trend Indicator,quant,CTI,0,0,CTI,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+248,Directional Movement Index (DX),quant,DX,0,0,DX,14,as supplied,different,different,different,different,values differ,221,14,196,14,14,14
+249,Directional Movement with Hann Smoothing,quant,DMH,0,0,DMH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+250,Ehlers Precision Trend Analysis,quant,PTA,0,0,PTA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+251,Elder Impulse System,quant,IMPULSE,0,0,Wickra ElderImpulse,14,as supplied,different,different,different,different,values differ,478,34,478,34,34,34
+252,Gator Oscillator,quant,GATOR,0,0,GATOR Upper,14,as supplied,different,different,different,different,values differ,497,15,497,15,15,15
+253,Ichimoku Cloud,quant,ICHIMOKU,0,1,ICHIMOKU KijunSen,14,as supplied,different,different,different,different,leading gaps differ,0,51,0,51,51,51
+254,Jurik Directional Movement Index,quant,DMX,0,0,DMX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+255,Kaufman Efficiency Ratio,quant,ER,0,0,ER,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+256,Negative Directional Indicator (−DI),quant,MINUS_DI,0,0,MINUS_DI,14,as supplied,different,different,different,different,values differ,185,14,179,14,14,14
+257,Negative Directional Movement (−DM),quant,MINUS_DM,0,0,MINUS_DM,14,as supplied,different,different,different,different,values differ,211,13,209,13,13,13
+258,Polarized Fractal Efficiency,quant,PFE,0,0,Wickra PolarizedFractalEfficiency,14,as supplied,different,different,different,different,values differ,485,27,485,27,27,27
+259,Positive Directional Indicator (+DI),quant,PLUS_DI,0,0,PLUS_DI,14,as supplied,different,different,different,different,values differ,196,14,191,14,14,14
+260,Positive Directional Movement (+DM),quant,PLUS_DM,0,0,PLUS_DM,14,as supplied,different,different,different,different,values differ,213,13,207,13,13,13
+262,Range Action Verification Index,quant,RAVI,0,0,QuanTAlib RAVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+267,TTM Trend,quant,TTM_TREND,0,0,TTM Trend,14,as supplied,different,different,different,different,values differ,512,0,512,0,0,0
+268,Vertical Horizontal Filter,quant,VHF,0,0,VHF,14,as supplied,different,different,different,different,values differ,154,14,155,14,14,14
+269,Vortex Indicator,quant,VORTEX,0,0,VORTEX PlusVI,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+271,Williams Alligator,quant,ALLIGATOR,0,0,ALLIGATOR Jaw,14,as supplied,different,different,different,different,values differ,500,12,500,12,12,12
+273,ATR Trailing Stop,quant,ATRSTOP,0,0,Wickra AtrTrailingStop,14,as supplied,different,different,different,different,values differ,472,27,472,27,40,40
+274,Chande Kroll Stop,quant,CKSTOP,0,0,CKSP HighStop,14,as supplied,different,different,different,different,values differ,490,22,490,22,22,22
+275,Chandelier Exit,quant,CHANDELIER,0,0,CE RealLong,14,as supplied,different,different,different,different,leading gaps differ,0,14,0,14,14,14
+278,Extended Parabolic SAR,quant,SAREXT,0,0,SAREXT,14,as supplied,different,different,different,different,values differ,3,0,4,0,1,1
+279,Gann High–Low Activator,quant,GHLA,0,0,Wickra HiLoActivator,14,as supplied,different,different,different,different,values differ,498,14,498,14,14,14
+282,Parabolic Stop and Reverse (SAR),quant,SAR,0,0,SAR,14,as supplied,different,different,different,different,values differ,3,1,4,1,1,1
+287,SuperTrend,quant,SUPER,0,0,SUPERTREND Supertrend,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+289,Volatility Stop,quant,VSTOP,0,0,Wickra VoltyStop,14,as supplied,different,different,different,different,values differ,472,27,472,27,40,40
+291,DeMarker Oscillator,quant,DEM,1,1,QuanTAlib DEM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+306,TD Sequential,quant,TD_SEQ,0,0,Setup,14,as supplied,different,different,different,different,values differ,495,4,490,4,4,4
+310,Average Daily Range (ADR),quant,ADR,0,0,ADR,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+311,Average True Range (ATR),quant,ATR,0,0,ATR,14,as supplied,different,different,different,different,values differ,204,14,198,14,14,14
+312,Chaikin Volatility,quant,CVI,0,0,CVI,14,as supplied,different,different,different,different,values differ,489,23,489,23,23,23
+313,Coefficient of Variation,quant,CV,0,0,Wickra CoefficientOfVariation,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+315,Elder’s Thermometer,quant,ETHERM,0,0,Pandas TA THERMO,14,as supplied,different,different,different,different,values differ,262,1,242,1,1,1
+316,Exponentially Weighted Volatility,quant,EWMA,0,0,Exponentially Weighted Volatility,14,as supplied,different,different,different,different,values differ,511,1,511,1,1,1
+318,Garman–Klass Volatility,quant,GKV,0,0,Wickra GarmanKlassVolatility,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+319,Historical Close-to-Close Volatility,quant,CCV,0,0,HV,14,as supplied,different,different,different,different,values differ,498,14,498,14,14,14
+319,Historical Close-to-Close Volatility,quant,HV,0,0,HV,14,as supplied,different,different,different,different,values differ,498,14,498,14,14,14
+320,Jurik Volatility,quant,JVOLTY,0,0,JVOLTY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+321,Mass Index,quant,MASSI,0,0,MASSI,14,as supplied,different,different,different,different,values differ,73,40,73,40,40,40
+322,Min–Max Scaled ATR,quant,ATRN,0,0,ATRN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+323,Normalized ATR,quant,NATR,0,0,NATR,14,as supplied,different,different,different,different,values differ,204,14,196,14,14,14
+324,Normalized Jurik Volatility,quant,JVOLTYN,0,0,JVOLTYN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+325,Parkinson High–Low Volatility,quant,HLV,0,0,Wickra ParkinsonVolatility,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+327,Realized Volatility,quant,RV,0,0,Wickra RealizedVolatility,14,as supplied,different,different,different,different,values differ,498,14,498,14,14,14
+328,Refined Relative Volatility Index,quant,RVI,0,0,RVIR,14,as supplied,different,different,different,different,values differ,237,22,219,22,22,22
+331,Rogers–Satchell Volatility,quant,RSV,0,0,ROGERSSATCHELL,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+332,True Range,quant,TR,0,0,TRANGE,14,as supplied,different,different,different,different,leading gaps differ,0,1,0,1,1,1
+333,"Ulcer Index, Rolling High",quant,UI,0,0,ULCER_ROLL,14,as supplied,different,different,different,different,leading gaps differ,0,26,0,26,26,26
+336,Volatility of Volatility,quant,VOV,0,0,Wickra VolatilityOfVolatility,14,as supplied,different,different,different,different,values differ,485,27,485,27,27,27
+337,Volatility Ratio,quant,VR,0,0,Wickra VolatilityRatio,14,as supplied,different,different,different,different,values differ,497,15,497,15,15,15
+339,Yang–Zhang Volatility,quant,YZV,0,0,Wickra YangZhangVolatility,14,as supplied,different,different,different,different,values differ,498,14,498,14,14,14
+340,"Aberration Bands, Absolute Deviation",quant,ABERR,1,1,Center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+342,Acceleration Bands,quant,ACCBANDS,0,1,ACCBANDS RealMiddleBand,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+343,Adaptive Price Channel,quant,APCHANNEL,0,2,Middle,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+344,Adaptive Price Zone,quant,APZ,0,1,Center,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+345,Bollinger %B,quant,BBB,0,0,PERCENTB,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+346,Bollinger Bands,quant,BBANDS,0,1,BBANDS RealMiddleBand,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+347,Bollinger Band Squeeze,quant,BBS,0,0,Bandwidth,20,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+348,Bollinger BandWidth,quant,BBW,0,1,Wickra Bandwidth ratio,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+349,Bollinger BandWidth Percentile,quant,BBWP,0,0,BBWP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+352,Decaying Min–Max Channel,quant,DECAYCHANNEL,0,2,Middle,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+353,Donchian Channel (Price Channel),quant,DC,0,1,DONCHIAN RealMiddleBand,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+353,Donchian Channel (Price Channel),quant,MMCHANNEL,0,0,DONCHIAN RealUpperBand,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+353,Donchian Channel (Price Channel),quant,PC,0,1,DONCHIAN RealMiddleBand,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+355,Ehlers Ultimate Bands,quant,UBANDS,0,1,Center,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+356,Ehlers Ultimate Channel,quant,UCHANNEL,0,1,Center,20,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+357,Fractal Chaos Bands,quant,FCB,0,0,Upper,14,as supplied,different,different,different,different,values differ,495,17,499,13,17,13
+358,Holt–Winters Channel,quant,HWC,0,0,Pandas TA HWC midpoint,14,as supplied,different,different,different,different,values differ,511,0,511,0,0,0
+360,Jurik Adaptive Bands,quant,JBANDS,0,2,JMA,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+361,Keltner Channel,quant,KC,0,0,KC RealUpperBand,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+362,Linear Regression Channel,quant,REGCHANNEL,3,3,QuanTAlib expanding center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+362,Linear Regression Channel,quant,SDCHANNEL,3,3,QuanTAlib expanding center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+364,Moving Average Envelope,quant,MAENV,0,0,MAENV RealUpperBand,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+365,Normalized Bollinger BandWidth,quant,BBWN,0,0,BBWN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+368,Squeeze Pro,quant,SQUEEZE_PRO,0,0,Pandas TA SQZPRO momentum,14,as supplied,different,different,different,different,leading gaps differ,0,17,0,17,17,17
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",quant,STARCHANNEL,3,3,QuanTAlib expanding center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",quant,ATRBANDS,3,3,QuanTAlib expanding center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+371,SuperTrend Bands,quant,STBANDS,0,4,Stop,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,0,0
+372,TTM Linear Regression Channel,quant,TTM_LRC,3,3,Center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+373,TTM Squeeze Momentum,quant,TTM_SQUEEZE,0,0,SQZMOM Momentum,14,as supplied,different,different,different,different,values differ,474,38,474,38,38,38
+373,TTM Squeeze Momentum,quant,SQUEEZE,0,2,Wickra TTM momentum,14,as supplied,different,different,different,different,leading gaps differ,0,26,0,26,26,26
+374,VWAP Standard Deviation Bands,quant,VWAPBANDS,0,0,Upper,14,as supplied,different,different,different,different,values differ,512,0,512,0,0,0
+374,VWAP Standard Deviation Bands,quant,VWAPSD,0,0,Upper,14,as supplied,different,different,different,different,values differ,512,0,512,0,0,0
+376,Archer On-Balance Volume,quant,AOBV,7,7,AOBV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+378,Chaikin Accumulation/Distribution Line,quant,AD,0,0,AD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+379,Chaikin Money Flow,quant,CMF,2,2,CMF expanding,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+380,Chaikin Oscillator,quant,ADOSC,3,3,QuanTAlib ADOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+381,Cumulative Volume-Weighted Average Price (VWAP),quant,VWAP,1,1,VWAP reset,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+382,Ease of Movement,quant,EOM,3,3,QuanTAlib EOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+383,Elder Force Index (Volume Force),quant,EFI,1,1,EFI streaming,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+383,Elder Force Index (Volume Force),quant,FI,2,2,FI raw input,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+383,Elder Force Index (Volume Force),quant,VF,1,1,EFI streaming,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+384,Intraday Intensity Index,quant,III,1,1,III moving mean,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+385,Klinger Volume Oscillator,quant,KVO,5,5,QuanTAlib KVO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+386,Modified On-Balance Volume,quant,OBVM,0,0,Smoothed OBV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+387,Money Flow Index,quant,MFI,1,1,MFI streaming,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+388,Negative Volume Index,quant,NVI,1,1,NVI base 100,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+389,On-Balance Volume (OBV),quant,OBV,1,1,OBV zero seed,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+390,Percentage Volume Oscillator,quant,PVO,3,3,QuanTAlib PVO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+391,Positive Volume Index,quant,PVI,1,1,PVI base 100,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+392,Price–Volume Divergence,quant,PVD,0,0,Price–Volume Divergence,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+394,Price–Volume Rank,quant,PVR,0,0,PVR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+395,"Price–Volume Trend (PVT, VPT)",quant,PVT,0,0,PVT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+401,Time-Weighted Average Price,quant,TWAP,0,0,Time-Weighted Average Price,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+402,Trade Volume Index,quant,TVI,0,0,Trade Volume Index,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+404,Volume Accumulation,quant,VA,0,0,Volume Accumulation,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+406,Volume Oscillator,quant,VO,1,1,VO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+407,Volume Rate of Change,quant,VROC,0,0,Volume Rate of Change,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+408,Volume-Weighted Accumulation/Distribution,quant,VWAD,0,0,Volume-Weighted Accumulation/Distribution,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+410,Williams Accumulation/Distribution,quant,WAD,2,2,Volume WAD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+412,Williams Market Facilitation Index,quant,MARKETFI,0,0,MARKETFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+412,Williams Market Facilitation Index,quant,BW_MFI,0,0,MARKETFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+415,Camarilla Pivot Points,quant,PIVOTCAM,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+417,Classic Pivot Points,quant,PIVOT,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+418,DeMark Pivot Points,quant,PIVOTDEM,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+419,Extended Traditional Pivots,quant,PIVOTEXT,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+425,Fibonacci Pivot Points,quant,PIVOTFIB,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+433,Swing Highs and Lows,quant,SWINGS,0,0,Swing high,5,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,16
+434,TTM Scalper Alert,quant,TTM_SCALPER,0,0,Pivot high,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,3,2
+436,Williams Fractals,quant,FRACTALS,0,0,FRACTAL SwingHigh,14,as supplied,different,different,different,different,values differ,72,436,62,446,10,13
+437,Woodie Pivot Points,quant,PIVOTWOOD,0,0,PP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+506,Average Price (OHLC4),quant,AVGPRICE,0,0,AVGPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+507,Candle Body Midpoint,quant,MIDBODY,0,0,Candle Body Midpoint,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+511,Median Price (HL2),quant,MEDPRICE,0,0,MEDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+514,Rolling Midpoint,quant,MIDPOINT,1,1,Expanding midpoint,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+515,Rolling Midprice,quant,MIDPRICE,1,1,Expanding midprice,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+516,Typical Price (HLC3),quant,TYPPRICE,1,1,OHL average,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+517,Weighted Close,quant,WCLPRICE,0,0,WCLPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+522,Heikin-Ashi,quant,HA,3,3,HA HAClose,14,as supplied,different,different,different,different,values differ,512,0,512,0,0,0
+645,Autocorrelation,quant,ACF,1,1,ACF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+660,Partial Autocorrelation,quant,PACF,0,0,PACF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+670,Harmonic Mean,quant,HARMEAN,0,0,HARMEAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+671,Interpolated Quantile or Percentile,quant,PERCENTILE,2,2,PERCENTILE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+671,Interpolated Quantile or Percentile,quant,QUANTILE,1,1,QUANTILE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+672,Interquartile Range,quant,IQR,1,1,IQR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+673,Jarque–Bera Statistic,quant,JB,1,1,JB,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+674,Kurtosis,quant,KURTOSIS,0,0,KURTOSIS,14,as supplied,different,different,different,different,values differ,371,13,376,13,13,13
+675,Mean Absolute Deviation,quant,MEANDEV,0,0,AVGDEV,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+678,One-Sample t-Statistic,quant,ZTEST,0,0,ZTEST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+680,Polynomial Regression,quant,POLYFIT,0,0,POLYFIT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+681,Rolling Mode,quant,MODE,0,0,MODE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+683,Shannon Entropy,quant,ENTROPY,1,1,ENTROPY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+684,Skewness,quant,SKEW,0,0,SKEW,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+685,Standard Deviation,quant,STDDEV,0,0,STDDEV,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+686,Standard Error of Regression,quant,STDERR,1,1,STDERR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+688,Theil T Index,quant,THEIL,0,0,THEIL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+690,Trimmed Mean,quant,TRIM,0,0,TRIM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+691,Variance,quant,VARIANCE,0,0,VAR,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+692,Winsorized Mean,quant,WINS,0,0,WINS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+693,Z-Score,quant,ZSCORE,0,0,ZSCORE,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+718,Acceleration,quant,ACCEL,0,0,ACCEL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+719,Continuous Wavelet Transform,quant,CWT,0,0,CWT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+721,Discrete Wavelet Transform,quant,DWT,0,0,A4,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+722,Exponential Decay,quant,EDECAY,0,0,EDECAY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+723,Fast Fourier Transform Cycle Detector,quant,FFT,0,0,FFT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+724,Finite-Difference Slope,quant,SLOPE,0,0,SLOPE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+725,Inverse FFT Low-Pass Filter,quant,IFFT,0,0,IFFT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+726,Jerk,quant,JERK,0,0,JERK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+727,Lag,quant,LAG,0,0,LAG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+728,Linear Decay,quant,DECAY,0,0,DECAY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+729,Linear Scaling,quant,LINEARTRANS,0,0,LINEARTRANS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+730,Logistic Sigmoid,quant,SIGMOID,0,0,SIGMOID,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+731,Rectified Linear Unit,quant,RELU,0,0,RELU,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+732,Rolling Maximum,quant,HIGHEST,0,0,MAX,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+733,Rolling Maximum Index,quant,MAXINDEX,0,0,MAXINDEX,14,as supplied,different,different,different,different,values differ,498,13,497,13,13,13
+734,Rolling Minimum,quant,LOWEST,0,0,MIN,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+735,Rolling Minimum Index,quant,MININDEX,0,0,MININDEX,14,as supplied,different,different,different,different,values differ,499,13,499,13,13,13
+736,Rolling Min–Max Normalization,quant,NORMALIZE,1,1,NORMALIZE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+737,Rolling Sum,quant,SUM,0,0,SUM,14,as supplied,different,different,different,different,leading gaps differ,0,13,0,13,13,13
+738,Beta Distribution,quant,BETADIST,0,0,BETADIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+739,Binomial Distribution,quant,BINOMDIST,0,0,BINOMDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+740,Exponential Distribution,quant,EXPDIST,0,0,EXPDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+741,F Distribution,quant,FDIST,0,0,FDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+742,Gamma Distribution,quant,GAMMADIST,0,0,GAMMADIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+743,Lognormal Distribution,quant,LOGNORMDIST,0,0,LOGNORMDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+744,Normal Distribution,quant,NORMDIST,0,0,NORMDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+745,Poisson Distribution,quant,POISSONDIST,0,0,POISSONDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+746,Student’s t Distribution,quant,TDIST,0,0,TDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+747,Weibull Distribution,quant,WEIBULLDIST,0,0,WEIBULLDIST,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+755,Exponential,quant,EXPTRANS,0,0,EXP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+764,Natural Logarithm,quant,LOGTRANS,0,0,LN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+768,Square Root,quant,SQRTTRANS,0,0,SQRT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+43,Convolution Moving Average,quant,CONV,0,0,CONV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+73,Tukey Window Moving Average,quant,TUKEY_W,0,0,TUKEY_W,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+80,Cascaded Band-Pass Filter,quant,BPF,0,0,BPF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+3,Arnaud Legoux Moving Average (ALMA),pandas,alma:ALMA_14_6.0_0.85,2,2,Pandas ALMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+6,Double Exponential Moving Average (DEMA),pandas,dema:DEMA_14,0,0,DEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+9,Exponential Moving Average (EMA),pandas,ema:EMA_14,0,0,EMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+11,Fractal Adaptive Moving Average (FRAMA),pandas,frama:FRAMA_14,0,0,FRAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+15,Holt–Winters Moving Average,pandas,hwma:HWMA_0.2_0.1_0.1,1,1,Pandas HWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+16,Hull Moving Average (HMA),pandas,hma:HMA_14,0,0,HMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+17,Jurik Moving Average (JMA),pandas,jma:JMA_14_0,1,1,Pandas JMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+18,Kaufman Adaptive Moving Average (KAMA),pandas,kama:KAMA_14_2_30,0,0,KAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_14,0,0,MMAR p,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_19,1,1,MMAR p+5,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,18,18
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_24,2,2,MMAR p+10,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,23,23
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_29,3,3,MMAR p+15,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,28,28
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_34,4,4,MMAR p+20,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+19,Madrid Moving Average Ribbon,pandas,mmar:MMAR_39,5,5,MMAR p+25,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,38,38
+20,McGinley Dynamic,pandas,mcgd:MCGD_14,3,3,Pandas MCGD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+21,MESA Adaptive Moving Average (MAMA),pandas,mama:MAMA_0.5_0.05,0,0,MAMA MAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,32,32
+21,MESA Adaptive Moving Average (MAMA),pandas,mama:FAMA_0.5_0.05,1,1,MAMA FAMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,32,32
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_1_length14,1,1,RAIN 1,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_2_length14,2,2,RAIN 2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_3_length14,3,3,RAIN 3,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,39,39
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_4_length14,4,4,RAIN 4,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,52,52
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_5_length14,5,5,RAIN 5,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,65,65
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_6_length14,6,6,RAIN 6,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,78,78
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_7_length14,7,7,RAIN 7,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,91,91
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_8_length14,8,8,RAIN 8,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,104,104
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_9_length14,9,9,RAIN 9,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,117,117
+24,Rainbow Moving Average,pandas,rainbow:RAINBOW_10_length14,10,10,RAIN 10,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,130,130
+25,Rolling Median,pandas,median:MEDIAN_14,0,0,MEDIAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+26,Simple Moving Average (SMA),pandas,sma:SMA_14,0,0,SMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+27,Sine-Weighted Moving Average,pandas,sinwma:SINWMA_14,0,0,SINEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+28,Symmetrically Weighted Moving Average,pandas,swma:SWMA_14,2,2,Pandas SWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+31,Triangular Moving Average (TRIMA),pandas,trima:TRIMA_14,0,0,TRIMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+32,Triple Exponential Moving Average (TEMA),pandas,tema:TEMA_14,0,0,TEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,39,39
+33,Variable Index Dynamic Average (VIDYA),pandas,vidya:VIDYA_14,3,3,Pandas VIDYA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+36,Volume-Weighted Moving Average (VWMA),pandas,vwma:VWMA_14,0,0,VWMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+37,Weighted Moving Average (WMA),pandas,wma:WMA_14,0,0,WMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",pandas,rma:RMA_14,0,0,RMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+47,Fibonacci Weighted Moving Average,pandas,fwma:FWMA_14,1,1,Fibonacci full,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+56,Linear Regression Angle,pandas,linregangle:LRa_14,0,0,LINEARREG_ANGLE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+57,Linear Regression Endpoint (LSMA),pandas,linreg:LR_14,0,0,LINEARREG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+58,Linear Regression Intercept,pandas,linregintercept:LRb_14,0,0,LINEARREG_INTERCEPT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+59,Linear Regression Slope,pandas,linregslope:LRm_14,0,0,LINEARREG_SLOPE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+64,Pascal Weighted Moving Average,pandas,pwma:PWMA_14,1,1,Pascal full,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+72,Time Series Forecast (TSF),pandas,tsf:TSF_14,0,0,TSF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+81,Center of Gravity Oscillator,pandas,cg:CG_14,0,0,CG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+83,Detrended Synthetic Price,pandas,dsp:DSP_14,1,1,Pandas DSP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+85,Ehlers Band-Pass Filter,pandas,swak_bp:SWAKBP_14_0.1,1,1,Pandas SWAK BP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+95,Ehlers Super Smoother,pandas,ssf:SSF_14_2,3,3,Pandas SSF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+103,Hilbert Dominant Cycle Period,pandas,ht_dcperiod:HT_DCPERIOD,0,0,HT_DCPERIOD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,32,32
+104,Hilbert Dominant Cycle Phase,pandas,ht_dcphase:HT_DCPHASE,0,0,HT_DCPHASE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,63,63
+105,Hilbert Instantaneous Trendline,pandas,ht_trendline:HT_TRENDLINE,0,0,HT_TRENDLINE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,63,63
+106,Hilbert Phasor Components,pandas,ht_phasor:HT_PHASOR_INPHASE,0,0,HT_PHASOR InPhase,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,32,32
+106,Hilbert Phasor Components,pandas,ht_phasor:HT_PHASOR_QUAD,1,1,HT_PHASOR Quadrature,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,32,32
+107,Hilbert Sine Wave,pandas,ht_sine:HT_SINE,0,0,HT_SINE Sine,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,63,63
+107,Hilbert Sine Wave,pandas,ht_sine:HT_LEADSINE,1,1,HT_SINE LeadSine,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,63,63
+108,Hilbert Trend Mode,pandas,ht_trendmode:HT_TRENDMODE,3,3,Pandas HT TRENDMODE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+111,MESA Sine Wave,pandas,msw:MSW_SINE_5,2,2,MSW Sine (5),14,as supplied,match,match,match,match,unchanged match,0,0,0,0,5,5
+111,MESA Sine Wave,pandas,msw:MSW_LEAD_5,3,3,MSW Lead (5),14,as supplied,match,match,match,match,unchanged match,0,0,0,0,5,5
+112,One-Pole High-Pass Filter,pandas,swak_hp:SWAKHP_14,1,1,Pandas SWAK HP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+116,Two-Pole High-Pass Filter,pandas,swak_2php:SWAK2PHP_14,3,3,Pandas SWAK 2PHP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+144,Two-Pole Butterworth Filter,pandas,swak_butter:SWAKBUTTER_14,0,0,SWAK_BUTTER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+145,Two-Pole Gaussian Filter,pandas,swak_gauss:SWAKGAUSS_14,0,0,SWAK_GAUSS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+151,"Chande Momentum Oscillator, Unsmoothed",pandas,cmo:CMO_14,0,0,CMOU,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+152,Commodity Channel Index (CCI),pandas,cci:CCI_14_0.015,0,0,CCI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+154,Connors RSI,pandas,crsi:CRSI_14_2_100,0,0,CRSI,14,as supplied,different,different,different,different,values differ,411,0,411,0,101,101
+155,Coppock Curve,pandas,coppock:COPC_11_14_14,0,0,COPPOCK,14,as supplied,different,different,different,different,values differ,485,4,485,4,27,27
+156,Derivative Oscillator,pandas,dosc:DOSC_14_5_3_9,0,0,DOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,28,28
+157,"Disparity Index (BIAS, Kairi Relative Index)",pandas,bias:BIAS_SMA_14,0,0,DISPARITY,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+162,Intraday Momentum Index,pandas,imi:IMI_14,0,0,IMI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+164,Know Sure Thing (KST),pandas,kst:KST_10_15_20_30_10_10_10_15,0,0,KST KST,14,as supplied,different,different,different,different,leading gaps differ,0,8,0,8,52,52
+164,Know Sure Thing (KST),pandas,kst:KSTs_9,0,1,KST KSTSignal,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,52,52
+165,Laguerre RSI,pandas,lrsi:LRSI_14,0,0,LRSI,14,as supplied,different,different,different,different,values differ,447,2,423,2,3,3
+166,Log Return,pandas,log_return:LOGRET_14,0,0,Wickra LogReturn,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+167,Momentum (MOM),pandas,mom:MOM_14,0,0,MOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+169,"Price Ratio (ROCR, ROCR100)",pandas,rocr:ROCR_14,0,0,ROCR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+169,"Price Ratio (ROCR, ROCR100)",pandas,rocr100:ROCR100_14,0,1,ROCR100,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQE_14_5_4.236,0,0,Trailing line,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,71,71
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQE_14_5_4.236_RSIMA,0,1,Smoothed RSI,14,as supplied,different,different,different,different,leading gaps differ,0,53,0,53,71,71
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEl_14_5_4.236,0,0,Trailing line,14,as supplied,different,different,different,different,other gap or missing evidence,0,200,0,204,71,71
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEs_14_5_4.236,0,0,Trailing line,14,as supplied,different,different,different,different,other gap or missing evidence,0,241,0,237,111,83
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEb_l_14_5_4.236,0,0,Trailing line,14,as supplied,different,different,different,different,values differ,200,0,204,0,71,71
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEb_s_14_5_4.236,0,0,Trailing line,14,as supplied,different,different,different,different,values differ,241,0,237,0,71,71
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEd_14_5_4.236,0,0,Trailing line,14,as supplied,different,different,different,different,values differ,441,0,441,0,71,71
+171,"Rate of Change (ROC, fractional or percent)",pandas,roc:ROC_14,0,0,ROC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+171,"Rate of Change (ROC, fractional or percent)",pandas,rocp:ROCP_14,0,1,ROCP,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+171,"Rate of Change (ROC, fractional or percent)",pandas,percent_return:PCTRET_14,0,1,ROCP,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+173,Relative Strength Index (RSI),pandas,rsi:RSI_14,0,0,RSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+174,Relative Strength Xtra (RSX),pandas,rsx:RSX_14,0,0,Wickra Rsx,14,as supplied,different,different,different,different,values differ,99,13,92,13,27,27
+177,SMI Ergodic Indicator,pandas,smi:SMI_5_20_5,0,0,Pandas TA SMI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,24,24
+177,SMI Ergodic Indicator,pandas,smi:SMIs_5_20_5,1,1,Pandas TA SMI signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,28,28
+177,SMI Ergodic Indicator,pandas,smi:SMIo_5_20_5,2,2,Pandas TA SMI histogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,28,28
+180,True Strength Index (TSI),pandas,tsi:TSI_13_25_13,0,0,TSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,37,37
+180,True Strength Index (TSI),pandas,tsi:TSIs_13_25_13,0,0,TSI,14,as supplied,different,different,different,different,values differ,463,12,463,12,49,49
+183,Absolute Price Oscillator,pandas,apo:APO_12_26,0,0,APO,14,as supplied,different,different,different,different,values differ,487,0,487,0,25,25
+184,Accelerator Oscillator,pandas,ac:AC_5_34_5,0,0,AC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,37,37
+185,Awesome Oscillator,pandas,ao:AO_5_34,0,0,AO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+187,Balance of Power,pandas,bop:BOP,0,0,BOP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+188,BRAR Sentiment Ratio,pandas,brar:AR_14,1,1,Pandas TA AR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+188,BRAR Sentiment Ratio,pandas,brar:BR_14,0,0,Pandas TA BR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+190,Detrended Price Oscillator,pandas,dpo:DPO_14,0,0,DPO,14,as supplied,different,different,different,different,values differ,491,16,491,16,13,13
+192,Dorsey Inertia,pandas,inertia:INERTIA_14_14,0,0,Wickra Inertia,14,as supplied,different,different,different,different,values differ,473,0,473,0,39,39
+194,Elder Ray Index,pandas,eri:BULLP_14,0,0,ERI BullPower,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+194,Elder Ray Index,pandas,eri:BEARP_14,0,1,ERI BearPower,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+195,Extended MACD,pandas,macdext:MACDEXT_12_26_9,0,0,MACDEXT MACD,14,as supplied,different,different,different,different,values differ,479,8,479,8,33,33
+195,Extended MACD,pandas,macdext:MACDEXTs_12_26_9,0,0,MACDEXT MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+195,Extended MACD,pandas,macdext:MACDEXTh_12_26_9,0,0,MACDEXT MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+196,Fisher Transform,pandas,fisher:FISHERT_14_1,0,0,FISHER Fisher,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+196,Fisher Transform,pandas,fisher:FISHERTs_14_1,0,1,FISHER Trigger,14,as supplied,different,different,different,different,leading gaps differ,0,1,0,1,14,14
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIX_9_9,0,0,MACDFIX MACD,14,as supplied,different,different,different,different,values differ,479,8,479,8,33,33
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIXh_9_9,0,0,MACDFIX MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIXs_9_9,0,0,MACDFIX MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+199,Forecast Oscillator,pandas,fosc:FOSC_14,0,0,FOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+200,Internal Bar Strength,pandas,ibs:IBS,0,0,IBS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACD_12_26_9,0,0,MACD MACD,14,as supplied,different,different,different,different,values differ,92,8,96,8,33,33
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACDh_12_26_9,0,0,MACD MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACDs_12_26_9,0,0,MACD MACD,14,as supplied,different,different,different,different,values differ,479,0,479,0,33,33
+206,Percentage Price Oscillator,pandas,ppo:PPO_12_26_9,0,0,PPO,14,as supplied,different,different,different,different,values differ,487,0,487,0,25,25
+206,Percentage Price Oscillator,pandas,ppo:PPOh_12_26_9,0,0,PPO,14,as supplied,different,different,different,different,values differ,479,8,479,8,33,33
+206,Percentage Price Oscillator,pandas,ppo:PPOs_12_26_9,0,0,PPO,14,as supplied,different,different,different,different,values differ,479,8,479,8,33,33
+208,Pretty Good Oscillator,pandas,pgo:PGO_14,0,0,Wickra Pgo,14,as supplied,different,different,different,different,values differ,485,14,485,14,27,27
+209,Psychological Line,pandas,psl:PSL_14,0,0,PSY,14,as supplied,different,different,different,different,values differ,215,1,302,1,14,14
+210,Qstick,pandas,qstick:QS_14,0,0,QSTICK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+211,Relative Vigor Index,pandas,rvgi:RVGIh_14_4,2,2,Pandas TA RVGI histogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,19,19
+211,Relative Vigor Index,pandas,rvgi:RVGI_14_4,0,0,Wickra Rvi,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,16,16
+211,Relative Vigor Index,pandas,rvgi:RVGIs_14_4,1,1,Pandas TA RVI signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,19,19
+212,Schaff Trend Cycle,pandas,stc:STC_10_12_26_0.5,0,0,STC,14,as supplied,different,different,different,different,values differ,444,24,445,24,67,67
+212,Schaff Trend Cycle,pandas,stc:STCmacd_10_12_26_0.5,0,0,STC,14,as supplied,different,different,different,different,values differ,445,42,445,42,67,67
+212,Schaff Trend Cycle,pandas,stc:STCstoch_10_12_26_0.5,0,0,STC,14,as supplied,different,different,different,different,values differ,441,33,445,33,67,67
+213,Time Series Forecast Oscillator,pandas,cfo:CFO_14,0,0,Wickra TsfOscillator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+214,TRIX,pandas,trix:TRIX_14_9,0,0,TRIX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+214,TRIX,pandas,trix:TRIXs_14_9,0,0,TRIX,14,as supplied,different,different,different,different,values differ,464,8,464,8,48,48
+215,TRIX Histogram,pandas,trixh:TRIX_14_9,0,0,Pandas TA TRIX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+215,TRIX Histogram,pandas,trixh:TRIXs_14_9,1,1,Pandas TA TRIX signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,48,48
+215,TRIX Histogram,pandas,trixh:TRIXh_14_9,2,2,Pandas TA TRIX histogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,48,48
+217,Ultimate Oscillator,pandas,uo:UO_7_14_28,0,0,ULTOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,28,28
+219,Volume-Weighted MACD,pandas,vwmacd:VWMACD_12_26_9,3,3,Pandas TA VWMACD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+219,Volume-Weighted MACD,pandas,vwmacd:VWMACDh_12_26_9,5,5,Pandas TA VW histogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+219,Volume-Weighted MACD,pandas,vwmacd:VWMACDs_12_26_9,4,4,Pandas TA VW signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+220,WaveTrend Oscillator,pandas,wavetrend:WT_10_21_4,0,0,WAVETREND WT1,14,as supplied,different,different,different,different,leading gaps differ,0,3,0,3,41,41
+220,WaveTrend Oscillator,pandas,wavetrend:WTs_10_21_4,0,1,WAVETREND WT2,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,41,41
+224,Fast Stochastic Oscillator,pandas,stochf:STOCHFk_5_3,0,0,STOCHF FastK,14,as supplied,different,different,different,different,leading gaps differ,0,2,0,2,6,6
+224,Fast Stochastic Oscillator,pandas,stochf:STOCHFd_5_3,0,1,STOCHF FastD,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,6,6
+227,KDJ Oscillator,pandas,kdj:K_14_3,0,0,KDJ K,14,as supplied,different,different,different,different,values differ,497,3,497,3,15,15
+227,KDJ Oscillator,pandas,kdj:D_14_3,0,0,KDJ K,14,as supplied,different,different,different,different,values differ,495,5,495,5,17,17
+227,KDJ Oscillator,pandas,kdj:J_14_3,0,0,KDJ K,14,as supplied,different,different,different,different,values differ,495,5,495,5,17,17
+229,Premier Stochastic Oscillator,pandas,pso:PSO_14_5,0,0,PSO,14,as supplied,different,different,different,different,values differ,491,6,491,6,21,21
+230,Regression Projection Oscillator,pandas,po:PO_14,0,0,Pandas TA PO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+231,Slow Stochastic Oscillator,pandas,stoch:STOCHk_14_3_3,0,0,STOCH SlowK,14,as supplied,different,different,different,different,values differ,495,7,496,7,15,15
+231,Slow Stochastic Oscillator,pandas,stoch:STOCHd_14_3_3,0,0,STOCH SlowK,14,as supplied,different,different,different,different,values differ,495,9,495,9,17,17
+234,Stochastic Momentum Index (SMI),pandas,stoch_mi:STOCHMI_14_2_25_9,0,0,SMI SMI,14,as supplied,different,different,different,different,leading gaps differ,0,8,0,8,46,46
+234,Stochastic Momentum Index (SMI),pandas,stoch_mi:STOCHMIs_14_2_25_9,0,1,SMI SMISignal,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,46,46
+235,Stochastic RSI,pandas,stochrsi:STOCHRSIk_14_14_3_3,0,0,STOCHRSI FastK,14,as supplied,different,different,different,different,values differ,464,9,436,9,29,29
+235,Stochastic RSI,pandas,stochrsi:STOCHRSId_14_14_3_3,0,0,STOCHRSI FastK,14,as supplied,different,different,different,different,values differ,476,11,464,11,31,31
+237,Williams %R,pandas,willr:WILLR_14,0,0,WILLR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+238,Accumulative Swing Index,pandas,asi:ASI,0,0,ASI,14,as supplied,different,different,different,different,leading gaps differ,0,1,0,1,1,1
+239,Archer Moving Averages Trends,pandas,amat:AMATe_LR_8_21_2,0,0,Pandas TA AMAT long,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,22,22
+239,Archer Moving Averages Trends,pandas,amat:AMATe_SR_8_21_2,1,1,Pandas TA AMAT short,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,22,22
+241,Aroon Up and Down,pandas,aroon:AROOND_14,0,0,AROON AroonDown,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+241,Aroon Up and Down,pandas,aroon:AROONU_14,0,1,AROON AroonUp,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+241,Aroon Up and Down,pandas,aroon:AROONOSC_14,0,0,AROON AroonDown,14,as supplied,different,different,different,different,values differ,482,0,487,0,14,14
+242,Average Directional Index (ADX),pandas,adx:ADX_14,0,0,ADX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+242,Average Directional Index (ADX),pandas,adx:DMP_14,0,0,ADX,14,as supplied,different,different,different,different,values differ,485,13,485,13,27,27
+242,Average Directional Index (ADX),pandas,adx:DMN_14,0,0,ADX,14,as supplied,different,different,different,different,values differ,485,13,485,13,27,27
+243,Average Directional Index Rating,pandas,adxr:ADXR_14,0,0,ADXR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+243,Average Directional Index Rating,pandas,adxr:DMP_14,0,0,ADXR,14,as supplied,different,different,different,different,values differ,472,26,472,26,40,40
+243,Average Directional Index Rating,pandas,adxr:DMN_14,0,0,ADXR,14,as supplied,different,different,different,different,values differ,472,26,472,26,40,40
+245,Choppiness Index,pandas,chop:CHOP_14_1_100,0,0,CHOP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+247,Correlation Trend Indicator,pandas,cti:CTI_14,0,0,CTI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+248,Directional Movement Index (DX),pandas,dx:DX_14,0,0,DX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+253,Ichimoku Cloud,pandas,ichimoku:ISA_9,0,2,ICHIMOKU SenkouSpanA,14,as supplied,different,different,different,different,values differ,461,0,461,0,51,51
+253,Ichimoku Cloud,pandas,ichimoku:ISB_26,0,3,ICHIMOKU SenkouSpanB,14,as supplied,different,different,different,different,values differ,435,26,435,26,77,77
+253,Ichimoku Cloud,pandas,ichimoku:ITS_9,0,0,ICHIMOKU TenkanSen,14,as supplied,different,different,different,different,leading gaps differ,0,43,0,43,51,51
+253,Ichimoku Cloud,pandas,ichimoku:IKS_26,0,1,ICHIMOKU KijunSen,14,as supplied,different,different,different,different,leading gaps differ,0,26,0,26,51,51
+253,Ichimoku Cloud,pandas,ichimoku:ICS_26,0,0,ICHIMOKU TenkanSen,14,as supplied,different,different,different,different,values differ,435,77,435,77,51,51
+255,Kaufman Efficiency Ratio,pandas,er:ER_14,0,0,ER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+257,Negative Directional Movement (−DM),pandas,minus_dm:MINUS_DM_14,0,0,MINUS_DM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+260,Positive Directional Movement (+DM),pandas,plus_dm:PLUS_DM_14,0,0,PLUS_DM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+266,True Range Box Choppiness Index,pandas,choptr:CHOPTR_14,0,0,CHOPTR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+267,TTM Trend,pandas,ttm_trend:TTM_TRND_14,0,2,Pandas TA ttm_trend,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+268,Vertical Horizontal Filter,pandas,vhf:VHF_14,0,0,VHF,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+269,Vortex Indicator,pandas,vortex:VTXP_14,0,0,VORTEX PlusVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+269,Vortex Indicator,pandas,vortex:VTXM_14,0,1,VORTEX MinusVI,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+270,Wilder Swing Index,pandas,si:SI,0,0,SI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+274,Chande Kroll Stop,pandas,cksp:CKSPl_10_1_9,0,0,CKSP HighStop,10,as supplied,different,different,match,match,corrected probe,0,0,0,0,18,18
+274,Chande Kroll Stop,pandas,cksp:CKSPs_10_1_9,0,1,CKSP LowStop,10,as supplied,different,different,match,match,corrected probe,0,0,0,0,18,18
+275,Chandelier Exit,pandas,ce:CE_L_14_3.0,0,0,CE RealLong,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+275,Chandelier Exit,pandas,ce:CE_S_14_3.0,0,1,CE RealShort,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+278,Extended Parabolic SAR,pandas,sarext:SAREXT,0,0,SAREXT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+279,Gann High–Low Activator,pandas,hilo:HILO_13_21,0,0,Wickra HiLoActivator,14,as supplied,different,different,different,different,values differ,491,7,492,6,21,20
+279,Gann High–Low Activator,pandas,hilo:HILOl_13_21,0,0,Wickra HiLoActivator,14,as supplied,different,different,different,different,values differ,332,166,300,198,31,20
+279,Gann High–Low Activator,pandas,hilo:HILOs_13_21,0,0,Wickra HiLoActivator,14,as supplied,different,different,different,different,values differ,159,339,192,306,21,21
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARl_0.02_0.2,0,0,SAR,14,as supplied,different,different,different,different,other gap or missing evidence,0,191,0,229,4,1
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARs_0.02_0.2,0,0,SAR,14,as supplied,different,different,different,different,other gap or missing evidence,0,320,0,282,1,3
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARaf_0.02_0.2,0,0,SAR,14,as supplied,different,different,different,different,values differ,511,1,511,1,1,1
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARr_0.02_0.2,0,0,SAR,14,as supplied,different,different,different,different,values differ,511,1,511,1,1,1
+284,Price Max (PMax),pandas,pmax:PMAX_E_14_3.0,0,0,Stop,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+287,SuperTrend,pandas,supertrend:SUPERT_14_3.0,0,0,SUPERTREND Supertrend,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+287,SuperTrend,pandas,supertrend:SUPERTd_14_3.0,0,1,SUPERTREND Trend,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,14,14
+287,SuperTrend,pandas,supertrend:SUPERTl_14_3.0,0,0,SUPERTREND Supertrend,14,as supplied,different,different,different,different,other gap or missing evidence,0,146,0,154,14,14
+287,SuperTrend,pandas,supertrend:SUPERTs_14_3.0,0,0,SUPERTREND Supertrend,14,as supplied,different,different,different,different,other gap or missing evidence,0,352,0,344,21,24
+307,TD Setup and Consecutive Close Count,pandas,td_seq:TD_SEQ_UPa,0,0,Wickra TdSetup,14,as supplied,different,different,different,different,values differ,280,228,263,245,4,4
+307,TD Setup and Consecutive Close Count,pandas,td_seq:TD_SEQ_DNa,0,0,Wickra TdSetup,14,as supplied,different,different,different,different,values differ,30,280,32,263,10,5
+310,Average Daily Range (ADR),pandas,adr:ADR_14,0,0,ADR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+311,Average True Range (ATR),pandas,atr:ATRr_14,0,0,ATR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+312,Chaikin Volatility,pandas,cvi:CVI_14,0,0,CVI,14,as supplied,different,different,different,different,values differ,485,4,485,4,27,27
+315,Elder’s Thermometer,pandas,thermo:THERMO_14_2_0.5,0,0,Pandas TA THERMO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+315,Elder’s Thermometer,pandas,thermo:THERMOma_14_2_0.5,1,1,Pandas TA Thermometer EMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+315,Elder’s Thermometer,pandas,thermo:THERMOl_14_2_0.5,2,2,Pandas TA Thermometer long,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+315,Elder’s Thermometer,pandas,thermo:THERMOs_14_2_0.5,3,3,Pandas TA Thermometer short,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+319,Historical Close-to-Close Volatility,pandas,hvol:HVOL_14,0,0,HV,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+319,Historical Close-to-Close Volatility,pandas,avolume:AVOLUME_14,0,0,HV,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+321,Mass Index,pandas,massi:MASSI_9_25,0,0,MASSI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,40,40
+323,Normalized ATR,pandas,natr:NATR_14,0,0,NATR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+329,Relative Volatility Index,pandas,rvi:RVI_14,0,0,RVI,14,as supplied,different,different,different,different,values differ,486,4,486,4,26,26
+331,Rogers–Satchell Volatility,pandas,rogerssatchell:RS_14,0,0,ROGERSSATCHELL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+332,True Range,pandas,true_range:TRUERANGE_1,0,0,TRANGE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+333,"Ulcer Index, Rolling High",pandas,ui:UI_14,0,0,ULCER_ROLL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,26,26
+341,"Aberration Bands, True Range",pandas,aberration:ABER_ZG_14_15,0,0,Pandas TA ABER center,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+341,"Aberration Bands, True Range",pandas,aberration:ABER_SG_14_15,1,1,Pandas TA ABER upper,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+341,"Aberration Bands, True Range",pandas,aberration:ABER_XG_14_15,2,2,Pandas TA ABER lower,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+341,"Aberration Bands, True Range",pandas,aberration:ABER_ATR_14_15,3,3,Pandas TA ABER ATR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,15,15
+342,Acceleration Bands,pandas,accbands:ACCBL_14,0,2,ACCBANDS RealLowerBand,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+342,Acceleration Bands,pandas,accbands:ACCBM_14,0,1,ACCBANDS RealMiddleBand,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+342,Acceleration Bands,pandas,accbands:ACCBU_14,0,0,ACCBANDS RealUpperBand,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+346,Bollinger Bands,pandas,bbands:BBL_14_2.0,0,2,BBANDS RealLowerBand,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+346,Bollinger Bands,pandas,bbands:BBM_14_2.0,0,1,BBANDS RealMiddleBand,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+346,Bollinger Bands,pandas,bbands:BBU_14_2.0,0,0,BBANDS RealUpperBand,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+346,Bollinger Bands,pandas,bbands:BBB_14_2.0,0,0,BBANDS RealUpperBand,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+346,Bollinger Bands,pandas,bbands:BBP_14_2.0,0,0,BBANDS RealUpperBand,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+353,Donchian Channel (Price Channel),pandas,donchian:DCL_20_20,0,2,DONCHIAN RealLowerBand,20,as supplied,different,different,match,match,corrected probe,0,0,0,0,19,19
+353,Donchian Channel (Price Channel),pandas,donchian:DCM_20_20,0,1,DONCHIAN RealMiddleBand,20,as supplied,different,different,match,match,corrected probe,0,0,0,0,19,19
+353,Donchian Channel (Price Channel),pandas,donchian:DCU_20_20,0,0,DONCHIAN RealUpperBand,20,as supplied,different,different,match,match,corrected probe,0,0,0,0,19,19
+358,Holt–Winters Channel,pandas,hwc:HWM,0,0,Pandas TA HWC midpoint,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+358,Holt–Winters Channel,pandas,hwc:HWU,1,1,Pandas TA HWC upper,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+358,Holt–Winters Channel,pandas,hwc:HWL,2,2,Pandas TA HWC lower,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+361,Keltner Channel,pandas,kc:KCLe_14_2,0,0,KC RealUpperBand,14,as supplied,different,different,different,different,values differ,498,1,498,1,14,14
+361,Keltner Channel,pandas,kc:KCBe_14_2,0,4,Wickra Keltner middle,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+361,Keltner Channel,pandas,kc:KCUe_14_2,0,0,KC RealUpperBand,14,as supplied,different,different,different,different,values differ,498,1,498,1,14,14
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_20_2.0_20_2_1.5_1,0,0,Pandas TA SQZPRO momentum,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,17,17
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_ON_WIDE,1,1,Pandas TA SQZPRO on wide,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,20,20
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_ON_NORMAL,2,2,Pandas TA SQZPRO on normal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,20,20
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_ON_NARROW,3,3,Pandas TA SQZPRO on narrow,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,20,20
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_OFF,4,4,Pandas TA SQZPRO off,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,20,20
+368,Squeeze Pro,pandas,squeeze_pro:SQZPRO_NO,5,5,Pandas TA SQZPRO no squeeze,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,20,20
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_20_2.0_20_1.5,0,0,SQZMOM Momentum,14,as supplied,different,different,different,different,values differ,474,21,474,21,38,38
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_ON,0,0,SQZMOM Momentum,14,as supplied,different,different,different,different,values differ,474,18,474,18,38,38
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_OFF,0,0,SQZMOM Momentum,14,as supplied,different,different,different,different,values differ,474,18,474,18,38,38
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_NO,0,0,SQZMOM Momentum,14,as supplied,different,different,different,different,values differ,474,18,474,18,38,38
+376,Archer On-Balance Volume,pandas,aobv:OBV,0,0,OBV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+376,Archer On-Balance Volume,pandas,aobv:OBV_min_2,1,1,OBV_min_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+376,Archer On-Balance Volume,pandas,aobv:OBV_max_2,2,2,OBV_max_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+376,Archer On-Balance Volume,pandas,aobv:OBVe_4,3,3,OBVe_4,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,3,3
+376,Archer On-Balance Volume,pandas,aobv:OBVe_12,4,4,OBVe_12,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,11,11
+376,Archer On-Balance Volume,pandas,aobv:AOBV_LR_2,5,5,AOBV_LR_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+376,Archer On-Balance Volume,pandas,aobv:AOBV_SR_2,6,6,AOBV_SR_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+378,Chaikin Accumulation/Distribution Line,pandas,ad:ADo,1,1,ADo,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+379,Chaikin Money Flow,pandas,cmf:CMF_14,1,1,CMF Open,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+380,Chaikin Oscillator,pandas,adosc:ADOSC_3_10,2,2,Pandas ADOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,9,9
+382,Ease of Movement,pandas,eom:EOM_14_100000000,1,1,EOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+382,Ease of Movement,pandas,emv:EMV,2,2,EMV raw,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+383,Elder Force Index (Volume Force),pandas,efi:EFI_14,0,0,EFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+385,Klinger Volume Oscillator,pandas,kvo:KVO_34_55_13,3,3,Pandas KVO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,55,55
+385,Klinger Volume Oscillator,pandas,kvo:KVOs_34_55_13,4,4,Pandas KVO Signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,67,67
+387,Money Flow Index,pandas,mfi:MFI_14,0,0,MFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+388,Negative Volume Index,pandas,nvi:NVI_14,2,2,Pandas NVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+389,On-Balance Volume (OBV),pandas,obv:OBV,0,0,OBV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+390,Percentage Volume Oscillator,pandas,pvo:PVO_12_26_9,0,0,PVO,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,25,25
+390,Percentage Volume Oscillator,pandas,pvo:PVOh_12_26_9,1,1,PVO Histogram,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+390,Percentage Volume Oscillator,pandas,pvo:PVOs_12_26_9,2,2,PVO Signal,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,33,33
+391,Positive Volume Index,pandas,pvi:PVI_14,2,2,Pandas PVI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+393,Price–Volume Product,pandas,pvol:PVOL,0,0,Price–Volume Product,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+394,Price–Volume Rank,pandas,pvr:PVR,1,1,Pandas PVR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+395,"Price–Volume Trend (PVT, VPT)",pandas,pvt:PVT,1,1,Pandas PVT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+396,Relative Volume,pandas,rvol:RVOL_14,0,0,RVOL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+398,Session VWAP,pandas,vwap:VWAP_D,0,0,Session VWAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+405,Volume Flow Indicator,pandas,vfi:VFI_14,0,0,Volume Flow Indicator,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,45,45
+406,Volume Oscillator,pandas,vosc:VOSC_14_28,2,2,VOSC,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,27,27
+410,Williams Accumulation/Distribution,pandas,wad:WAD,1,1,WAD with warmup,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+412,Williams Market Facilitation Index,pandas,marketfi:MARKETFI,0,0,MARKETFI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_TC,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,256,0,257,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_PIVOT,0,1,CPR RealMiddleBand,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_BC,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,255,0,254,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_R1,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_R2,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_S1,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_S2,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH_PCT,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH_CLASS,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+416,Central Pivot Range,pandas,cpr:CPR_POSITION,0,0,CPR RealUpperBand,14,as supplied,different,different,different,different,values differ,511,0,511,0,1,1
+430,Liquidity Sweep,pandas,smc_sweep:SMC_SWEEP_14_1.5,0,0,Sweep,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+469,Volume Profile,pandas,vp:low_3,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+469,Volume Profile,pandas,vp:mean_3,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+469,Volume Profile,pandas,vp:high_3,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+469,Volume Profile,pandas,vp:pos_4,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+469,Volume Profile,pandas,vp:neg_4,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+469,Volume Profile,pandas,vp:total_4,0,0,Low,14,as supplied,different,different,different,different,other gap or missing evidence,0,499,0,499,-1,-1
+506,Average Price (OHLC4),pandas,avgprice:AVGPRICE,0,0,AVGPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+506,Average Price (OHLC4),pandas,ohlc4:OHLC4,0,0,AVGPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+509,Candle Z-Scores,pandas,cdl_z:open_Z_14_1,0,0,Open Z,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+509,Candle Z-Scores,pandas,cdl_z:high_Z_14_1,1,1,High Z,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+509,Candle Z-Scores,pandas,cdl_z:low_Z_14_1,2,2,Low Z,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+509,Candle Z-Scores,pandas,cdl_z:close_Z_14_1,3,3,Close Z,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+511,Median Price (HL2),pandas,medprice:MEDPRICE,0,0,MEDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+511,Median Price (HL2),pandas,hl2:HL2,0,0,MEDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+512,Price Distance,pandas,pdist:PDIST,0,0,Price Distance,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,1,1
+514,Rolling Midpoint,pandas,midpoint:MIDPOINT_14,0,0,MIDPOINT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+515,Rolling Midprice,pandas,midprice:MIDPRICE_14,0,0,MIDPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+516,Typical Price (HLC3),pandas,typprice:TYPPRICE,0,0,TYPPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+516,Typical Price (HLC3),pandas,hlc3:HLC3,0,0,TYPPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+517,Weighted Close,pandas,wcp:WCP,0,0,WCLPRICE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+522,Heikin-Ashi,pandas,ha:HA_open,0,0,HA HAOpen,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+522,Heikin-Ashi,pandas,ha:HA_high,1,1,HA HAHigh,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+522,Heikin-Ashi,pandas,ha:HA_low,2,2,HA HALow,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+522,Heikin-Ashi,pandas,ha:HA_close,3,3,HA HAClose,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+559,Doji,pandas,cdl_doji:CDL_DOJI_14_0.1,0,0,CDLDOJI,14,as supplied,different,different,different,different,values differ,1,10,2,10,10,10
+578,Inside Bar,pandas,cdl_inside:CDL_INSIDE,0,0,cdl_inside,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+635,Running Drawdown,pandas,drawdown:DD,3,3,DD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+635,Running Drawdown,pandas,drawdown:DD_PCT,1,1,DD_PCT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+635,Running Drawdown,pandas,drawdown:DD_LOG,4,4,DD_LOG,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+661,Pearson Correlation,pandas,correl:CORREL_14,0,0,CORREL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+662,Return Beta,pandas,beta:BETA_14,0,0,BETA,14,as supplied,different,different,different,different,values differ,498,0,498,0,14,14
+671,Interpolated Quantile or Percentile,pandas,quantile:QTL_14_0.5,0,0,RollingQuantile,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+674,Kurtosis,pandas,kurtosis:KURT_14,0,0,KURTOSIS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+675,Mean Absolute Deviation,pandas,mad:MAD_14,0,0,AVGDEV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+675,Mean Absolute Deviation,pandas,md:MD_14,0,0,AVGDEV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+679,Percentile Rank,pandas,percentrank:PERCENTRANK_14,0,0,PERCENTRANK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+683,Shannon Entropy,pandas,entropy:ENTP_14,2,2,entropy,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+684,Skewness,pandas,skew:SKEW_14,0,0,SKEW,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+685,Standard Deviation,pandas,stdev:STDEV_14,0,0,STDDEV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+687,Standard Error of the Mean,pandas,stderr:STDERR_14,0,0,stderr,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_LR,0,0,LR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_L_1,1,1,L_1,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_U_1,2,2,U_1,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_L_2,3,3,L_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_U_2,4,4,U_2,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_L_3,5,5,L_3,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+689,Thinkorswim Standard Deviation All,pandas,tos_stdevall:TOS_STDEVALL_14_U_3,6,6,U_3,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,498,498
+691,Variance,pandas,variance:VAR_14,0,0,VAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+693,Z-Score,pandas,zscore:ZS_14,0,0,ZSCORE,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+702,Decreasing Series,pandas,decreasing:DEC_14,0,0,decreasing,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+704,Increasing Series,pandas,increasing:INC_14,0,0,increasing,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_2CROWS,0,0,CDL2CROWS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3BLACKCROWS,1,1,CDL3BLACKCROWS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3INSIDE,2,2,CDL3INSIDE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3LINESTRIKE,3,3,CDL3LINESTRIKE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3OUTSIDE,4,4,CDL3OUTSIDE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3STARSINSOUTH,5,5,CDL3STARSINSOUTH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_3WHITESOLDIERS,6,6,CDL3WHITESOLDIERS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_ABANDONEDBABY,7,7,CDLABANDONEDBABY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_ADVANCEBLOCK,8,8,CDLADVANCEBLOCK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_BELTHOLD,9,9,CDLBELTHOLD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_BREAKAWAY,10,10,CDLBREAKAWAY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_CLOSINGMARUBOZU,11,11,CDLCLOSINGMARUBOZU,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_CONCEALBABYSWALL,12,12,CDLCONCEALBABYSWALL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_COUNTERATTACK,13,13,CDLCOUNTERATTACK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_DARKCLOUDCOVER,14,14,CDLDARKCLOUDCOVER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_DOJI_10_0.1,15,15,CDLDOJI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_DOJISTAR,16,16,CDLDOJISTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_DRAGONFLYDOJI,17,17,CDLDRAGONFLYDOJI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_ENGULFING,18,18,CDLENGULFING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_EVENINGDOJISTAR,19,19,CDLEVENINGDOJISTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_EVENINGSTAR,20,20,CDLEVENINGSTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_GAPSIDESIDEWHITE,21,21,CDLGAPSIDESIDEWHITE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_GRAVESTONEDOJI,22,22,CDLGRAVESTONEDOJI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HAMMER,23,23,CDLHAMMER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HANGINGMAN,24,24,CDLHANGINGMAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HARAMI,25,25,CDLHARAMI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HARAMICROSS,26,26,CDLHARAMICROSS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HIGHWAVE,27,27,CDLHIGHWAVE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HIKKAKE,28,28,CDLHIKKAKE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HIKKAKEMOD,29,29,CDLHIKKAKEMOD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_HOMINGPIGEON,30,30,CDLHOMINGPIGEON,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_IDENTICAL3CROWS,31,31,CDLIDENTICAL3CROWS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_INNECK,32,32,CDLINNECK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_INSIDE,33,33,CDLINSIDE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_INVERTEDHAMMER,34,34,CDLINVERTEDHAMMER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_KICKING,35,35,CDLKICKING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_KICKINGBYLENGTH,36,36,CDLKICKINGBYLENGTH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_LADDERBOTTOM,37,37,CDLLADDERBOTTOM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_LONGLEGGEDDOJI,38,38,CDLLONGLEGGEDDOJI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_LONGLINE,39,39,CDLLONGLINE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_MARUBOZU,40,40,CDLMARUBOZU,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_MATCHINGLOW,41,41,CDLMATCHINGLOW,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_MATHOLD,42,42,CDLMATHOLD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_MORNINGDOJISTAR,43,43,CDLMORNINGDOJISTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_MORNINGSTAR,44,44,CDLMORNINGSTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_ONNECK,45,45,CDLONNECK,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_PIERCING,46,46,CDLPIERCING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_RICKSHAWMAN,47,47,CDLRICKSHAWMAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_RISEFALL3METHODS,48,48,CDLRISEFALL3METHODS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_SEPARATINGLINES,49,49,CDLSEPARATINGLINES,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_SHOOTINGSTAR,50,50,CDLSHOOTINGSTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_SHORTLINE,51,51,CDLSHORTLINE,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_SPINNINGTOP,52,52,CDLSPINNINGTOP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_STALLEDPATTERN,53,53,CDLSTALLEDPATTERN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_STICKSANDWICH,54,54,CDLSTICKSANDWICH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_TAKURI,55,55,CDLTAKURI,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_TASUKIGAP,56,56,CDLTASUKIGAP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_THRUSTING,57,57,CDLTHRUSTING,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_TRISTAR,58,58,CDLTRISTAR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_UNIQUE3RIVER,59,59,CDLUNIQUE3RIVER,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_UPSIDEGAP2CROWS,60,60,CDLUPSIDEGAP2CROWS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+712,Candlestick Pattern Selector,pandas,cdl_pattern:CDL_XSIDEGAP3METHODS,61,61,CDLXSIDEGAP3METHODS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+713,Directional Movement Pair,pandas,dm:PLUS_DM_14,0,0,PLUS_DM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+713,Directional Movement Pair,pandas,dm:MINUS_DM_14,1,1,MINUS_DM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+715,Rolling Extreme Indices,pandas,minmaxindex:MINIDX_14,0,0,MINMAXINDEX MinIdx,14,as supplied,different,different,different,different,values differ,498,0,498,0,13,13
+715,Rolling Extreme Indices,pandas,minmaxindex:MAXIDX_14,0,0,MINMAXINDEX MinIdx,14,as supplied,different,different,different,different,values differ,499,0,499,0,13,13
+716,Rolling Minimum and Maximum,pandas,minmax:MIN_14,0,0,MINMAX Min,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+716,Rolling Minimum and Maximum,pandas,minmax:MAX_14,0,1,MINMAX Max,14,as supplied,different,different,match,match,corrected probe,0,0,0,0,13,13
+717,Zero-Lag Moving Average Selector,pandas,zlma:ZL_EMA_14,0,0,ZLEMA,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,19,19
+722,Exponential Decay,pandas,edecay:EDECAY_14,0,0,EDECAY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+724,Finite-Difference Slope,pandas,slope:SLOPE_14,1,1,slope,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,14,14
+728,Linear Decay,pandas,decay:LDECAY_14,0,0,DECAY,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+732,Rolling Maximum,pandas,rolling_max:MAX_14,0,0,MAX,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+733,Rolling Maximum Index,pandas,maxindex:MAXINDEX_14,0,0,MAXINDEX,14,as supplied,different,different,different,different,values differ,498,0,498,0,13,13
+734,Rolling Minimum,pandas,rolling_min:MIN_14,0,0,MIN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+735,Rolling Minimum Index,pandas,minindex:MININDEX_14,0,0,MININDEX,14,as supplied,different,different,different,different,values differ,498,0,498,0,13,13
+737,Rolling Sum,pandas,rolling_sum:SUM_14,0,0,SUM,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,13,13
+748,Absolute Value,pandas,npabs:ABS,0,0,npabs,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+749,Addition,pandas,add:ADD,0,0,ADD,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+750,Base-10 Logarithm,pandas,log10:LOG10,0,0,LOG10,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+751,Ceiling,pandas,ceil:CEIL,0,0,CEIL,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+752,Cosine,pandas,cos:COS,0,0,COS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+753,Degrees to Radians,pandas,torad:TORAD,0,0,torad,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+754,Division,pandas,div:DIV,0,0,DIV,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+755,Exponential,pandas,exp:EXP,0,0,EXP,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+756,Floor,pandas,floor:FLOOR,0,0,FLOOR,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+757,Hyperbolic Cosine,pandas,cosh:COSH,0,0,COSH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+758,Hyperbolic Sine,pandas,sinh:SINH,0,0,SINH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+759,Hyperbolic Tangent,pandas,tanh:TANH,0,0,TANH,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+760,Inverse Cosine,pandas,acos:ACOS,0,0,ACOS,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+761,Inverse Sine,pandas,asin:ASIN,0,0,ASIN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+762,Inverse Tangent,pandas,atan:ATAN,0,0,ATAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+763,Multiplication,pandas,mult:MULT,0,0,MULT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+764,Natural Logarithm,pandas,ln:LN,0,0,LN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+765,Radians to Degrees,pandas,todeg:TODEG,0,0,todeg,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+766,Rounding,pandas,npround:ROUND,0,0,npround,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+767,Sine,pandas,sin:SIN,0,0,SIN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+768,Square Root,pandas,sqrt:SQRT,0,0,SQRT,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+769,Subtraction,pandas,sub:SUB,0,0,SUB,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+770,Tangent,pandas,tan:TAN,0,0,TAN,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0
+771,Truncation,pandas,trunc:TRUNC,0,0,trunc,14,as supplied,match,match,match,match,unchanged match,0,0,0,0,0,0

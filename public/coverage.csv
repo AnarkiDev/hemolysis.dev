@@ -1,0 +1,1702 @@
+id,name,channel,output,status,derived_tests,tests,passed,failed,no_observations,bars,finite,mismatches,libraries,reports
+1,ADX Variable Moving Average,0,ADXVMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+2,Ahrens Moving Average,0,AHRENS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+3,Arnaud Legoux Moving Average (ALMA),0,ALMA,matched,0,5,5,0,0,20480,19904,0,TA-Lib,filters.json
+3,Arnaud Legoux Moving Average (ALMA),1,QuanTAlib ALMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+3,Arnaud Legoux Moving Average (ALMA),2,Pandas ALMA,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+4,Cumulative Moving Average,0,CMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+5,Deviation-Scaled Moving Average,0,DSMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+6,Double Exponential Moving Average (DEMA),0,DEMA,matched,0,7,7,0,0,21504,20300,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+6,Double Exponential Moving Average (DEMA),1,DEMA bias-adjusted,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,cross.json
+7,Elastic Volume-Weighted Moving Average,0,EVWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+7,Elastic Volume-Weighted Moving Average,1,Wickra Evwma,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+8,Exponential Hull Moving Average (EHMA),0,HEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+8,Exponential Hull Moving Average (EHMA),1,Wickra Ehma,matched,0,1,1,0,0,512,496,0,Wickra,cross.json
+9,Exponential Moving Average (EMA),0,EMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+9,Exponential Moving Average (EMA),1,EMA bias-adjusted,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+10,Following Adaptive Moving Average (FAMA),0,MAMA FAMA,matched,0,5,5,0,0,20480,20320,0,TA-Lib,filters.json
+11,Fractal Adaptive Moving Average (FRAMA),0,FRAMA,matched,0,6,6,0,0,20992,20396,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+11,Fractal Adaptive Moving Average (FRAMA),1,QuanTAlib FRAMA,matched,0,1,1,0,0,512,499,0,QuanTAlib,cross.json
+11,Fractal Adaptive Moving Average (FRAMA),2,Wickra Frama,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+12,Generalized DEMA,0,GDEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+13,Geometric Moving Average,0,GEOMEAN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+13,Geometric Moving Average,1,Geometric MA full,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+14,Holt Linear Smoothing,0,HOLT,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+15,Holt–Winters Moving Average,0,HWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+15,Holt–Winters Moving Average,1,Pandas HWMA,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+16,Hull Moving Average (HMA),0,HMA,matched,0,6,6,0,0,20992,20371,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+16,Hull Moving Average (HMA),1,QuanTAlib HMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+16,Hull Moving Average (HMA),2,Wickra Hma,matched,0,1,1,0,0,512,496,0,Wickra,cross.json
+17,Jurik Moving Average (JMA),0,JMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+17,Jurik Moving Average (JMA),1,Pandas JMA,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+18,Kaufman Adaptive Moving Average (KAMA),0,KAMA,matched,0,6,6,0,0,20992,20397,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+18,Kaufman Adaptive Moving Average (KAMA),1,QuanTAlib KAMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+18,Kaufman Adaptive Moving Average (KAMA),2,Wickra Kama,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+19,Madrid Moving Average Ribbon,0,MMAR p,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+19,Madrid Moving Average Ribbon,1,MMAR p+5,matched,0,1,1,0,0,512,494,0,Pandas TA Classic,cross.json
+19,Madrid Moving Average Ribbon,2,MMAR p+10,matched,0,1,1,0,0,512,489,0,Pandas TA Classic,cross.json
+19,Madrid Moving Average Ribbon,3,MMAR p+15,matched,0,1,1,0,0,512,484,0,Pandas TA Classic,cross.json
+19,Madrid Moving Average Ribbon,4,MMAR p+20,matched,0,1,1,0,0,512,479,0,Pandas TA Classic,cross.json
+19,Madrid Moving Average Ribbon,5,MMAR p+25,matched,0,1,1,0,0,512,474,0,Pandas TA Classic,cross.json
+20,McGinley Dynamic,0,MCGD,matched,0,5,5,0,0,20480,19904,0,TA-Lib,filters.json
+20,McGinley Dynamic,1,QuanTAlib MGDI,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+20,McGinley Dynamic,2,Wickra McGinleyDynamic,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+20,McGinley Dynamic,3,Pandas MCGD,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+21,MESA Adaptive Moving Average (MAMA),0,MAMA MAMA,matched,0,6,6,0,0,20992,20800,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+21,MESA Adaptive Moving Average (MAMA),1,MAMA FAMA,matched,0,6,6,0,0,20992,20800,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+21,MESA Adaptive Moving Average (MAMA),2,QuanTAlib MAMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+22,Modified Moving Average,0,MMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+23,Natural Moving Average,0,NMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+24,Rainbow Moving Average,0,RAIN composite,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+24,Rainbow Moving Average,1,RAIN 1,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,2,RAIN 2,matched,0,1,1,0,0,512,486,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,3,RAIN 3,matched,0,1,1,0,0,512,473,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,4,RAIN 4,matched,0,1,1,0,0,512,460,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,5,RAIN 5,matched,0,1,1,0,0,512,447,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,6,RAIN 6,matched,0,1,1,0,0,512,434,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,7,RAIN 7,matched,0,1,1,0,0,512,421,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,8,RAIN 8,matched,0,1,1,0,0,512,408,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,9,RAIN 9,matched,0,1,1,0,0,512,395,0,Pandas TA Classic,cross.json
+24,Rainbow Moving Average,10,RAIN 10,matched,0,1,1,0,0,512,382,0,Pandas TA Classic,cross.json
+25,Rolling Median,0,MEDIAN,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+25,Rolling Median,1,QuanTAlib MEDIAN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+26,Simple Moving Average (SMA),0,SMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+26,Simple Moving Average (SMA),1,QuanTAlib SMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+27,Sine-Weighted Moving Average,0,SINEMA,matched,0,2,2,0,0,1024,998,0,Pandas TA Classic | Wickra,cross.json
+27,Sine-Weighted Moving Average,1,QuanTAlib SINEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+28,Symmetrically Weighted Moving Average,0,SWMA,matched,0,5,5,0,0,20480,20465,0,TA-Lib,filters.json
+28,Symmetrically Weighted Moving Average,1,QuanTAlib SWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+28,Symmetrically Weighted Moving Average,2,Pandas SWMA,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+29,Tillson T3,0,T3,matched,0,5,5,0,0,20480,17024,0,TA-Lib,filters.json
+29,Tillson T3,1,T3 first close,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+30,Trend Regularity Adaptive Moving Average,0,TRAMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+31,Triangular Moving Average (TRIMA),0,TRIMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+31,Triangular Moving Average (TRIMA),1,QuanTAlib TRIMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+32,Triple Exponential Moving Average (TEMA),0,TEMA,matched,0,7,7,0,0,21504,19698,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+32,Triple Exponential Moving Average (TEMA),1,TEMA bias-adjusted,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+33,Variable Index Dynamic Average (VIDYA),0,VIDYA,matched,0,5,5,0,0,20480,20435,0,TA-Lib,filters.json
+33,Variable Index Dynamic Average (VIDYA),1,QuanTAlib VIDYA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+33,Variable Index Dynamic Average (VIDYA),2,Wickra Vidya,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+33,Variable Index Dynamic Average (VIDYA),3,Pandas VIDYA,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+34,Variable-Period Moving Average,0,MAVP,matched,0,5,5,0,0,20480,20335,0,TA-Lib,filters.json
+34,Variable-Period Moving Average,1,QuanTAlib MAVP,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+35,Volatility Adjusted Moving Average,0,VAMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+36,Volume-Weighted Moving Average (VWMA),0,VWMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+36,Volume-Weighted Moving Average (VWMA),1,QuanTAlib VWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+37,Weighted Moving Average (WMA),0,WMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+37,Weighted Moving Average (WMA),1,WMA expanding,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,cross.json
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",0,RMA,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",1,RMA bias-adjusted,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+39,Yang-Zhang Volatility Adjusted Moving Average,0,YZVAMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+40,Adaptive FIR Moving Average,0,AFIRMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+41,Bessel-Weighted Moving Average,0,BWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+42,Blackman Moving Average,0,BLMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+43,Convolution Moving Average,0,CONV,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+44,Cubic Regression Moving Average,0,CRMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+45,Double Weighted Moving Average,0,DWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+46,Ehlers Predictive Moving Average,0,PMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+46,Ehlers Predictive Moving Average,1,PMA Trigger,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+47,Fibonacci Weighted Moving Average,0,FWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+47,Fibonacci Weighted Moving Average,1,Fibonacci full,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+48,Gaussian Weighted Moving Average,0,GWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+48,Gaussian Weighted Moving Average,1,QuanTAlib GAUSS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+49,Hamming Moving Average,0,HAMMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+50,Hann Moving Average,0,HANMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+50,Hann Moving Average,1,QuanTAlib HANN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+51,Henderson Moving Average,0,HEND,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+52,Integral of Linear Regression Slope,0,ILRS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+53,Kaiser Window Moving Average,0,KAISER,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+54,Lanczos Moving Average,0,LANCZOS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+55,Leader EMA,0,LEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+56,Linear Regression Angle,0,LINEARREG_ANGLE,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+57,Linear Regression Endpoint (LSMA),0,LINEARREG,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+57,Linear Regression Endpoint (LSMA),1,QuanTAlib LSMA,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,cross.json
+58,Linear Regression Intercept,0,LINEARREG_INTERCEPT,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+59,Linear Regression Slope,0,LINEARREG_SLOPE,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+60,McNicholl EMA,0,MCNMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+61,Non-Lag Moving Average,0,NLMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+62,Nyquist Moving Average,0,NYQMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+63,Parzen Window Moving Average,0,PARZEN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+64,Pascal Weighted Moving Average,0,Squared weights,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+64,Pascal Weighted Moving Average,1,Pascal full,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+65,Quad Exponential Moving Average,0,QEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+66,Quadratic Regression Moving Average,0,QRMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+67,Range Weighted Moving Average,0,RWMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+68,Recursive Gaussian Moving Average,0,RGMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+69,Regularized EMA,0,REMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+70,Savitzky–Golay Moving Average,0,SGMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+71,Spencer’s 15-Point Moving Average,0,SP15,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+72,Time Series Forecast (TSF),0,TSF,matched,0,7,7,0,0,21504,20902,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | filters.json
+72,Time Series Forecast (TSF),1,QuanTAlib TSF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+73,Tukey Window Moving Average,0,TUKEY_W,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+74,Zero-Lag DEMA,0,ZLDEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+75,Zero-Lag EMA,0,ZLEMA,matched,0,6,6,0,0,20992,20111,0,TA-Lib | Wickra,cross.json | filters.json
+75,Zero-Lag EMA,1,ZLEMA bias-adjusted,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+76,Zero-Lag TEMA,0,ZLTEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+77,Adaptive Cycle Length,0,AdaptiveCycle,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+78,Annual Solar Cycle,0,SOLAR,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+79,Autocorrelation Periodogram,0,ACP Dominant cycle,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+79,Autocorrelation Periodogram,1,ACP Normalized power,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+79,Autocorrelation Periodogram,2,Wickra AutocorrelationPeriodogram,matched,0,1,1,0,0,512,462,0,Wickra,cross.json
+80,Cascaded Band-Pass Filter,0,BPF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+81,Center of Gravity Oscillator,0,CG,matched,0,6,6,0,0,20992,20403,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+81,Center of Gravity Oscillator,1,QuanTAlib CG,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+81,Center of Gravity Oscillator,2,Wickra CenterOfGravity,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+82,Decycler Oscillator,0,DECO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+82,Decycler Oscillator,1,Wickra DecyclerOscillator,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+83,Detrended Synthetic Price,0,DSP,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+83,Detrended Synthetic Price,1,Pandas DSP,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+84,Ehlers AM and FM Detector,0,AMFM AM,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+84,Ehlers AM and FM Detector,1,AMFM FM,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+85,Ehlers Band-Pass Filter,0,SWAK_BP,matched,0,5,5,0,0,20480,20480,0,TA-Lib,filters.json
+85,Ehlers Band-Pass Filter,1,Pandas SWAK BP,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+86,Ehlers Correlation Cycle,0,CCOR Angle,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+86,Ehlers Correlation Cycle,1,CCOR Real,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+86,Ehlers Correlation Cycle,2,CCOR Imaginary,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+86,Ehlers Correlation Cycle,3,CCOR State,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+87,Ehlers Cyber Cycle,0,CCYC,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+87,Ehlers Cyber Cycle,1,QuanTAlib CCYC (unstable),matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+88,Ehlers Decycler,0,DECYCLER,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+88,Ehlers Decycler,1,Wickra Decycler,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+89,Ehlers Instantaneous Trendline (ITrend),0,InstantaneousTrendline,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+90,Ehlers Linear Predictive Filter,0,LPF Dominant cycle,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+90,Ehlers Linear Predictive Filter,1,LPF Signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+90,Ehlers Linear Predictive Filter,2,LPF Prediction,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+91,Ehlers Phasor Analysis,0,HT_PHANA Trend state,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+91,Ehlers Phasor Analysis,1,HT_PHANA Angle,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+91,Ehlers Phasor Analysis,2,HT_PHANA Derived period,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+92,Ehlers Reflex,0,REFLEX,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+92,Ehlers Reflex,1,Wickra Reflex,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+93,Ehlers Roofing Filter,0,ROOFING,matched,0,5,5,0,0,20480,20435,0,TA-Lib,filters.json
+93,Ehlers Roofing Filter,1,QuanTAlib ROOFING,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+93,Ehlers Roofing Filter,2,Wickra RoofingFilter,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+94,Ehlers Super Passband Filter,0,SPBF Passband,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+94,Ehlers Super Passband Filter,1,SPBF RMS,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+95,Ehlers Super Smoother,0,SSF,matched,0,5,5,0,0,20480,19902,0,TA-Lib,filters.json
+95,Ehlers Super Smoother,1,QuanTAlib SSF2,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+95,Ehlers Super Smoother,2,Wickra SuperSmoother,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+95,Ehlers Super Smoother,3,Pandas SSF,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+96,Ehlers Swiss Army Knife,0,SAK,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+97,Ehlers Trendflex,0,TRENDFLEX,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+97,Ehlers Trendflex,1,Wickra Trendflex,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+98,Ehlers Ultimate Smoother,0,USF,matched,0,5,5,0,0,20480,19902,0,TA-Lib,filters.json
+98,Ehlers Ultimate Smoother,1,QuanTAlib USF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+99,Ehlers Universal Oscillator,0,UNIOSC,matched,0,5,5,0,0,20480,19892,0,TA-Lib,filters.json
+99,Ehlers Universal Oscillator,1,QuanTAlib UO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+99,Ehlers Universal Oscillator,2,Wickra UniversalOscillator,matched,0,1,1,0,0,512,510,0,Wickra,cross.json
+100,Empirical Mode Decomposition,0,EMD Mean,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+100,Empirical Mode Decomposition,1,EMD Upper,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+100,Empirical Mode Decomposition,2,EMD Lower,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+101,Even Better Sinewave,0,EBSW,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+101,Even Better Sinewave,1,Wickra EvenBetterSinewave,matched,0,1,1,0,0,512,510,0,Wickra,cross.json
+102,Fourier Series Indicator,0,FSI,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+103,Hilbert Dominant Cycle Period,0,HT_DCPERIOD,matched,0,6,6,0,0,20992,20800,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+103,Hilbert Dominant Cycle Period,1,QuanTAlib HT_DCPERIOD,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+103,Hilbert Dominant Cycle Period,2,Wickra HilbertDominantCycle,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+104,Hilbert Dominant Cycle Phase,0,HT_DCPHASE,matched,0,6,6,0,0,20992,20614,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+104,Hilbert Dominant Cycle Phase,1,QuanTAlib HT_DCPHASE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+104,Hilbert Dominant Cycle Phase,2,Wickra HtDcPhase,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+105,Hilbert Instantaneous Trendline,0,HT_TRENDLINE,matched,0,6,6,0,0,20992,20614,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+105,Hilbert Instantaneous Trendline,1,QuanTAlib HT_TRENDLINE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+106,Hilbert Phasor Components,0,HT_PHASOR InPhase,matched,0,6,6,0,0,20992,20800,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+106,Hilbert Phasor Components,1,HT_PHASOR Quadrature,matched,0,6,6,0,0,20992,20800,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+106,Hilbert Phasor Components,2,QuanTAlib HT_PHASOR,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+107,Hilbert Sine Wave,0,HT_SINE Sine,matched,0,6,6,0,0,20992,20614,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+107,Hilbert Sine Wave,1,HT_SINE LeadSine,matched,0,6,6,0,0,20992,20614,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+107,Hilbert Sine Wave,2,QuanTAlib HT_SINE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+107,Hilbert Sine Wave,3,Wickra SineWave,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+108,Hilbert Trend Mode,0,HT_TRENDMODE,matched,0,5,5,0,0,20480,20165,0,TA-Lib,filters.json
+108,Hilbert Trend Mode,1,QuanTAlib HT_TRENDMODE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+108,Hilbert Trend Mode,2,Wickra HtTrendMode,matched,0,1,1,0,0,512,463,0,Wickra,cross.json
+108,Hilbert Trend Mode,3,Pandas HT TRENDMODE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+109,Homodyne Discriminator,0,HOMOD,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+110,Lunar Phase,0,LUNAR,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+111,MESA Sine Wave,0,MSW Sine,matched,0,1,1,0,0,4096,4082,0,Pandas TA Classic,filtercheck.json
+111,MESA Sine Wave,1,MSW Lead,matched,0,1,1,0,0,4096,4082,0,Pandas TA Classic,filtercheck.json
+111,MESA Sine Wave,2,MSW Sine (5),matched,0,1,1,0,0,512,507,0,Pandas TA Classic,cross.json
+111,MESA Sine Wave,3,MSW Lead (5),matched,0,1,1,0,0,512,507,0,Pandas TA Classic,cross.json
+112,One-Pole High-Pass Filter,0,SWAK_HP,matched,0,5,5,0,0,20480,20480,0,TA-Lib,filters.json
+112,One-Pole High-Pass Filter,1,Pandas SWAK HP,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+113,Super Smoother Detrended Synthetic Price,0,SSFDSP,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+114,Three-Pole Super Smoother,0,SSF3,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+115,Truncated Band-Pass Filter,0,TBF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+116,Two-Pole High-Pass Filter,0,SWAK_2PHP,matched,0,5,5,0,0,20480,20480,0,TA-Lib,filters.json
+116,Two-Pole High-Pass Filter,1,QuanTAlib HPF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+116,Two-Pole High-Pass Filter,2,Wickra HighpassFilter,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+116,Two-Pole High-Pass Filter,3,Pandas SWAK 2PHP,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+117,Voss Predictive Filter,0,VOSS Prediction,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+117,Voss Predictive Filter,1,VOSS Filter,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+118,Adaptive Laguerre Filter,0,ALAGUERRE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+118,Adaptive Laguerre Filter,1,Wickra AdaptiveLaguerreFilter,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+119,Automatic Gain Control,0,AGC,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+120,Baxter–King Filter,0,BAXTERKING,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+121,Bessel Filter,0,BESSEL,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+122,Bilateral Filter,0,BILATERAL,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+123,Chebyshev Type I Filter,0,CHEBY1,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+124,Chebyshev Type II Filter,0,CHEBY2,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+125,Christiano–Fitzgerald Filter,0,CFITZ,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+126,Coral Trend Filter,0,CORAL,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+127,Ehlers Distance Coefficient Filter,0,EDCF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+128,Ehlers Noise Elimination Technology,0,NET,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+129,Ehlers Recursive Median Filter,0,RMED,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+130,Ehlers Reverse EMA,0,REVERSEEMA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+131,Elliptic Filter,0,ELLIPTIC,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+132,Hodrick–Prescott Filter,0,HP,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+133,Kalman Filter,0,KALMAN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+134,Laguerre Filter,0,LAGUERRE,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+135,Least Mean Squares Filter,0,LMS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+136,Locally Estimated Scatterplot Smoothing,0,LOESS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+137,Modular Filter,0,MODF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+138,Nadaraya–Watson Kernel Regression,0,NW,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+139,Notch Filter,0,NOTCH,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+140,One Euro Filter,0,ONEEURO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+141,Recursive Least Squares Filter,0,RLS,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+142,Savitzky–Golay Filter,0,SGF,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+143,Three-Pole Butterworth Filter,0,BUTTER3,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+144,Two-Pole Butterworth Filter,0,SWAK_BUTTER,matched,0,6,6,0,0,20992,20992,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+144,Two-Pole Butterworth Filter,1,QuanTAlib BUTTER2,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+145,Two-Pole Gaussian Filter,0,SWAK_GAUSS,matched,0,6,6,0,0,20992,20992,0,Pandas TA Classic | TA-Lib,cross.json | filters.json
+146,Wavelet Denoising Filter,0,WAVELET,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+147,Wiener Filter,0,WIENER,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+148,Adaptive CCI,0,Wickra AdaptiveCci,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+149,Adaptive RSI,0,Wickra AdaptiveRsi,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+150,Anchored RSI,0,Wickra AnchoredRsi,matched,0,2,2,0,0,4608,4594,0,Wickra,momentum.json | oscillator.json
+151,"Chande Momentum Oscillator, Unsmoothed",0,CMOU,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+152,Commodity Channel Index (CCI),0,CCI,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+153,Comparative Relative Strength,0,Ratio,matched,0,1,1,0,0,4096,4082,0,Wickra,oscillator.json
+153,Comparative Relative Strength,1,Ratio SMA,matched,0,1,1,0,0,4096,4082,0,Wickra,oscillator.json
+153,Comparative Relative Strength,2,Ratio RSI,matched,0,1,1,0,0,4096,4082,0,Wickra,oscillator.json
+154,Connors RSI,0,CRSI,matched,0,3,3,0,0,12288,11985,0,TA-Lib,momentum-ta.json
+155,Coppock Curve,0,COPPOCK,matched,0,3,3,0,0,12288,12219,0,TA-Lib,momentum-ta.json
+156,Derivative Oscillator,0,DOSC,matched,0,3,3,0,0,12288,12202,0,TA-Lib,momentum-ta.json
+157,"Disparity Index (BIAS, Kairi Relative Index)",0,DISPARITY,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+158,Dynamic Momentum Index,0,Wickra DynamicMomentumIndex,matched,0,1,1,0,0,512,482,0,Wickra,momentum.json
+159,Extended Know Sure Thing,0,KSTEXT KST,matched,0,3,3,0,0,12288,12132,0,TA-Lib,momentum-ta.json
+159,Extended Know Sure Thing,1,KSTEXT KSTSignal,matched,0,3,3,0,0,12288,12132,0,TA-Lib,momentum-ta.json
+160,Fisher RSI,0,Wickra FisherRsi,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+161,Hann-Windowed RSI,0,QuanTAlib RSIH,matched,0,1,1,0,0,512,512,0,QuanTAlib,momentum.json
+162,Intraday Momentum Index,0,IMI,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+163,Jurik Velocity,0,VEL,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+164,Know Sure Thing (KST),0,KST KST,matched,0,3,3,0,0,12288,12132,0,TA-Lib,momentum-ta.json
+164,Know Sure Thing (KST),1,KST KSTSignal,matched,0,3,3,0,0,12288,12132,0,TA-Lib,momentum-ta.json
+165,Laguerre RSI,0,LRSI,matched,0,3,3,0,0,12288,12279,0,TA-Lib,momentum-ta.json
+166,Log Return,0,Wickra LogReturn,matched,0,2,2,0,0,1024,996,0,Pandas TA Classic | Wickra,momentum.json
+167,Momentum (MOM),0,MOM,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+168,Price Momentum Oscillator,0,Oscillator,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+168,Price Momentum Oscillator,1,Signal,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+168,Price Momentum Oscillator,2,Histogram,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+168,Price Momentum Oscillator,3,Wickra Pmo,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+169,"Price Ratio (ROCR, ROCR100)",0,ROCR,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+169,"Price Ratio (ROCR, ROCR100)",1,ROCR100,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+170,Quantitative Qualitative Estimation (QQE),0,Trailing line,matched,0,1,1,0,0,4096,4025,0,Wickra,oscillator.json
+170,Quantitative Qualitative Estimation (QQE),1,Smoothed RSI,matched,0,1,1,0,0,4096,4025,0,Wickra,oscillator.json
+171,"Rate of Change (ROC, fractional or percent)",0,ROC,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+171,"Rate of Change (ROC, fractional or percent)",1,ROCP,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+172,Relative Momentum Index,0,Wickra Rmi,matched,0,1,1,0,0,512,485,0,Wickra,momentum.json
+173,Relative Strength Index (RSI),0,RSI,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+174,Relative Strength Xtra (RSX),0,Wickra Rsx,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+175,Rocket RSI,0,Rocket RSI,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+176,Slow RSI,0,Slow RSI,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+177,SMI Ergodic Indicator,0,Pandas TA SMI,matched,0,1,1,0,0,512,488,0,Pandas TA Classic,pandasMomentum.json
+177,SMI Ergodic Indicator,1,Pandas TA SMI signal,matched,0,1,1,0,0,512,484,0,Pandas TA Classic,pandasMomentum.json
+177,SMI Ergodic Indicator,2,Pandas TA SMI histogram,matched,0,1,1,0,0,512,484,0,Pandas TA Classic,pandasMomentum.json
+178,Smoothed Adaptive Momentum,0,SAM,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+178,Smoothed Adaptive Momentum,1,Dominant cycle,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+179,Smoothed Chande Momentum Oscillator,0,CMO,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+180,True Strength Index (TSI),0,TSI,matched,0,3,3,0,0,12288,12177,0,TA-Lib,momentum-ta.json
+181,Ultimate Strength Index,0,Ultimate Strength Index,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+182,Volume RSI,0,Wickra VolumeRsi,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+183,Absolute Price Oscillator,0,APO,matched,0,3,3,0,0,12288,12213,0,TA-Lib,momentum-ta.json
+184,Accelerator Oscillator,0,AC,matched,0,3,3,0,0,12288,12177,0,TA-Lib,momentum-ta.json
+185,Awesome Oscillator,0,AO,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+186,Awesome Oscillator Histogram Change,0,Wickra AwesomeOscillatorHistogram,matched,0,1,1,0,0,512,473,0,Wickra,momentum.json
+187,Balance of Power,0,BOP,matched,0,3,3,0,0,12288,12288,0,TA-Lib,momentum-ta.json
+188,BRAR Sentiment Ratio,0,Pandas TA BR,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,momentum.json
+188,BRAR Sentiment Ratio,1,Pandas TA AR,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,momentum.json
+189,Chande Forecast Oscillator,0,Wickra Cfo,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+190,Detrended Price Oscillator,0,DPO,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+191,Deviation-Scaled Oscillator,0,Deviation-Scaled Oscillator,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+192,Dorsey Inertia,0,Wickra Inertia,matched,0,1,1,0,0,512,473,0,Wickra,momentum.json
+193,Ehlers Elegant Oscillator,0,Ehlers Elegant Oscillator,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+194,Elder Ray Index,0,ERI BullPower,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+194,Elder Ray Index,1,ERI BearPower,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+195,Extended MACD,0,MACDEXT MACD,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+195,Extended MACD,1,MACDEXT MACDSignal,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+195,Extended MACD,2,MACDEXT MACDHist,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+196,Fisher Transform,0,FISHER Fisher,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+196,Fisher Transform,1,FISHER Trigger,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+197,"Fisher Transform, 2004 Revision",0,Fisher,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+197,"Fisher Transform, 2004 Revision",1,Trigger,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+198,Fixed 12/26 MACD,0,MACDFIX MACD,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+198,Fixed 12/26 MACD,1,MACDFIX MACDSignal,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+198,Fixed 12/26 MACD,2,MACDFIX MACDHist,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+199,Forecast Oscillator,0,FOSC,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+200,Internal Bar Strength,0,IBS,matched,0,3,3,0,0,12288,12288,0,TA-Lib,momentum-ta.json
+201,Inverse Fisher Transform,0,Inverse Fisher Transform,matched,0,1,1,0,0,4096,4096,0,Wickra,oscillator.json
+202,Kase Wave PM,0,Wickra WavePm,matched,0,1,1,0,0,512,472,0,Wickra,momentum.json
+203,MACD Histogram,0,Wickra MacdHistogram,matched,0,1,1,0,0,512,479,0,Wickra,momentum.json
+204,Moving Average Convergence Divergence (MACD),0,MACD MACD,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+204,Moving Average Convergence Divergence (MACD),1,MACD MACDSignal,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+204,Moving Average Convergence Divergence (MACD),2,MACD MACDHist,matched,0,3,3,0,0,12288,12189,0,TA-Lib,momentum-ta.json
+205,Moving Average Difference with Hann,0,Moving Average Difference with Hann,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+206,Percentage Price Oscillator,0,PPO,matched,0,3,3,0,0,12288,12213,0,TA-Lib,momentum-ta.json
+207,Percentage Price Oscillator Histogram,0,Wickra PpoHistogram,matched,0,1,1,0,0,512,479,0,Wickra,momentum.json
+208,Pretty Good Oscillator,0,Wickra Pgo,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+209,Psychological Line,0,PSY,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+210,Qstick,0,QSTICK,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+211,Relative Vigor Index,0,Wickra Rvi,matched,0,2,2,0,0,1024,992,0,Pandas TA Classic | Wickra,momentum.json
+211,Relative Vigor Index,1,Pandas TA RVI signal,matched,0,1,1,0,0,512,493,0,Pandas TA Classic,momentum.json
+211,Relative Vigor Index,2,Pandas TA RVGI histogram,matched,0,1,1,0,0,512,493,0,Pandas TA Classic,momentum.json
+212,Schaff Trend Cycle,0,STC,matched,0,3,3,0,0,12288,12087,0,TA-Lib,momentum-ta.json
+213,Time Series Forecast Oscillator,0,Wickra TsfOscillator,matched,0,2,2,0,0,1024,998,0,Pandas TA Classic | Wickra,momentum.json
+214,TRIX,0,TRIX,matched,0,3,3,0,0,12288,12162,0,TA-Lib,momentum-ta.json
+215,TRIX Histogram,0,Pandas TA TRIX,matched,0,1,1,0,0,512,472,0,Pandas TA Classic,momentum.json
+215,TRIX Histogram,1,Pandas TA TRIX signal,matched,0,1,1,0,0,512,464,0,Pandas TA Classic,momentum.json
+215,TRIX Histogram,2,Pandas TA TRIX histogram,matched,0,1,1,0,0,512,464,0,Pandas TA Classic,momentum.json
+216,TTM Wave,0,Wave A1,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,1,Wave A2,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,2,Wave B1,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,3,Wave B2,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,4,Wave C1,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,5,Wave C2,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,6,Wave 2 high,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+216,TTM Wave,7,Wave 2 low,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+217,Ultimate Oscillator,0,ULTOSC,matched,0,3,3,0,0,12288,12204,0,TA-Lib,momentum-ta.json
+218,Volatility-Normalized MACD (MACD-V),0,MACDV MACDV,matched,0,3,3,0,0,12288,12186,0,TA-Lib,momentum-ta.json
+218,Volatility-Normalized MACD (MACD-V),1,MACDV MACDVSignal,matched,0,3,3,0,0,12288,12186,0,TA-Lib,momentum-ta.json
+218,Volatility-Normalized MACD (MACD-V),2,MACDV MACDVHist,matched,0,3,3,0,0,12288,12186,0,TA-Lib,momentum-ta.json
+219,Volume-Weighted MACD,0,Oscillator,matched,0,2,2,0,0,4608,4608,0,QuanTAlib,momentum.json | secondary.json
+219,Volume-Weighted MACD,1,Signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+219,Volume-Weighted MACD,2,Histogram,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+219,Volume-Weighted MACD,3,Pandas TA VWMACD,matched,0,1,1,0,0,512,487,0,Pandas TA Classic,momentum.json
+219,Volume-Weighted MACD,4,Pandas TA VW signal,matched,0,1,1,0,0,512,479,0,Pandas TA Classic,momentum.json
+219,Volume-Weighted MACD,5,Pandas TA VW histogram,matched,0,1,1,0,0,512,479,0,Pandas TA Classic,momentum.json
+220,WaveTrend Oscillator,0,WAVETREND WT1,matched,0,3,3,0,0,12288,12165,0,TA-Lib,momentum-ta.json
+220,WaveTrend Oscillator,1,WAVETREND WT2,matched,0,3,3,0,0,12288,12165,0,TA-Lib,momentum-ta.json
+221,Zero-Lag MACD,0,Oscillator,matched,0,1,1,0,0,4096,4047,0,Wickra,oscillator.json
+221,Zero-Lag MACD,1,Signal,matched,0,1,1,0,0,4096,4047,0,Wickra,oscillator.json
+221,Zero-Lag MACD,2,Histogram,matched,0,1,1,0,0,4096,4047,0,Wickra,oscillator.json
+222,Bressert Double Stochastic,0,Bressert Double Stochastic,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+223,Ehlers Filtered Stochastic,0,Wickra EhlersStochastic,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+224,Fast Stochastic Oscillator,0,STOCHF FastK,matched,0,3,3,0,0,12288,12270,0,TA-Lib,momentum-ta.json
+224,Fast Stochastic Oscillator,1,STOCHF FastD,matched,0,3,3,0,0,12288,12270,0,TA-Lib,momentum-ta.json
+225,Higher Highs and Lower Lows Stochastics,0,Spread,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+225,Higher Highs and Lower Lows Stochastics,1,Higher highs,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+225,Higher Highs and Lower Lows Stochastics,2,Lower lows,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+226,Kase Permission Stochastic,0,Fast,matched,0,1,1,0,0,4096,4079,0,Wickra,oscillator.json
+226,Kase Permission Stochastic,1,Slow,matched,0,1,1,0,0,4096,4079,0,Wickra,oscillator.json
+227,KDJ Oscillator,0,KDJ K,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+227,KDJ Oscillator,1,KDJ D,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+227,KDJ Oscillator,2,KDJ J,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+228,MESA Stochastic,0,MESA Stochastic,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+229,Premier Stochastic Oscillator,0,PSO,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+230,Regression Projection Oscillator,0,Pandas TA PO,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,momentum.json
+231,Slow Stochastic Oscillator,0,STOCH SlowK,matched,0,3,3,0,0,12288,12264,0,TA-Lib,momentum-ta.json
+231,Slow Stochastic Oscillator,1,STOCH SlowD,matched,0,3,3,0,0,12288,12264,0,TA-Lib,momentum-ta.json
+232,Stochastic CCI,0,Wickra StochasticCci,matched,0,1,1,0,0,512,486,0,Wickra,momentum.json
+233,Stochastic MACD,0,Stochastic MACD,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+233,Stochastic MACD,1,Signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+234,Stochastic Momentum Index (SMI),0,SMI SMI,matched,0,3,3,0,0,12288,12148,0,TA-Lib,momentum-ta.json
+234,Stochastic Momentum Index (SMI),1,SMI SMISignal,matched,0,3,3,0,0,12288,12148,0,TA-Lib,momentum-ta.json
+235,Stochastic RSI,0,STOCHRSI FastK,matched,0,3,3,0,0,12288,12226,0,TA-Lib,momentum-ta.json
+235,Stochastic RSI,1,STOCHRSI FastD,matched,0,3,3,0,0,12288,12226,0,TA-Lib,momentum-ta.json
+236,Widner Projection Oscillator,0,Wickra ProjectionOscillator,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+237,Williams %R,0,WILLR,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+238,Accumulative Swing Index,0,ASI,matched,0,3,3,0,0,12288,12288,0,TA-Lib,momentum-ta.json
+239,Archer Moving Averages Trends,0,Pandas TA AMAT long,matched,0,1,1,0,0,512,490,0,Pandas TA Classic,pandasMomentum.json
+239,Archer Moving Averages Trends,1,Pandas TA AMAT short,matched,0,1,1,0,0,512,490,0,Pandas TA Classic,pandasMomentum.json
+240,Aroon Oscillator,0,AROONOSC,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+241,Aroon Up and Down,0,AROON AroonDown,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+241,Aroon Up and Down,1,AROON AroonUp,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+242,Average Directional Index (ADX),0,ADX,matched,0,3,3,0,0,12288,12203,0,TA-Lib,momentum-ta.json
+243,Average Directional Index Rating,0,ADXR,matched,0,3,3,0,0,12288,12162,0,TA-Lib,momentum-ta.json
+244,Bulls and Bears Index,0,Bulls and Bears Index,matched,0,1,1,0,0,512,512,0,QuanTAlib,momentum.json
+245,Choppiness Index,0,CHOP,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+246,Composite Fractal Behavior,0,CFB,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+247,Correlation Trend Indicator,0,CTI,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+248,Directional Movement Index (DX),0,DX,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+249,Directional Movement with Hann Smoothing,0,DMH,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+250,Ehlers Precision Trend Analysis,0,PTA,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+251,Elder Impulse System,0,Wickra ElderImpulse,matched,0,1,1,0,0,512,478,0,Wickra,momentum.json
+252,Gator Oscillator,0,GATOR Upper,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+252,Gator Oscillator,1,GATOR Lower,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+253,Ichimoku Cloud,0,ICHIMOKU TenkanSen,matched,0,3,3,0,0,12288,12135,0,TA-Lib,momentum-ta.json
+253,Ichimoku Cloud,1,ICHIMOKU KijunSen,matched,0,3,3,0,0,12288,12135,0,TA-Lib,momentum-ta.json
+253,Ichimoku Cloud,2,ICHIMOKU SenkouSpanA,matched,0,3,3,0,0,12288,12135,0,TA-Lib,momentum-ta.json
+253,Ichimoku Cloud,3,ICHIMOKU SenkouSpanB,matched,0,3,3,0,0,12288,12135,0,TA-Lib,momentum-ta.json
+254,Jurik Directional Movement Index,0,DMX,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+254,Jurik Directional Movement Index,1,Plus DI,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+254,Jurik Directional Movement Index,2,Minus DI,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+255,Kaufman Efficiency Ratio,0,ER,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+256,Negative Directional Indicator (−DI),0,MINUS_DI,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+257,Negative Directional Movement (−DM),0,MINUS_DM,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+258,Polarized Fractal Efficiency,0,Wickra PolarizedFractalEfficiency,matched,0,1,1,0,0,512,485,0,Wickra,momentum.json
+259,Positive Directional Indicator (+DI),0,PLUS_DI,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+260,Positive Directional Movement (+DM),0,PLUS_DM,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+261,Random Walk Index,0,High,matched,0,1,1,0,0,4096,4083,0,Wickra,oscillator.json
+261,Random Walk Index,1,Low,matched,0,1,1,0,0,4096,4083,0,Wickra,oscillator.json
+262,Range Action Verification Index,0,QuanTAlib RAVI,matched,0,1,1,0,0,512,512,0,QuanTAlib,momentum.json
+263,Trend Direction Label,0,Wickra TrendLabel,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+264,Trend Intensity Index,0,Wickra Tii,matched,0,1,1,0,0,512,486,0,Wickra,momentum.json
+265,Trend Strength Index,0,Wickra TrendStrengthIndex,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+266,True Range Box Choppiness Index,0,CHOPTR,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+267,TTM Trend,0,TTM Trend,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+267,TTM Trend,1,Wickra TtmTrend,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+267,TTM Trend,2,Pandas TA ttm_trend,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,secondary.json
+268,Vertical Horizontal Filter,0,VHF,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+269,Vortex Indicator,0,VORTEX PlusVI,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+269,Vortex Indicator,1,VORTEX MinusVI,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+270,Wilder Swing Index,0,SI,matched,0,3,3,0,0,12288,12285,0,TA-Lib,momentum-ta.json
+271,Williams Alligator,0,ALLIGATOR Jaw,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+271,Williams Alligator,1,ALLIGATOR Teeth,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+271,Williams Alligator,2,ALLIGATOR Lips,matched,0,3,3,0,0,12288,12252,0,TA-Lib,momentum-ta.json
+272,ATR Ratchet,0,ATR Ratchet,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+272,ATR Ratchet,1,Direction,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+273,ATR Trailing Stop,0,Wickra AtrTrailingStop,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+274,Chande Kroll Stop,0,CKSP HighStop,matched,0,3,3,0,0,12288,12220,0,TA-Lib,momentum-ta.json
+274,Chande Kroll Stop,1,CKSP LowStop,matched,0,3,3,0,0,12288,12220,0,TA-Lib,momentum-ta.json
+275,Chandelier Exit,0,CE RealLong,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+275,Chandelier Exit,1,CE RealShort,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+276,Donchian Stop,0,Donchian long stop,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+276,Donchian Stop,1,Donchian short stop,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+277,Elder SafeZone Stop,0,Elder SafeZone Stop,matched,0,3,3,0,0,12288,12244,0,Wickra,stopcheck.json
+277,Elder SafeZone Stop,1,Direction,matched,0,3,3,0,0,12288,12244,0,Wickra,stopcheck.json
+278,Extended Parabolic SAR,0,SAREXT,matched,0,3,3,0,0,12288,12285,0,TA-Lib,momentum-ta.json
+279,Gann High–Low Activator,0,Wickra HiLoActivator,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+280,Kase DevStop,0,Kase DevStop,matched,0,3,3,0,0,12288,12244,0,Wickra,stopcheck.json
+280,Kase DevStop,1,Direction,matched,0,3,3,0,0,12288,12244,0,Wickra,stopcheck.json
+281,Modified Moving Average Stop,0,Modified Moving Average Stop,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+281,Modified Moving Average Stop,1,Direction,matched,0,3,3,0,0,12288,12247,0,Wickra,stopcheck.json
+282,Parabolic Stop and Reverse (SAR),0,SAR,matched,0,3,3,0,0,12288,12285,0,TA-Lib,momentum-ta.json
+283,Percentage Trailing Stop (Nick Rypock Trailing Reverse),0,Percentage Trailing Stop (Nick Rypock Trailing Reverse),matched,0,3,3,0,0,12288,12288,0,Wickra,stopcheck.json
+283,Percentage Trailing Stop (Nick Rypock Trailing Reverse),1,Direction,matched,0,3,3,0,0,12288,12288,0,Wickra,stopcheck.json
+283,Percentage Trailing Stop (Nick Rypock Trailing Reverse),2,Percentage trailing stop,matched,0,3,3,0,0,12288,12288,0,Wickra,stopcheck.json
+284,Price Max (PMax),0,Stop,matched,0,3,3,0,0,12288,12244,0,Pandas TA Classic,stopcheck.json
+284,Price Max (PMax),1,Average,matched,0,3,3,0,0,12288,12247,0,Pandas TA Classic,stopcheck.json
+285,Renko Trailing Stop,0,Renko Trailing Stop,matched,0,3,3,0,0,12288,12288,0,Wickra,stopcheck.json
+286,Step Trailing Stop,0,Step Trailing Stop,matched,0,3,3,0,0,12288,12288,0,Wickra,stopcheck.json
+287,SuperTrend,0,SUPERTREND Supertrend,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+287,SuperTrend,1,SUPERTREND Trend,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+288,Time-Based Stop,0,Wickra TimeBasedStop,matched,0,1,1,0,0,512,512,0,Wickra,momentum.json
+289,Volatility Stop,0,Wickra VoltyStop,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+290,Yo-Yo Exit,0,Active level,matched,1,1,1,0,0,4096,487,0,Wickra,secondary.json
+290,Yo-Yo Exit,1,Reentry level,matched,1,1,1,0,0,4096,3596,0,Wickra,secondary.json
+290,Yo-Yo Exit,2,Wickra YoyoExit,matched,0,2,2,0,0,4608,4582,0,Wickra,momentum.json | secondary.json
+291,DeMarker Oscillator,0,Wickra TdDeMarker,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+291,DeMarker Oscillator,1,QuanTAlib DEM,matched,0,1,1,0,0,512,512,0,QuanTAlib,momentum.json
+292,TD Camouflage,0,Wickra TdCamouflage,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+293,TD Clop,0,Wickra TdClop,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+294,TD Clopwin,0,Wickra TdClopwin,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+295,TD Combo,0,TD Combo,matched,0,1,1,0,0,4096,4092,0,Wickra,demark.json
+295,TD Combo,1,Wickra TdCombo,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+296,TD Countdown,0,TD Countdown,matched,0,1,1,0,0,4096,4092,0,Wickra,demark.json
+296,TD Countdown,1,Wickra TdCountdown,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+297,TD Differential,0,Wickra TdDifferential,matched,0,1,1,0,0,512,510,0,Wickra,momentum.json
+298,TD D-Wave,0,Wickra TdDWave,matched,0,1,1,0,0,512,422,0,Wickra,momentum.json
+299,TD Moving Averages,0,ST1,matched,0,1,1,0,0,4096,4084,0,Wickra,demark.json
+299,TD Moving Averages,1,ST2,matched,0,1,1,0,0,4096,4084,0,Wickra,demark.json
+300,TD Open,0,Wickra TdOpen,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+301,TD Pressure,0,Wickra TdPressure,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+302,TD Propulsion,0,Wickra TdPropulsion,matched,0,1,1,0,0,512,511,0,Wickra,momentum.json
+303,TD Range Expansion Index,0,Wickra TdRei,matched,0,1,1,0,0,512,491,0,Wickra,momentum.json
+304,TD Range Projection,0,High,matched,0,1,1,0,0,4096,4096,0,Wickra,demark.json
+304,TD Range Projection,1,Low,matched,0,1,1,0,0,4096,4096,0,Wickra,demark.json
+305,TD Risk Level,0,Buy risk,matched,0,1,1,0,0,4096,4055,0,Wickra,demark.json
+305,TD Risk Level,1,Sell risk,matched,0,1,1,0,0,4096,4003,0,Wickra,demark.json
+306,TD Sequential,0,Setup,matched,0,1,1,0,0,4096,4092,0,Wickra,demark.json
+306,TD Sequential,1,Countdown,matched,0,1,1,0,0,4096,4092,0,Wickra,demark.json
+306,TD Sequential,2,Direction,matched,0,1,1,0,0,4096,4092,0,Wickra,demark.json
+307,TD Setup and Consecutive Close Count,0,Wickra TdSetup,matched,0,1,1,0,0,512,508,0,Wickra,momentum.json
+308,TD Setup Trend Lines (TDST),0,Resistance,matched,0,1,1,0,0,4096,4055,0,Wickra,demark.json
+308,TD Setup Trend Lines (TDST),1,Support,matched,0,1,1,0,0,4096,4003,0,Wickra,demark.json
+309,TD Trap,0,Wickra TdTrap,matched,0,1,1,0,0,512,510,0,Wickra,momentum.json
+310,Average Daily Range (ADR),0,ADR,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+311,Average True Range (ATR),0,ATR,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+312,Chaikin Volatility,0,CVI,matched,0,3,3,0,0,12288,12217,0,TA-Lib,momentum-ta.json
+313,Coefficient of Variation,0,Wickra CoefficientOfVariation,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+314,Detrended Standard Deviation,0,Wickra DetrendedStdDev,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+315,Elder’s Thermometer,0,Pandas TA THERMO,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,momentum.json
+315,Elder’s Thermometer,1,Pandas TA Thermometer EMA,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,momentum.json
+315,Elder’s Thermometer,2,Pandas TA Thermometer long,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,momentum.json
+315,Elder’s Thermometer,3,Pandas TA Thermometer short,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,momentum.json
+316,Exponentially Weighted Volatility,0,Exponentially Weighted Volatility,matched,0,1,1,0,0,4096,4095,0,Wickra,oscillator.json
+317,"GARCH(1,1) Volatility",0,"GARCH(1,1) Volatility",matched,0,1,1,0,0,4096,4095,0,Wickra,oscillator.json
+318,Garman–Klass Volatility,0,Wickra GarmanKlassVolatility,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+319,Historical Close-to-Close Volatility,0,HV,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+320,Jurik Volatility,0,JVOLTY,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+320,Jurik Volatility,1,Upper band,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+320,Jurik Volatility,2,Lower band,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+321,Mass Index,0,MASSI,matched,0,3,3,0,0,12288,12168,0,TA-Lib,momentum-ta.json
+322,Min–Max Scaled ATR,0,ATRN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+322,Min–Max Scaled ATR,1,ATR,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+323,Normalized ATR,0,NATR,matched,0,3,3,0,0,12288,12244,0,TA-Lib,momentum-ta.json
+324,Normalized Jurik Volatility,0,JVOLTYN,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+324,Normalized Jurik Volatility,1,Upper band,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+324,Normalized Jurik Volatility,2,Lower band,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+324,Normalized Jurik Volatility,3,Raw volatility,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,filtercheck.json
+325,Parkinson High–Low Volatility,0,Wickra ParkinsonVolatility,matched,0,1,1,0,0,512,499,0,Wickra,momentum.json
+326,Realized Bipower Variation,0,Wickra BipowerVariation,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+327,Realized Volatility,0,Wickra RealizedVolatility,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+328,Refined Relative Volatility Index,0,RVIR,matched,0,3,3,0,0,12288,12220,0,TA-Lib,momentum-ta.json
+329,Relative Volatility Index,0,RVI,matched,0,3,3,0,0,12288,12220,0,TA-Lib,momentum-ta.json
+330,Return Jump Indicator,0,Return Jump Indicator,matched,0,1,1,0,0,4096,4081,0,Wickra,oscillator.json
+331,Rogers–Satchell Volatility,0,ROGERSSATCHELL,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+332,True Range,0,TRANGE,matched,0,3,3,0,0,12288,12285,0,TA-Lib,momentum-ta.json
+333,"Ulcer Index, Rolling High",0,ULCER_ROLL,matched,0,3,3,0,0,12288,12206,0,TA-Lib,momentum-ta.json
+334,"Ulcer Index, Window Reset",0,ULCER,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+335,Volatility Cone,0,Current,matched,0,1,1,0,0,4096,4023,0,Wickra,oscillator.json
+335,Volatility Cone,1,Minimum,matched,0,1,1,0,0,4096,4023,0,Wickra,oscillator.json
+335,Volatility Cone,2,Median,matched,0,1,1,0,0,4096,4023,0,Wickra,oscillator.json
+335,Volatility Cone,3,Maximum,matched,0,1,1,0,0,4096,4023,0,Wickra,oscillator.json
+335,Volatility Cone,4,Percentile,matched,0,1,1,0,0,4096,4023,0,Wickra,oscillator.json
+336,Volatility of Volatility,0,Wickra VolatilityOfVolatility,matched,0,1,1,0,0,512,485,0,Wickra,momentum.json
+337,Volatility Ratio,0,Wickra VolatilityRatio,matched,0,1,1,0,0,512,497,0,Wickra,momentum.json
+338,Volatility Regime Label,0,Wickra RegimeLabel,matched,0,1,1,0,0,512,485,0,Wickra,momentum.json
+339,Yang–Zhang Volatility,0,Wickra YangZhangVolatility,matched,0,1,1,0,0,512,498,0,Wickra,momentum.json
+340,"Aberration Bands, Absolute Deviation",0,Upper,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+340,"Aberration Bands, Absolute Deviation",1,Center,matched,0,2,2,0,0,4608,4608,0,QuanTAlib,momentum.json | secondary.json
+340,"Aberration Bands, Absolute Deviation",2,Lower,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+341,"Aberration Bands, True Range",0,Pandas TA ABER center,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,momentum.json
+341,"Aberration Bands, True Range",1,Pandas TA ABER upper,matched,0,1,1,0,0,512,497,0,Pandas TA Classic,momentum.json
+341,"Aberration Bands, True Range",2,Pandas TA ABER lower,matched,0,1,1,0,0,512,497,0,Pandas TA Classic,momentum.json
+341,"Aberration Bands, True Range",3,Pandas TA ABER ATR,matched,0,1,1,0,0,512,497,0,Pandas TA Classic,momentum.json
+342,Acceleration Bands,0,ACCBANDS RealUpperBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+342,Acceleration Bands,1,ACCBANDS RealMiddleBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+342,Acceleration Bands,2,ACCBANDS RealLowerBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+343,Adaptive Price Channel,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+343,Adaptive Price Channel,1,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+343,Adaptive Price Channel,2,Middle,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+344,Adaptive Price Zone,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+344,Adaptive Price Zone,1,Center,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+344,Adaptive Price Zone,2,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+345,Bollinger %B,0,PERCENTB,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+346,Bollinger Bands,0,BBANDS RealUpperBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+346,Bollinger Bands,1,BBANDS RealMiddleBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+346,Bollinger Bands,2,BBANDS RealLowerBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+346,Bollinger Bands,3,Wickra Bollinger stddev,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+347,Bollinger Band Squeeze,0,Bandwidth,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+347,Bollinger Band Squeeze,1,SqueezeOn,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+347,Bollinger Band Squeeze,2,SqueezeFired,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+348,Bollinger BandWidth,0,BBW,matched,0,3,3,0,0,12288,12247,0,TA-Lib,momentum-ta.json
+348,Bollinger BandWidth,1,Wickra Bandwidth ratio,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+349,Bollinger BandWidth Percentile,0,BBWP,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+350,Bomar Bands,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+350,Bomar Bands,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+350,Bomar Bands,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+351,Close-Based ATR Bands,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+351,Close-Based ATR Bands,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+351,Close-Based ATR Bands,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+352,Decaying Min–Max Channel,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+352,Decaying Min–Max Channel,1,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+352,Decaying Min–Max Channel,2,Middle,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+353,Donchian Channel (Price Channel),0,DONCHIAN RealUpperBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+353,Donchian Channel (Price Channel),1,DONCHIAN RealMiddleBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+353,Donchian Channel (Price Channel),2,DONCHIAN RealLowerBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+354,Double Bollinger Bands,0,Inner upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+354,Double Bollinger Bands,1,Outer upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+354,Double Bollinger Bands,2,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+354,Double Bollinger Bands,3,Inner lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+354,Double Bollinger Bands,4,Outer lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+355,Ehlers Ultimate Bands,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+355,Ehlers Ultimate Bands,1,Center,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+355,Ehlers Ultimate Bands,2,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+355,Ehlers Ultimate Bands,3,Width,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+356,Ehlers Ultimate Channel,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+356,Ehlers Ultimate Channel,1,Center,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+356,Ehlers Ultimate Channel,2,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+356,Ehlers Ultimate Channel,3,Width,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+356,Ehlers Ultimate Channel,4,STR,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+357,Fractal Chaos Bands,0,Upper,matched,0,3,3,0,0,12288,12237,0,Wickra,bandcheck.json
+357,Fractal Chaos Bands,1,Lower,matched,0,3,3,0,0,12288,12237,0,Wickra,bandcheck.json
+358,Holt–Winters Channel,0,Pandas TA HWC midpoint,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,momentum.json
+358,Holt–Winters Channel,1,Pandas TA HWC upper,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,momentum.json
+358,Holt–Winters Channel,2,Pandas TA HWC lower,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,momentum.json
+359,Hurst Cycle Channel,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+359,Hurst Cycle Channel,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+359,Hurst Cycle Channel,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+360,Jurik Adaptive Bands,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+360,Jurik Adaptive Bands,1,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+360,Jurik Adaptive Bands,2,JMA,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+361,Keltner Channel,0,KC RealUpperBand,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+361,Keltner Channel,1,KC RealMiddleBand,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+361,Keltner Channel,2,KC RealLowerBand,matched,0,3,3,0,0,12288,12243,0,TA-Lib,momentum-ta.json
+361,Keltner Channel,3,Wickra Keltner upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+361,Keltner Channel,4,Wickra Keltner middle,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+361,Keltner Channel,5,Wickra Keltner lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+362,Linear Regression Channel,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+362,Linear Regression Channel,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+362,Linear Regression Channel,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+362,Linear Regression Channel,3,QuanTAlib expanding center,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,momentum.json
+363,Median Channel,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+363,Median Channel,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+363,Median Channel,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+364,Moving Average Envelope,0,MAENV RealUpperBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+364,Moving Average Envelope,1,MAENV RealMiddleBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+364,Moving Average Envelope,2,MAENV RealLowerBand,matched,0,6,6,0,0,24576,24494,0,TA-Lib | Wickra,bandcheck.json | momentum-ta.json
+365,Normalized Bollinger BandWidth,0,BBWN,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+366,Projection Bands,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+366,Projection Bands,1,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+366,Projection Bands,2,Wickra Projection middle,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+367,Quartile Bands,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+367,Quartile Bands,1,Median,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+367,Quartile Bands,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+368,Squeeze Pro,0,Pandas TA SQZPRO momentum,matched,0,1,1,0,0,512,495,0,Pandas TA Classic,pandasMomentum.json
+368,Squeeze Pro,1,Pandas TA SQZPRO on wide,matched,0,1,1,0,0,512,492,0,Pandas TA Classic,pandasMomentum.json
+368,Squeeze Pro,2,Pandas TA SQZPRO on normal,matched,0,1,1,0,0,512,492,0,Pandas TA Classic,pandasMomentum.json
+368,Squeeze Pro,3,Pandas TA SQZPRO on narrow,matched,0,1,1,0,0,512,492,0,Pandas TA Classic,pandasMomentum.json
+368,Squeeze Pro,4,Pandas TA SQZPRO off,matched,0,1,1,0,0,512,492,0,Pandas TA Classic,pandasMomentum.json
+368,Squeeze Pro,5,Pandas TA SQZPRO no squeeze,matched,0,1,1,0,0,512,492,0,Pandas TA Classic,pandasMomentum.json
+369,Standard Error Bands,0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+369,Standard Error Bands,1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+369,Standard Error Bands,2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",0,Upper,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",1,Center,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",2,Lower,matched,0,3,3,0,0,12288,12247,0,Wickra,bandcheck.json
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",3,QuanTAlib expanding center,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,momentum.json
+371,SuperTrend Bands,0,Upper,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+371,SuperTrend Bands,1,Lower,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+371,SuperTrend Bands,2,Trend,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+371,SuperTrend Bands,3,Width,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+371,SuperTrend Bands,4,Stop,matched,0,3,3,0,0,12288,12288,0,QuanTAlib,channelcheck.json
+372,TTM Linear Regression Channel,0,Upper 3,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+372,TTM Linear Regression Channel,1,Upper 2,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+372,TTM Linear Regression Channel,2,Upper 1,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+372,TTM Linear Regression Channel,3,Center,matched,0,2,2,0,0,4608,4608,0,QuanTAlib,momentum.json | secondary.json
+372,TTM Linear Regression Channel,4,Lower 1,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+372,TTM Linear Regression Channel,5,Lower 2,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+372,TTM Linear Regression Channel,6,Lower 3,matched,1,1,1,0,0,4096,4096,0,QuanTAlib,secondary.json
+373,TTM Squeeze Momentum,0,SQZMOM Momentum,matched,0,3,3,0,0,12288,12174,0,TA-Lib,momentum-ta.json
+373,TTM Squeeze Momentum,1,SQZMOM Squeeze,matched,0,3,3,0,0,12288,12174,0,TA-Lib,momentum-ta.json
+373,TTM Squeeze Momentum,2,Wickra TTM momentum,matched,0,3,3,0,0,12288,12206,0,Wickra,bandcheck.json
+373,TTM Squeeze Momentum,3,Wickra TTM squeeze,matched,0,3,3,0,0,12288,12206,0,Wickra,bandcheck.json
+374,VWAP Standard Deviation Bands,0,Upper,matched,0,3,3,0,0,12288,12288,0,Wickra,bandcheck.json
+374,VWAP Standard Deviation Bands,1,Center,matched,0,3,3,0,0,12288,12288,0,Wickra,bandcheck.json
+374,VWAP Standard Deviation Bands,2,Lower,matched,0,3,3,0,0,12288,12288,0,Wickra,bandcheck.json
+374,VWAP Standard Deviation Bands,3,Wickra VWAP stddev,matched,0,3,3,0,0,12288,12288,0,Wickra,bandcheck.json
+375,Anchored VWAP,0,Anchored VWAP,matched,0,2,2,0,0,4608,4596,0,Wickra,cross.json | oscillator.json
+376,Archer On-Balance Volume,0,OBV,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,1,OBV_min_2,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,2,OBV_max_2,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,3,OBVe_4,matched,0,1,1,0,0,512,509,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,4,OBVe_12,matched,0,1,1,0,0,512,501,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,5,AOBV_LR_2,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,6,AOBV_SR_2,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+376,Archer On-Balance Volume,7,AOBV,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+376,Archer On-Balance Volume,8,AOBV Slow,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+377,Better Volume,0,Better Volume,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+378,Chaikin Accumulation/Distribution Line,0,AD,matched,0,3,3,0,0,5120,5120,0,QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+378,Chaikin Accumulation/Distribution Line,1,ADo,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+379,Chaikin Money Flow,0,CMF,matched,0,2,2,0,0,4608,4582,0,TA-Lib | Wickra,cross.json | ta.json
+379,Chaikin Money Flow,1,CMF Open,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+379,Chaikin Money Flow,2,CMF expanding,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+380,Chaikin Oscillator,0,ADOSC,matched,0,1,1,0,0,4096,4087,0,TA-Lib,ta.json
+380,Chaikin Oscillator,1,Chaikin 12/26,matched,0,1,1,0,0,512,487,0,Wickra,cross.json
+380,Chaikin Oscillator,2,Pandas ADOSC,matched,0,1,1,0,0,512,503,0,Pandas TA Classic,cross.json
+380,Chaikin Oscillator,3,QuanTAlib ADOSC,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+381,Cumulative Volume-Weighted Average Price (VWAP),0,VWAP,matched,0,2,2,0,0,4608,4608,0,TA-Lib | Wickra,cross.json | ta.json
+381,Cumulative Volume-Weighted Average Price (VWAP),1,VWAP reset,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+382,Ease of Movement,0,EMV,matched,0,1,1,0,0,4096,4082,0,TA-Lib,ta.json
+382,Ease of Movement,1,EOM,matched,0,2,2,0,0,1024,996,0,Pandas TA Classic | Wickra,cross.json
+382,Ease of Movement,2,EMV raw,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+382,Ease of Movement,3,QuanTAlib EOM,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+383,Elder Force Index (Volume Force),0,EFI,matched,0,3,3,0,0,5120,5078,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | ta.json
+383,Elder Force Index (Volume Force),1,EFI streaming,matched,0,2,2,0,0,1024,1024,0,QuanTAlib,cross.json
+383,Elder Force Index (Volume Force),2,FI raw input,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+384,Intraday Intensity Index,0,III,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+384,Intraday Intensity Index,1,III moving mean,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+385,Klinger Volume Oscillator,0,KVO,matched,0,1,1,0,0,4096,4041,0,TA-Lib,ta.json
+385,Klinger Volume Oscillator,1,KVO Signal,matched,0,1,1,0,0,4096,4041,0,TA-Lib,ta.json
+385,Klinger Volume Oscillator,2,Wickra Kvo,matched,0,1,1,0,0,512,486,0,Wickra,cross.json
+385,Klinger Volume Oscillator,3,Pandas KVO,matched,0,1,1,0,0,512,457,0,Pandas TA Classic,cross.json
+385,Klinger Volume Oscillator,4,Pandas KVO Signal,matched,0,1,1,0,0,512,445,0,Pandas TA Classic,cross.json
+385,Klinger Volume Oscillator,5,QuanTAlib KVO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+385,Klinger Volume Oscillator,6,QuanTAlib signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+386,Modified On-Balance Volume,0,Smoothed OBV,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+386,Modified On-Balance Volume,1,Signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+387,Money Flow Index,0,MFI,matched,0,3,3,0,0,5120,5078,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | ta.json
+387,Money Flow Index,1,MFI streaming,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+388,Negative Volume Index,0,NVI,matched,0,2,2,0,0,4608,4608,0,TA-Lib | Wickra,cross.json | ta.json
+388,Negative Volume Index,1,NVI base 100,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+388,Negative Volume Index,2,Pandas NVI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+389,On-Balance Volume (OBV),0,OBV,matched,0,2,2,0,0,4608,4608,0,Pandas TA Classic | TA-Lib,cross.json | ta.json
+389,On-Balance Volume (OBV),1,OBV zero seed,matched,0,2,2,0,0,1024,1024,0,QuanTAlib | Wickra,cross.json
+390,Percentage Volume Oscillator,0,PVO,matched,0,2,2,0,0,4608,4558,0,Pandas TA Classic | TA-Lib,cross.json | ta.json
+390,Percentage Volume Oscillator,1,PVO Histogram,matched,0,1,1,0,0,512,479,0,Pandas TA Classic,cross.json
+390,Percentage Volume Oscillator,2,PVO Signal,matched,0,1,1,0,0,512,479,0,Pandas TA Classic,cross.json
+390,Percentage Volume Oscillator,3,QuanTAlib PVO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+390,Percentage Volume Oscillator,4,QuanTAlib signal,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+390,Percentage Volume Oscillator,5,QuanTAlib histogram,matched,0,1,1,0,0,4096,4096,0,QuanTAlib,qosc.json
+391,Positive Volume Index,0,PVI,matched,0,2,2,0,0,4608,4608,0,TA-Lib | Wickra,cross.json | ta.json
+391,Positive Volume Index,1,PVI base 100,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+391,Positive Volume Index,2,Pandas PVI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+392,Price–Volume Divergence,0,Price–Volume Divergence,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+393,Price–Volume Product,0,Price–Volume Product,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,cross.json
+394,Price–Volume Rank,0,PVR,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+394,Price–Volume Rank,1,Pandas PVR,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+395,"Price–Volume Trend (PVT, VPT)",0,PVT,matched,0,3,3,0,0,5120,5120,0,QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+395,"Price–Volume Trend (PVT, VPT)",1,Pandas PVT,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+396,Relative Volume,0,RVOL,matched,0,2,2,0,0,4608,4580,0,Pandas TA Classic | TA-Lib,cross.json | ta.json
+397,Rolling VWAP,0,Rolling VWAP,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+398,Session VWAP,0,Session VWAP,matched,0,2,2,0,0,1024,1024,0,Pandas TA Classic | Wickra,cross.json
+399,Sibbet Demand Index,0,Sibbet Demand Index,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+400,Time Segmented Volume,0,Time Segmented Volume,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+401,Time-Weighted Average Price,0,Time-Weighted Average Price,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+402,Trade Volume Index,0,Trade Volume Index,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+403,Twiggs Money Flow,0,Twiggs Money Flow,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+404,Volume Accumulation,0,Volume Accumulation,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+405,Volume Flow Indicator,0,Volume Flow Indicator,matched,0,1,1,0,0,512,467,0,Pandas TA Classic,cross.json
+406,Volume Oscillator,0,VolumeOscillator,matched,0,1,1,0,0,512,487,0,Wickra,cross.json
+406,Volume Oscillator,1,VO,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+406,Volume Oscillator,2,VOSC,matched,0,1,1,0,0,512,485,0,Pandas TA Classic,cross.json
+407,Volume Rate of Change,0,Volume Rate of Change,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+408,Volume-Weighted Accumulation/Distribution,0,Volume-Weighted Accumulation/Distribution,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+409,Volume Zone Oscillator,0,Volume Zone Oscillator,matched,0,1,1,0,0,512,498,0,Wickra,cross.json
+410,Williams Accumulation/Distribution,0,WAD,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+410,Williams Accumulation/Distribution,1,WAD with warmup,matched,0,2,2,0,0,1024,1022,0,Pandas TA Classic | Wickra,cross.json
+410,Williams Accumulation/Distribution,2,Volume WAD,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+411,Williams Accumulation/Distribution Oscillator,0,Williams Accumulation/Distribution Oscillator,matched,0,1,1,0,0,512,499,0,Wickra,cross.json
+412,Williams Market Facilitation Index,0,MARKETFI,matched,0,5,5,0,0,6144,6144,0,Pandas TA Classic | QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+413,Andrews’ Pitchfork,0,Median,matched,0,1,1,0,0,4096,4078,0,Wickra,pivotcheck.json
+413,Andrews’ Pitchfork,1,Upper,matched,0,1,1,0,0,4096,4078,0,Wickra,pivotcheck.json
+413,Andrews’ Pitchfork,2,Lower,matched,0,1,1,0,0,4096,4078,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,0,0%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,1,23.6%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,2,38.2%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,3,50%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,4,61.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,5,78.6%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+414,Automatic Fibonacci Retracement,6,100%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,0,PP,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,1,R1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,2,R2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,3,R3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,4,R4,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,5,S1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,6,S2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,7,S3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+415,Camarilla Pivot Points,8,S4,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+416,Central Pivot Range,0,CPR RealUpperBand,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+416,Central Pivot Range,1,CPR RealMiddleBand,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+416,Central Pivot Range,2,CPR RealLowerBand,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+417,Classic Pivot Points,0,PP,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,1,R1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,2,R2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,3,R3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,4,S1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,5,S2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+417,Classic Pivot Points,6,S3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+418,DeMark Pivot Points,0,PP,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+418,DeMark Pivot Points,1,R1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+418,DeMark Pivot Points,2,S1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+419,Extended Traditional Pivots,0,PP,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,1,R1,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,2,R2,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,3,R3,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,4,R4,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,5,R5,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,6,S1,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,7,S2,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,8,S3,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,9,S4,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+419,Extended Traditional Pivots,10,S5,matched,0,1,1,0,0,4096,4095,0,QuanTAlib,levels.json
+420,Fibonacci Arcs,0,38.2%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+420,Fibonacci Arcs,1,50%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+420,Fibonacci Arcs,2,61.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+421,Fibonacci Channel,0,Base,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+421,Fibonacci Channel,1,61.8%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+421,Fibonacci Channel,2,100%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+421,Fibonacci Channel,3,161.8%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+422,Fibonacci Confluence,0,Price,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+422,Fibonacci Confluence,1,Strength,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+423,Fibonacci Extension,0,127.2%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+423,Fibonacci Extension,1,141.4%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+423,Fibonacci Extension,2,161.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+423,Fibonacci Extension,3,200%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+423,Fibonacci Extension,4,261.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+424,Fibonacci Fan,0,38.2%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+424,Fibonacci Fan,1,50%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+424,Fibonacci Fan,2,61.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,0,PP,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,1,R1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,2,R2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,3,R3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,4,S1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,5,S2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+425,Fibonacci Pivot Points,6,S3,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+426,Fibonacci Projection,0,61.8%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+426,Fibonacci Projection,1,100%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+426,Fibonacci Projection,2,161.8%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+426,Fibonacci Projection,3,261.8%,matched,0,1,1,0,0,4096,3889,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,0,0%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,1,23.6%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,2,38.2%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,3,50%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,4,61.8%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,5,78.6%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+427,Fibonacci Retracement,6,100%,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+428,Fibonacci Time Zones,0,On zone,matched,0,1,1,0,0,4096,4078,0,Wickra,pivotcheck.json
+428,Fibonacci Time Zones,1,Bars to next,matched,0,1,1,0,0,4096,4078,0,Wickra,pivotcheck.json
+429,Golden Pocket,0,Low,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+429,Golden Pocket,1,Mid,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+429,Golden Pocket,2,High,matched,0,1,1,0,0,4096,4016,0,Wickra,pivotcheck.json
+430,Liquidity Sweep,0,Sweep,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,cross.json
+431,Murrey Math Lines,0,8/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,1,7/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,2,6/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,3,5/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,4,4/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,5,3/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,6,2/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,7,1/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+431,Murrey Math Lines,8,0/8,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+432,Pivot Reversal,0,Reversal,matched,0,1,1,0,0,4096,4092,0,Wickra,pivotcheck.json
+433,Swing Highs and Lows,0,Swing high,matched,0,1,1,0,0,4096,82,0,QuanTAlib,levels.json
+433,Swing Highs and Lows,1,Swing low,matched,0,1,1,0,0,4096,86,0,QuanTAlib,levels.json
+433,Swing Highs and Lows,2,Last swing high,matched,0,1,1,0,0,4096,3888,0,QuanTAlib,levels.json
+433,Swing Highs and Lows,3,Last swing low,matched,0,1,1,0,0,4096,4006,0,QuanTAlib,levels.json
+434,TTM Scalper Alert,0,Pivot high,matched,0,1,1,0,0,4096,964,0,QuanTAlib,levels.json
+434,TTM Scalper Alert,1,Pivot low,matched,0,1,1,0,0,4096,953,0,QuanTAlib,levels.json
+435,Volume-Weighted Support and Resistance,0,Support,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+435,Volume-Weighted Support and Resistance,1,Resistance,matched,0,1,1,0,0,4096,4083,0,Wickra,pivotcheck.json
+436,Williams Fractals,0,FRACTAL SwingHigh,matched,0,1,1,0,0,4096,4092,0,TA-Lib,ta.json
+436,Williams Fractals,1,FRACTAL SwingLow,matched,0,1,1,0,0,4096,4092,0,TA-Lib,ta.json
+437,Woodie Pivot Points,0,PP,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+437,Woodie Pivot Points,1,R1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+437,Woodie Pivot Points,2,R2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+437,Woodie Pivot Points,3,S1,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+437,Woodie Pivot Points,4,S2,matched,0,1,1,0,0,4096,4095,0,Wickra,pivotcheck.json
+438,Zig Zag,0,ZIGZAG ZigZag,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+438,Zig Zag,1,ZIGZAG Trend,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+438,Zig Zag,2,ZIGZAG PivotIdx,matched,0,1,1,0,0,4096,4095,0,TA-Lib,ta.json
+439,Absolute Breadth Index,0,Absolute Breadth Index,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+440,Advance–Decline Line,0,Advance–Decline Line,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+441,Advance–Decline Ratio,0,Advance–Decline Ratio,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+442,Advance–Decline Volume Line (Cumulative Volume Index),0,Advance–Decline Volume Line (Cumulative Volume Index),matched,0,2,2,0,0,8192,8192,0,Wickra,breadth.json
+443,Arms Index (TRIN),0,Arms Index (TRIN),matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+444,Bullish Percent Index,0,Bullish Percent Index,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+445,High–Low Index,0,High–Low Index,matched,0,1,1,0,0,4096,4083,0,Wickra,breadth.json
+446,McClellan Oscillator,0,McClellan Oscillator,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+447,McClellan Summation Index,0,McClellan Summation Index,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+448,New Highs Minus New Lows,0,New Highs Minus New Lows,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+449,Percent Above Moving Average,0,Percent Above Moving Average,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+450,Tick Index,0,Tick Index,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+451,Up–Down Volume Ratio,0,Up–Down Volume Ratio,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+452,Zweig Breadth Thrust,0,Zweig Breadth Thrust,matched,0,1,1,0,0,4096,4083,0,Wickra,breadth.json
+453,Composite Profile,0,POC,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+453,Composite Profile,1,VAH,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+453,Composite Profile,2,VAL,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,0,Mon,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,1,Tue,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,2,Wed,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,3,Thu,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,4,Fri,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,5,Sat,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+454,Day-of-Week Return Profile,6,Sun,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+455,High and Low Volume Nodes,0,HVN,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+455,High and Low Volume Nodes,1,LVN,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,0,00:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,1,01:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,2,02:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,3,03:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,4,04:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,5,05:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,6,06:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,7,07:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,8,08:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,9,09:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,10,10:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,11,11:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,12,12:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,13,13:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,14,14:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,15,15:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,16,16:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,17,17:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,18,18:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,19,19:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,20,20:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,21,21:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,22,22:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+456,Intraday Volatility Profile,23,23:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+457,Opening Range and Initial Balance,0,High,matched,0,6,6,0,0,24576,24576,0,Wickra,profilecheck.json
+457,Opening Range and Initial Balance,1,Low,matched,0,6,6,0,0,24576,24576,0,Wickra,profilecheck.json
+457,Opening Range and Initial Balance,2,Breakout distance,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+458,Overnight and Intraday Returns,0,Overnight,matched,0,3,3,0,0,12288,12216,0,Wickra,profilecheck.json
+458,Overnight and Intraday Returns,1,Intraday,matched,0,3,3,0,0,12288,12216,0,Wickra,profilecheck.json
+459,Overnight Gap,0,Overnight Gap,matched,0,3,3,0,0,12288,12216,0,Wickra,profilecheck.json
+460,Regional Session Ranges,0,Asia,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+460,Regional Session Ranges,1,Europe,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+460,Regional Session Ranges,2,US,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+461,Seasonal Z-Score,0,Seasonal Z-Score,matched,0,3,3,0,0,12288,12141,0,Wickra,profilecheck.json
+462,Session High and Low,0,High,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+462,Session High and Low,1,Low,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+463,Single Prints,0,Single Prints,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,0,00:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,1,01:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,2,02:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,3,03:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,4,04:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,5,05:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,6,06:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,7,07:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,8,08:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,9,09:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,10,10:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,11,11:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,12,12:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,13,13:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,14,14:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,15,15:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,16,16:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,17,17:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,18,18:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,19,19:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,20,20:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,21,21:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,22,22:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+464,Time-of-Day Return Profile,23,23:00 UTC,matched,0,3,3,0,0,12288,12285,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,0,Low,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,1,High,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,2,Bin 1,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,3,Bin 2,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,4,Bin 3,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,5,Bin 4,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,6,Bin 5,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,7,Bin 6,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,8,Bin 7,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,9,Bin 8,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,10,Bin 9,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,11,Bin 10,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,12,Bin 11,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,13,Bin 12,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,14,Bin 13,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,15,Bin 14,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,16,Bin 15,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,17,Bin 16,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,18,Bin 17,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,19,Bin 18,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,20,Bin 19,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,21,Bin 20,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,22,Bin 21,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,23,Bin 22,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,24,Bin 23,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,25,Bin 24,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,26,Bin 25,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,27,Bin 26,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,28,Bin 27,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,29,Bin 28,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,30,Bin 29,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,31,Bin 30,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,32,Bin 31,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+465,Time Price Opportunity Profile,33,Bin 32,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+466,Turn-of-Month Effect,0,Turn-of-Month Effect,matched,0,3,3,0,0,12288,12144,0,Wickra,profilecheck.json
+467,Untested Point of Control,0,Untested Point of Control,matched,0,3,3,0,0,12288,12219,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,0,00:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,1,01:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,2,02:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,3,03:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,4,04:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,5,05:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,6,06:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,7,07:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,8,08:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,9,09:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,10,10:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,11,11:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,12,12:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,13,13:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,14,14:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,15,15:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,16,16:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,17,17:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,18,18:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,19,19:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,20,20:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,21,21:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,22,22:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+468,Volume-by-Time Profile,23,23:00 UTC,matched,0,3,3,0,0,12288,12288,0,Wickra,profilecheck.json
+469,Volume Profile,0,Low,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,1,High,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,2,Bin 1,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,3,Bin 2,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,4,Bin 3,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,5,Bin 4,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,6,Bin 5,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,7,Bin 6,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,8,Bin 7,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,9,Bin 8,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,10,Bin 9,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,11,Bin 10,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,12,Bin 11,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,13,Bin 12,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,14,Bin 13,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,15,Bin 14,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,16,Bin 15,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,17,Bin 16,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,18,Bin 17,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,19,Bin 18,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,20,Bin 19,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,21,Bin 20,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,22,Bin 21,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,23,Bin 22,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,24,Bin 23,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,25,Bin 24,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,26,Bin 25,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,27,Bin 26,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,28,Bin 27,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,29,Bin 28,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,30,Bin 29,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,31,Bin 30,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,32,Bin 31,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+469,Volume Profile,33,Bin 32,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+470,Volume Profile Shape,0,Volume Profile Shape,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+471,Volume Value Area,0,POC,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+471,Volume Value Area,1,VAH,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+471,Volume Value Area,2,VAL,matched,0,3,3,0,0,12288,12247,0,Wickra,profilecheck.json
+472,Amihud Illiquidity,0,AmihudIlliquidity,matched,0,1,1,0,0,4096,4082,0,Wickra,micro.json
+473,Cumulative Volume Delta,0,CumulativeVolumeDelta,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+474,Effective Spread,0,EffectiveSpread bps,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+475,Hasbrouck Information Share,0,HasbrouckInformationShare,matched,0,1,1,0,0,4096,4081,0,Wickra,micro.json
+476,Kyle’s Lambda,0,KylesLambda,matched,0,1,1,0,0,4096,4082,0,Wickra,micro.json
+477,Microprice,0,Microprice,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+478,Order Book Depth Slope,0,DepthSlope,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+479,Order Book Imbalance,0,OrderBookImbalanceTop1,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+479,Order Book Imbalance,1,OrderBookImbalanceFull,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+479,Order Book Imbalance,2,OrderBookImbalanceTopN,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+480,Order Flow Imbalance,0,OrderFlowImbalance,matched,0,1,1,0,0,4096,4082,0,Wickra,micro.json
+481,Probability of Informed Trading (PIN),0,Pin,matched,0,1,1,0,0,4096,4083,0,Wickra,micro.json
+482,Quoted Spread,0,QuotedSpread bps,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+483,Realized Spread,0,RealizedSpread bps,matched,0,1,1,0,0,4096,4082,0,Wickra,micro.json
+484,Roll Implied Spread,0,RollMeasure,matched,0,1,1,0,0,4096,4082,0,Wickra,micro.json
+485,Signed Volume,0,SignedVolume,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+486,Trade Sign Autocorrelation,0,TradeSignAutocorrelation,matched,0,1,1,0,0,4096,4083,0,Wickra,micro.json
+487,Trade Volume Imbalance,0,TradeImbalance,matched,0,1,1,0,0,4096,4083,0,Wickra,micro.json
+488,Volume Footprint,0,Price,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+488,Volume Footprint,1,Bid volume,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+488,Volume Footprint,2,Ask volume,matched,0,1,1,0,0,4096,4096,0,Wickra,micro.json
+489,Volume-Synchronized Probability of Informed Trading (VPIN),0,Vpin,matched,0,1,1,0,0,4096,4052,0,Wickra,micro.json
+490,Dated Futures Basis,0,Dated Futures Basis,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+491,Estimated Leverage Ratio,0,Estimated Leverage Ratio,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+492,Funding-Implied Annual Rate,0,Funding-Implied Annual Rate,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+493,Funding Rate Z-Score,0,Funding Rate Z-Score,matched,0,1,1,0,0,4096,4083,0,Wickra,breadth.json
+494,Futures–Perpetual Calendar Spread,0,Futures–Perpetual Calendar Spread,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+495,Liquidation Breakdown,0,Long,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+495,Liquidation Breakdown,1,Short,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+495,Liquidation Breakdown,2,Net,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+495,Liquidation Breakdown,3,Total,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+495,Liquidation Breakdown,4,Imbalance,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+496,Long–Short Ratio,0,Long–Short Ratio,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+497,Mean Funding Rate,0,Mean Funding Rate,matched,0,1,1,0,0,4096,4083,0,Wickra,breadth.json
+498,Open Interest Delta,0,Open Interest Delta,matched,0,1,1,0,0,4096,4095,0,Wickra,breadth.json
+499,Open Interest Momentum,0,Open Interest Momentum,matched,0,1,1,0,0,4096,4082,0,Wickra,breadth.json
+500,Open Interest–Price Divergence,0,Open Interest–Price Divergence,matched,0,1,1,0,0,4096,4082,0,Wickra,breadth.json
+501,Open Interest to Volume,0,Open Interest to Volume,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+502,Open-Interest-Weighted Price,0,Open-Interest-Weighted Price,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+503,Perpetual Funding Rate,0,Perpetual Funding Rate,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+504,Perpetual Premium Index (Funding Basis),0,Perpetual Premium Index (Funding Basis),matched,0,2,2,0,0,8192,8192,0,Wickra,breadth.json
+505,Taker Buy–Sell Ratio,0,Taker Buy–Sell Ratio,matched,0,1,1,0,0,4096,4096,0,Wickra,breadth.json
+506,Average Price (OHLC4),0,AVGPRICE,matched,0,5,5,0,0,6144,6144,0,Pandas TA Classic | QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+507,Candle Body Midpoint,0,Candle Body Midpoint,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+508,Candle Body Percentage,0,BodySizePct,matched,0,2,2,0,0,4608,4608,0,Wickra,cross.json | oscillator.json
+508,Candle Body Percentage,1,Body percentage,matched,1,1,1,0,0,4096,4096,0,Wickra,oscillator.json
+509,Candle Z-Scores,0,Open Z,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+509,Candle Z-Scores,1,High Z,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+509,Candle Z-Scores,2,Low Z,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+509,Candle Z-Scores,3,Close Z,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,cross.json
+510,Close Versus Open,0,Close Versus Open,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+511,Median Price (HL2),0,MEDPRICE,matched,0,5,5,0,0,6144,6144,0,Pandas TA Classic | QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+512,Price Distance,0,Price Distance,matched,0,1,1,0,0,512,511,0,Pandas TA Classic,cross.json
+513,Relative High–Low Range,0,Relative High–Low Range,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+514,Rolling Midpoint,0,MIDPOINT,matched,0,3,3,0,0,5120,5081,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | ta.json
+514,Rolling Midpoint,1,Expanding midpoint,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+515,Rolling Midprice,0,MIDPRICE,matched,0,3,3,0,0,5120,5081,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | ta.json
+515,Rolling Midprice,1,Expanding midprice,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+516,Typical Price (HLC3),0,TYPPRICE,matched,0,4,4,0,0,5632,5632,0,Pandas TA Classic | TA-Lib | Wickra,cross.json | ta.json
+516,Typical Price (HLC3),1,OHL average,matched,0,1,1,0,0,512,512,0,QuanTAlib,cross.json
+517,Weighted Close,0,WCLPRICE,matched,0,4,4,0,0,5632,5632,0,Pandas TA Classic | QuanTAlib | TA-Lib | Wickra,cross.json | ta.json
+518,Wick Imbalance Ratio,0,Wick Imbalance Ratio,matched,0,1,1,0,0,512,512,0,Wickra,cross.json
+519,CandleVolume,0,CandleVolume body,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+519,CandleVolume,1,CandleVolume width,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+520,Dollar Bars,0,DollarBars open,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,1,DollarBars high,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,2,DollarBars low,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,3,DollarBars close,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,4,DollarBars volume,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,5,DollarBars direction,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,6,DollarBars count,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+520,Dollar Bars,7,DollarBars dollar,matched,0,1,1,0,0,4096,462,0,Wickra,formations.json
+521,Equivolume,0,Equivolume height,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+521,Equivolume,1,Equivolume width,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+522,Heikin-Ashi,0,HA HAOpen,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+522,Heikin-Ashi,1,HA HAHigh,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+522,Heikin-Ashi,2,HA HALow,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+522,Heikin-Ashi,3,HA HAClose,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+523,Heikin-Ashi Oscillator,0,HeikinAshiOscillator oscillator,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+524,Kagi Lines,0,KagiBars open,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,1,KagiBars high,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,2,KagiBars low,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,3,KagiBars close,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,4,KagiBars volume,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,5,KagiBars direction,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+524,Kagi Lines,6,KagiBars count,matched,0,1,1,0,0,4096,310,0,Wickra,formations.json
+525,Point and Figure Columns,0,PointAndFigureBars open,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,1,PointAndFigureBars high,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,2,PointAndFigureBars low,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,3,PointAndFigureBars close,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,4,PointAndFigureBars volume,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,5,PointAndFigureBars direction,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+525,Point and Figure Columns,6,PointAndFigureBars count,matched,0,1,1,0,0,4096,222,0,Wickra,formations.json
+526,Range Bars,0,RangeBars open,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,1,RangeBars high,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,2,RangeBars low,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,3,RangeBars close,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,4,RangeBars volume,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,5,RangeBars direction,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+526,Range Bars,6,RangeBars count,matched,0,1,1,0,0,4096,234,0,Wickra,formations.json
+527,Renko Bricks,0,RenkoBars open,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,1,RenkoBars high,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,2,RenkoBars low,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,3,RenkoBars close,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,4,RenkoBars volume,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,5,RenkoBars direction,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+527,Renko Bricks,6,RenkoBars count,matched,0,1,1,0,0,4096,827,0,Wickra,formations.json
+528,Run Bars,0,RunBars open,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,1,RunBars high,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,2,RunBars low,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,3,RunBars close,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,4,RunBars volume,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,5,RunBars direction,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,6,RunBars count,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+528,Run Bars,7,RunBars length,matched,0,1,1,0,0,4096,260,0,Wickra,formations.json
+529,Smoothed Heikin-Ashi,0,SmoothedHeikinAshi open,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+529,Smoothed Heikin-Ashi,1,SmoothedHeikinAshi high,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+529,Smoothed Heikin-Ashi,2,SmoothedHeikinAshi low,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+529,Smoothed Heikin-Ashi,3,SmoothedHeikinAshi close,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+529,Smoothed Heikin-Ashi,4,SmoothedHeikinAshi volume,matched,0,1,1,0,0,4096,4083,0,Wickra,formations.json
+530,Three-Line Break Bars,0,ThreeLineBreakBars open,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,1,ThreeLineBreakBars high,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,2,ThreeLineBreakBars low,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,3,ThreeLineBreakBars close,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,4,ThreeLineBreakBars volume,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,5,ThreeLineBreakBars direction,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+530,Three-Line Break Bars,6,ThreeLineBreakBars count,matched,0,1,1,0,0,4096,1322,0,Wickra,formations.json
+531,Three-Line Break Direction,0,ThreeLineBreak direction,matched,0,1,1,0,0,4096,4095,0,Wickra,formations.json
+532,Tick Bars,0,TickBars open,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,1,TickBars high,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,2,TickBars low,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,3,TickBars close,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,4,TickBars volume,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,5,TickBars direction,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+532,Tick Bars,6,TickBars count,matched,0,1,1,0,0,4096,292,0,Wickra,formations.json
+533,Tick Imbalance Bars,0,ImbalanceBars open,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,1,ImbalanceBars high,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,2,ImbalanceBars low,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,3,ImbalanceBars close,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,4,ImbalanceBars volume,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,5,ImbalanceBars direction,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,6,ImbalanceBars count,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+533,Tick Imbalance Bars,7,ImbalanceBars imbalance,matched,0,1,1,0,0,4096,18,0,Wickra,formations.json
+534,Volume Bars,0,VolumeBars open,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,1,VolumeBars high,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,2,VolumeBars low,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,3,VolumeBars close,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,4,VolumeBars volume,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,5,VolumeBars direction,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+534,Volume Bars,6,VolumeBars count,matched,0,1,1,0,0,4096,364,0,Wickra,formations.json
+535,AB=CD,0,Abcd signal,matched,0,1,1,0,0,4096,3882,0,Wickra,formations.json
+536,Bat,0,Bat signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+537,Butterfly,0,Butterfly signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+538,Crab,0,Crab signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+539,Cup and Handle,0,CupAndHandle signal,matched,0,1,1,0,0,4096,3882,0,Wickra,formations.json
+540,Cypher,0,Cypher signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+541,Double Top or Bottom,0,DoubleTopBottom signal,matched,0,1,1,0,0,4096,3889,0,Wickra,formations.json
+542,Flag or Pennant,0,FlagPennant signal,matched,0,1,1,0,0,4096,3889,0,Wickra,formations.json
+543,Gartley,0,Gartley signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+544,"Head and Shoulders, Including Inverse",0,HeadAndShoulders signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+545,Rectangle or Trading Range,0,RectangleRange signal,matched,0,1,1,0,0,4096,3882,0,Wickra,formations.json
+546,Shark,0,Shark signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+547,Three Drives,0,ThreeDrives signal,matched,0,1,1,0,0,4096,3780,0,Wickra,formations.json
+548,Triangle,0,Triangle signal,matched,0,1,1,0,0,4096,3882,0,Wickra,formations.json
+549,Triple Top or Bottom,0,TripleTopBottom signal,matched,0,1,1,0,0,4096,3860,0,Wickra,formations.json
+550,Wedge,0,Wedge signal,matched,0,1,1,0,0,4096,3882,0,Wickra,formations.json
+551,Abandoned Baby,0,CDLABANDONEDBABY,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+551,Abandoned Baby,1,AbandonedBaby,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+551,Abandoned Baby,2,cdl_abandonedbaby,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+552,Advance Block,0,CDLADVANCEBLOCK,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+552,Advance Block,1,AdvanceBlock,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+552,Advance Block,2,cdl_advanceblock,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+553,Belt Hold,0,CDLBELTHOLD,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+553,Belt Hold,1,BeltHold,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+553,Belt Hold,2,cdl_belthold,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+554,Breakaway,0,CDLBREAKAWAY,matched,0,2,2,0,0,69712,69684,0,TA-Lib,candles.json
+554,Breakaway,1,Breakaway,matched,0,1,1,0,0,512,508,0,Wickra,candleVariants.json
+554,Breakaway,2,cdl_breakaway,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+555,Closing Marubozu,0,CDLCLOSINGMARUBOZU,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+555,Closing Marubozu,1,ClosingMarubozu,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+555,Closing Marubozu,2,cdl_closingmarubozu,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+556,Concealing Baby Swallow,0,CDLCONCEALBABYSWALL,matched,0,2,2,0,0,69712,69686,0,TA-Lib,candles.json
+556,Concealing Baby Swallow,1,ConcealingBabySwallow,matched,0,1,1,0,0,512,509,0,Wickra,candleVariants.json
+556,Concealing Baby Swallow,2,cdl_concealbabyswall,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+557,Counterattack Lines,0,CDLCOUNTERATTACK,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+557,Counterattack Lines,1,Counterattack,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+557,Counterattack Lines,2,cdl_counterattack,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+558,Dark Cloud Cover or Piercing Line,0,CDLPIERCING,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+558,Dark Cloud Cover or Piercing Line,1,CDLDARKCLOUDCOVER,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+558,Dark Cloud Cover or Piercing Line,2,PiercingDarkCloud,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+558,Dark Cloud Cover or Piercing Line,3,cdl_piercing,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+558,Dark Cloud Cover or Piercing Line,4,cdl_darkcloudcover,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+559,Doji,0,CDLDOJI,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+559,Doji,1,Doji,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+559,Doji,2,cdl_doji,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+560,Doji Star,0,CDLDOJISTAR,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+560,Doji Star,1,DojiStar,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+560,Doji Star,2,cdl_dojistar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+561,Dragonfly Doji,0,CDLDRAGONFLYDOJI,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+561,Dragonfly Doji,1,DragonflyDoji,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+561,Dragonfly Doji,2,cdl_dragonflydoji,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+562,Dumpling Top,0,DumplingTop,matched,0,1,1,0,0,512,499,0,Wickra,candleVariants.json
+563,Engulfing Pattern,0,CDLENGULFING,matched,0,2,2,0,0,69712,69708,0,TA-Lib,candles.json
+563,Engulfing Pattern,1,Engulfing,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+563,Engulfing Pattern,2,cdl_engulfing,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+564,Evening Doji Star or Morning Doji Star,0,CDLMORNINGDOJISTAR,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+564,Evening Doji Star or Morning Doji Star,1,CDLEVENINGDOJISTAR,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+564,Evening Doji Star or Morning Doji Star,2,EveningDojiStar,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+564,Evening Doji Star or Morning Doji Star,3,MorningDojiStar,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+564,Evening Doji Star or Morning Doji Star,4,cdl_morningdojistar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+564,Evening Doji Star or Morning Doji Star,5,cdl_eveningdojistar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+565,Evening Star or Morning Star,0,CDLMORNINGSTAR,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+565,Evening Star or Morning Star,1,CDLEVENINGSTAR,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+565,Evening Star or Morning Star,2,MorningEveningStar,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+565,Evening Star or Morning Star,3,cdl_morningstar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+565,Evening Star or Morning Star,4,cdl_eveningstar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+566,Fry Pan Bottom,0,FryPanBottom,matched,0,1,1,0,0,512,499,0,Wickra,candleVariants.json
+567,Gap Side-by-Side White Lines,0,CDLGAPSIDESIDEWHITE,matched,0,2,2,0,0,69712,69698,0,TA-Lib,candles.json
+567,Gap Side-by-Side White Lines,1,GapSideBySideWhite,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+567,Gap Side-by-Side White Lines,2,cdl_gapsidesidewhite,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+568,Gravestone Doji,0,CDLGRAVESTONEDOJI,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+568,Gravestone Doji,1,GravestoneDoji,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+568,Gravestone Doji,2,cdl_gravestonedoji,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+569,Hammer,0,CDLHAMMER,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+569,Hammer,1,Hammer,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+569,Hammer,2,cdl_hammer,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+570,Hanging Man,0,CDLHANGINGMAN,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+570,Hanging Man,1,HangingMan,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+570,Hanging Man,2,cdl_hangingman,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+571,Harami,0,CDLHARAMI,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+571,Harami,1,Harami,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+571,Harami,2,cdl_harami,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+572,Harami Cross,0,CDLHARAMICROSS,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+572,Harami Cross,1,HaramiCross,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+572,Harami Cross,2,cdl_haramicross,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+573,High-Wave Candle,0,CDLHIGHWAVE,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+573,High-Wave Candle,1,HighWave,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+573,High-Wave Candle,2,cdl_highwave,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+574,Hikkake,0,CDLHIKKAKE,matched,0,2,2,0,0,69712,69702,0,TA-Lib,candles.json
+574,Hikkake,1,Hikkake,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+574,Hikkake,2,cdl_hikkake,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+575,Homing Pigeon,0,CDLHOMINGPIGEON,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+575,Homing Pigeon,1,HomingPigeon,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+575,Homing Pigeon,2,cdl_homingpigeon,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+576,Identical Three Crows,0,CDLIDENTICAL3CROWS,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+576,Identical Three Crows,1,IdenticalThreeCrows,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+576,Identical Three Crows,2,cdl_identical3crows,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+577,In-Neck Pattern,0,CDLINNECK,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+577,In-Neck Pattern,1,InNeck,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+577,In-Neck Pattern,2,cdl_inneck,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+578,Inside Bar,0,cdl_inside,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+579,Inverted Hammer,0,CDLINVERTEDHAMMER,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+579,Inverted Hammer,1,InvertedHammer,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+579,Inverted Hammer,2,cdl_invertedhammer,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+580,Kicking,0,CDLKICKING,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+580,Kicking,1,Kicking,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+580,Kicking,2,cdl_kicking,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+581,Kicking by Length,0,CDLKICKINGBYLENGTH,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+581,Kicking by Length,1,KickingByLength,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+581,Kicking by Length,2,cdl_kickingbylength,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+582,Ladder Bottom,0,CDLLADDERBOTTOM,matched,0,2,2,0,0,69712,69684,0,TA-Lib,candles.json
+582,Ladder Bottom,1,LadderBottom,matched,0,1,1,0,0,512,508,0,Wickra,candleVariants.json
+582,Ladder Bottom,2,cdl_ladderbottom,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+583,Long-Legged Doji,0,CDLLONGLEGGEDDOJI,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+583,Long-Legged Doji,1,LongLeggedDoji,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+583,Long-Legged Doji,2,cdl_longleggeddoji,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+584,Long Line,0,CDLLONGLINE,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+584,Long Line,1,LongLine,matched,0,1,1,0,0,512,507,0,Wickra,candleVariants.json
+584,Long Line,2,cdl_longline,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+585,Marubozu,0,CDLMARUBOZU,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+585,Marubozu,1,Marubozu,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+585,Marubozu,2,cdl_marubozu,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+586,Matching Low,0,CDLMATCHINGLOW,matched,0,2,2,0,0,69712,69700,0,TA-Lib,candles.json
+586,Matching Low,1,MatchingLow,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+586,Matching Low,2,cdl_matchinglow,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+587,Mat Hold,0,CDLMATHOLD,matched,0,2,2,0,0,69712,69684,0,TA-Lib,candles.json
+587,Mat Hold,1,MatHold,matched,0,1,1,0,0,512,508,0,Wickra,candleVariants.json
+587,Mat Hold,2,cdl_mathold,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+588,Modified Hikkake,0,CDLHIKKAKEMOD,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+588,Modified Hikkake,1,HikkakeModified,matched,0,1,1,0,0,512,509,0,Wickra,candleVariants.json
+588,Modified Hikkake,2,cdl_hikkakemod,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+589,New Price Lines,0,NewPriceLines,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+590,On-Neck Pattern,0,CDLONNECK,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+590,On-Neck Pattern,1,OnNeck,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+590,On-Neck Pattern,2,cdl_onneck,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+591,Opening Marubozu,0,OpeningMarubozu,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+592,Rickshaw Man,0,CDLRICKSHAWMAN,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+592,Rickshaw Man,1,RickshawMan,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+592,Rickshaw Man,2,cdl_rickshawman,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+593,Rising Three Methods or Falling Three Methods,0,CDLRISEFALL3METHODS,matched,0,2,2,0,0,69712,69684,0,TA-Lib,candles.json
+593,Rising Three Methods or Falling Three Methods,1,RisingThreeMethods,matched,0,1,1,0,0,512,508,0,Wickra,candleVariants.json
+593,Rising Three Methods or Falling Three Methods,2,FallingThreeMethods,matched,0,1,1,0,0,512,508,0,Wickra,candleVariants.json
+593,Rising Three Methods or Falling Three Methods,3,cdl_risefall3methods,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+594,Separating Lines,0,CDLSEPARATINGLINES,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+594,Separating Lines,1,SeparatingLines,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+594,Separating Lines,2,cdl_separatinglines,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+595,Shooting Star,0,CDLSHOOTINGSTAR,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+595,Shooting Star,1,ShootingStar,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+595,Shooting Star,2,cdl_shootingstar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+596,Short Line,0,CDLSHORTLINE,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+596,Short Line,1,ShortLine,matched,0,1,1,0,0,512,507,0,Wickra,candleVariants.json
+596,Short Line,2,cdl_shortline,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+597,Spinning Top,0,CDLSPINNINGTOP,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+597,Spinning Top,1,SpinningTop,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+597,Spinning Top,2,cdl_spinningtop,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+598,Stalled Pattern,0,CDLSTALLEDPATTERN,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+598,Stalled Pattern,1,StalledPattern,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+598,Stalled Pattern,2,cdl_stalledpattern,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+599,Stick Sandwich,0,CDLSTICKSANDWICH,matched,0,2,2,0,0,69712,69698,0,TA-Lib,candles.json
+599,Stick Sandwich,1,StickSandwich,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+599,Stick Sandwich,2,cdl_sticksandwich,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+600,Takuri,0,CDLTAKURI,matched,0,2,2,0,0,69712,69692,0,TA-Lib,candles.json
+600,Takuri,1,Takuri,matched,0,1,1,0,0,512,512,0,Wickra,candleVariants.json
+600,Takuri,2,cdl_takuri,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+601,Tasuki Gap,0,CDLTASUKIGAP,matched,0,2,2,0,0,69712,69698,0,TA-Lib,candles.json
+601,Tasuki Gap,1,TasukiGap,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+601,Tasuki Gap,2,cdl_tasukigap,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+602,Three Black Crows or Three White Soldiers,0,CDL3WHITESOLDIERS,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+602,Three Black Crows or Three White Soldiers,1,CDL3BLACKCROWS,matched,0,2,2,0,0,69712,69686,0,TA-Lib,candles.json
+602,Three Black Crows or Three White Soldiers,2,ThreeSoldiersOrCrows,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+602,Three Black Crows or Three White Soldiers,3,cdl_3whitesoldiers,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+602,Three Black Crows or Three White Soldiers,4,cdl_3blackcrows,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+603,Three Inside Up or Down,0,CDL3INSIDE,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+603,Three Inside Up or Down,1,ThreeInside,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+603,Three Inside Up or Down,2,cdl_3inside,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+604,Three-Line Strike,0,CDL3LINESTRIKE,matched,0,2,2,0,0,69712,69696,0,TA-Lib,candles.json
+604,Three-Line Strike,1,ThreeLineStrike,matched,0,1,1,0,0,512,509,0,Wickra,candleVariants.json
+604,Three-Line Strike,2,cdl_3linestrike,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+605,Three Outside Up or Down,0,CDL3OUTSIDE,matched,0,2,2,0,0,69712,69706,0,TA-Lib,candles.json
+605,Three Outside Up or Down,1,ThreeOutside,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+605,Three Outside Up or Down,2,cdl_3outside,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+606,Three Stars in the South,0,CDL3STARSINSOUTH,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+606,Three Stars in the South,1,ThreeStarsInSouth,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+606,Three Stars in the South,2,cdl_3starsinsouth,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+607,Thrusting Pattern,0,CDLTHRUSTING,matched,0,2,2,0,0,69712,69690,0,TA-Lib,candles.json
+607,Thrusting Pattern,1,Thrusting,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+607,Thrusting Pattern,2,cdl_thrusting,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+608,Tower Top or Bottom,0,TowerTopBottom,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+609,Tristar,0,CDLTRISTAR,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+609,Tristar,1,Tristar,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+609,Tristar,2,cdl_tristar,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+610,Tweezer Top or Bottom,0,Tweezer,matched,0,1,1,0,0,512,511,0,Wickra,candleVariants.json
+611,Two Crows,0,CDL2CROWS,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+611,Two Crows,1,TwoCrows,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+611,Two Crows,2,cdl_2crows,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+612,Unique Three River Bottom,0,CDLUNIQUE3RIVER,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+612,Unique Three River Bottom,1,UniqueThreeRiver,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+612,Unique Three River Bottom,2,cdl_unique3river,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+613,Upside Gap Three Methods or Downside Gap Three Methods,0,CDLXSIDEGAP3METHODS,matched,0,2,2,0,0,69712,69708,0,TA-Lib,candles.json
+613,Upside Gap Three Methods or Downside Gap Three Methods,1,UpsideGapThreeMethods,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+613,Upside Gap Three Methods or Downside Gap Three Methods,2,DownsideGapThreeMethods,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+613,Upside Gap Three Methods or Downside Gap Three Methods,3,cdl_xsidegap3methods,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+614,Upside Gap Two Crows,0,CDLUPSIDEGAP2CROWS,matched,0,2,2,0,0,69712,69688,0,TA-Lib,candles.json
+614,Upside Gap Two Crows,1,UpsideGapTwoCrows,matched,0,1,1,0,0,512,510,0,Wickra,candleVariants.json
+614,Upside Gap Two Crows,2,cdl_upsidegap2crows,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,candleVariants.json
+615,Average Drawdown,0,AverageDrawdown,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+616,Average Gain–Loss Ratio,0,GainLossRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+617,Burke Ratio,0,BurkeRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+618,Calmar Ratio,0,CalmarRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+619,Common Sense Ratio,0,CommonSenseRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+620,Conditional Value at Risk (Expected Shortfall),0,ConditionalValueAtRisk,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+621,Drawdown Duration,0,DrawdownDuration,matched,0,2,2,0,0,8192,8192,0,Wickra,statscheck.json
+622,Gain-to-Pain Ratio,0,GainToPainRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+623,Historical Value at Risk (VaR),0,ValueAtRisk,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+624,Information Ratio,0,InformationRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+625,Jensen’s Alpha,0,Alpha,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+626,Kelly Criterion,0,KellyCriterion,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+627,Kestner K-Ratio,0,KRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+628,Martin Ratio (Ulcer Performance Index),0,MartinRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+629,Modigliani–Modigliani Measure (M²),0,M2Measure,matched,0,2,2,0,0,8192,8164,0,Wickra,statscheck.json
+630,Omega Ratio,0,OmegaRatio,matched,0,2,2,0,0,8192,8160,0,Wickra,statscheck.json
+631,Pain Index,0,PainIndex,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+632,Profit Factor,0,ProfitFactor,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+633,Recovery Factor,0,RecoveryFactor,matched,0,1,1,0,0,512,512,0,Wickra,stats.json
+634,Rolling Maximum Drawdown,0,MAXDD,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+635,Running Drawdown,0,RunningDrawdown,matched,0,1,1,0,0,512,512,0,Wickra,stats.json
+635,Running Drawdown,1,DD_PCT,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+635,Running Drawdown,2,Peak,matched,0,2,2,0,0,8192,8192,0,Wickra,statscheck.json
+635,Running Drawdown,3,DD,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+635,Running Drawdown,4,DD_LOG,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+636,Sharpe Ratio,0,SHARPE,matched,0,1,1,0,0,4096,4082,0,TA-Lib,ta.json
+637,Sortino Ratio,0,SORTINO,matched,0,1,1,0,0,4096,4082,0,TA-Lib,ta.json
+638,Sterling Ratio,0,SterlingRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+639,Tail Ratio,0,TailRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+640,Trade Expectancy,0,Expectancy,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+641,Treynor Ratio,0,TreynorRatio,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+642,Upside Potential Ratio,0,UpsidePotentialRatio,matched,0,2,2,0,0,8192,8164,0,Wickra,statscheck.json
+643,Win Rate,0,WinRate,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+644,Augmented Dickey–Fuller Test,0,ADF PValue,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+644,Augmented Dickey–Fuller Test,1,ADF Statistic,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+644,Augmented Dickey–Fuller Test,2,ADF LagsUsed,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+645,Autocorrelation,0,Autocorrelation,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+645,Autocorrelation,1,ACF,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+646,Beta Convexity,0,ConvexityValue,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+646,Beta Convexity,1,BetaStd,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+646,Beta Convexity,2,BetaUp,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+646,Beta Convexity,3,BetaDown,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+646,Beta Convexity,4,Ratio,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+647,Beta-Neutral Spread,0,BetaNeutralSpread,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+648,Beta of Supplied Series,0,Beta,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+649,Covariance of Supplied Series,0,COVARIANCE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+650,Engle–Granger Cointegration,0,hedge_ratio,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+650,Engle–Granger Cointegration,1,spread,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+650,Engle–Granger Cointegration,2,adf_stat,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+651,Gatev Squared Distance,0,DistanceSsd,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+652,Granger Causality Test,0,GrangerCausality,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+653,Hurst Exponent,0,HurstExponent,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+654,Kalman Hedge Ratio,0,hedge_ratio,matched,0,2,2,0,0,8192,8192,0,Wickra,statscheck.json
+654,Kalman Hedge Ratio,1,intercept,matched,0,2,2,0,0,8192,8192,0,Wickra,statscheck.json
+654,Kalman Hedge Ratio,2,spread,matched,0,2,2,0,0,8192,8192,0,Wickra,statscheck.json
+655,Kendall’s Tau,0,KendallTau,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+656,Lead–Lag Cross-Correlation,0,lag,matched,0,2,2,0,0,8192,8146,0,Wickra,statscheck.json
+656,Lead–Lag Cross-Correlation,1,correlation,matched,0,2,2,0,0,8192,8146,0,Wickra,statscheck.json
+657,Lo–MacKinlay Variance Ratio,0,VarianceRatio,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+658,Ornstein–Uhlenbeck Half-Life,0,OuHalfLife,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+659,Pair Spread Z-Score,0,PairSpreadZScore,matched,0,1,1,0,0,512,486,0,Wickra,stats.json
+660,Partial Autocorrelation,0,PACF,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+661,Pearson Correlation,0,CORREL,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+662,Return Beta,0,BETA,matched,0,1,1,0,0,4096,4082,0,TA-Lib,ta.json
+663,Rolling Return Correlation,0,RollingCorrelation,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+664,Rolling Return Covariance,0,RollingCovariance,matched,0,1,1,0,0,512,498,0,Wickra,stats.json
+665,Spearman Rank Correlation,0,SpearmanCorrelation,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+666,Spread AR(1) Coefficient,0,SpreadAr1Coefficient,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+667,Spread Bollinger Bands,0,middle,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+667,Spread Bollinger Bands,1,upper,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+667,Spread Bollinger Bands,2,lower,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+667,Spread Bollinger Bands,3,percent_b,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+668,Spread Hurst Exponent,0,SpreadHurst,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+669,Coefficient of Determination (R²),0,RSquared,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+670,Harmonic Mean,0,HARMEAN,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+671,Interpolated Quantile or Percentile,0,RollingQuantile,matched,0,2,2,0,0,1024,998,0,Pandas TA Classic | Wickra,stats.json
+671,Interpolated Quantile or Percentile,1,QUANTILE,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+671,Interpolated Quantile or Percentile,2,PERCENTILE,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+672,Interquartile Range,0,RollingIqr,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+672,Interquartile Range,1,IQR,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+673,Jarque–Bera Statistic,0,JarqueBera,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+673,Jarque–Bera Statistic,1,JB,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+674,Kurtosis,0,KURTOSIS,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+675,Mean Absolute Deviation,0,AVGDEV,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+676,Median Absolute Deviation,0,MedianAbsoluteDeviation,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+677,Nearest-Rank Percentile,0,PERCENTILE,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+678,One-Sample t-Statistic,0,ZTEST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+679,Percentile Rank,0,PERCENTRANK,matched,0,1,1,0,0,4096,4082,0,TA-Lib,ta.json
+680,Polynomial Regression,0,POLYFIT,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+681,Rolling Mode,0,MODE,matched,0,1,1,0,0,512,1,0,QuanTAlib,stats.json
+682,Sample Entropy,0,SampleEntropy,matched,0,2,2,0,0,8192,8166,0,Wickra,statscheck.json
+683,Shannon Entropy,0,ShannonEntropy,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+683,Shannon Entropy,1,ENTROPY,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+683,Shannon Entropy,2,entropy,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,stats.json
+684,Skewness,0,SKEW,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+685,Standard Deviation,0,STDDEV,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+686,Standard Error of Regression,0,StandardError,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+686,Standard Error of Regression,1,STDERR,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+687,Standard Error of the Mean,0,stderr,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,stats.json
+688,Theil T Index,0,THEIL,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+689,Thinkorswim Standard Deviation All,0,LR,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,1,L_1,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,2,U_1,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,3,L_2,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,4,U_2,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,5,L_3,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+689,Thinkorswim Standard Deviation All,6,U_3,matched,0,1,1,0,0,512,14,0,Pandas TA Classic,stats.json
+690,Trimmed Mean,0,TRIM,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+691,Variance,0,VAR,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+692,Winsorized Mean,0,WINS,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+693,Z-Score,0,ZSCORE,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+694,Above,0,ABOVE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+695,Approximate Equality,0,EQUAL,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+696,At Window High,0,ATHIGHEST,matched,0,2,2,0,0,8192,8166,0,QuanTAlib,statscheck.json
+697,At Window Low,0,ATLOWEST,matched,0,2,2,0,0,8192,8166,0,QuanTAlib,statscheck.json
+698,Below,0,BELOW,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+699,Break Above Prior High,0,ISRISING,matched,0,2,2,0,0,8192,8164,0,QuanTAlib,statscheck.json
+700,Break Below Prior Low,0,ISFALLING,matched,0,2,2,0,0,8192,8164,0,QuanTAlib,statscheck.json
+701,Crossing Signals,0,TS_Trends,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+701,Crossing Signals,1,TS_Trades,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+701,Crossing Signals,2,TS_Entries,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+701,Crossing Signals,3,TS_Exits,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+702,Decreasing Series,0,decreasing,matched,0,3,3,0,0,8704,8662,0,Pandas TA Classic,stats.json | statscheck.json
+703,Hysteresis Switch,0,HYSTERESIS,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+704,Increasing Series,0,increasing,matched,0,3,3,0,0,8704,8662,0,Pandas TA Classic,stats.json | statscheck.json
+705,Inside Channel,0,INSIDECHANNEL,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+706,Long Run,0,long_run,matched,0,2,2,0,0,8192,8164,0,Pandas TA Classic,statscheck.json
+707,Normalized Channel Position,0,CHANNELPOSITION,matched,0,2,2,0,0,8192,4350,0,QuanTAlib,statscheck.json
+708,Outside Channel,0,OUTSIDECHANNEL,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+709,Relative Distance,0,PERCENTDISTANCE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+710,Short Run,0,short_run,matched,0,2,2,0,0,8192,8164,0,Pandas TA Classic,statscheck.json
+711,Trend Signals,0,TS_Trends,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+711,Trend Signals,1,TS_Trades,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+711,Trend Signals,2,TS_Entries,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+711,Trend Signals,3,TS_Exits,matched,0,2,2,0,0,8192,8192,0,Pandas TA Classic,statscheck.json
+712,Candlestick Pattern Selector,0,CDL2CROWS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,1,CDL3BLACKCROWS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,2,CDL3INSIDE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,3,CDL3LINESTRIKE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,4,CDL3OUTSIDE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,5,CDL3STARSINSOUTH,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,6,CDL3WHITESOLDIERS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,7,CDLABANDONEDBABY,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,8,CDLADVANCEBLOCK,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,9,CDLBELTHOLD,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,10,CDLBREAKAWAY,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,11,CDLCLOSINGMARUBOZU,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,12,CDLCONCEALBABYSWALL,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,13,CDLCOUNTERATTACK,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,14,CDLDARKCLOUDCOVER,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,15,CDLDOJI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,16,CDLDOJISTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,17,CDLDRAGONFLYDOJI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,18,CDLENGULFING,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,19,CDLEVENINGDOJISTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,20,CDLEVENINGSTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,21,CDLGAPSIDESIDEWHITE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,22,CDLGRAVESTONEDOJI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,23,CDLHAMMER,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,24,CDLHANGINGMAN,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,25,CDLHARAMI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,26,CDLHARAMICROSS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,27,CDLHIGHWAVE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,28,CDLHIKKAKE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,29,CDLHIKKAKEMOD,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,30,CDLHOMINGPIGEON,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,31,CDLIDENTICAL3CROWS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,32,CDLINNECK,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,33,CDLINSIDE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,34,CDLINVERTEDHAMMER,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,35,CDLKICKING,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,36,CDLKICKINGBYLENGTH,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,37,CDLLADDERBOTTOM,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,38,CDLLONGLEGGEDDOJI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,39,CDLLONGLINE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,40,CDLMARUBOZU,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,41,CDLMATCHINGLOW,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,42,CDLMATHOLD,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,43,CDLMORNINGDOJISTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,44,CDLMORNINGSTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,45,CDLONNECK,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,46,CDLPIERCING,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,47,CDLRICKSHAWMAN,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,48,CDLRISEFALL3METHODS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,49,CDLSEPARATINGLINES,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,50,CDLSHOOTINGSTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,51,CDLSHORTLINE,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,52,CDLSPINNINGTOP,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,53,CDLSTALLEDPATTERN,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,54,CDLSTICKSANDWICH,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,55,CDLTAKURI,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,56,CDLTASUKIGAP,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,57,CDLTHRUSTING,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,58,CDLTRISTAR,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,59,CDLUNIQUE3RIVER,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,60,CDLUPSIDEGAP2CROWS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+712,Candlestick Pattern Selector,61,CDLXSIDEGAP3METHODS,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+713,Directional Movement Pair,0,PLUS_DM,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,stats.json
+713,Directional Movement Pair,1,MINUS_DM,matched,0,1,1,0,0,512,499,0,Pandas TA Classic,stats.json
+714,Moving Average Selector,0,MA,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+715,Rolling Extreme Indices,0,MINMAXINDEX MinIdx,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+715,Rolling Extreme Indices,1,MINMAXINDEX MaxIdx,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+716,Rolling Minimum and Maximum,0,MINMAX Min,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+716,Rolling Minimum and Maximum,1,MINMAX Max,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+717,Zero-Lag Moving Average Selector,0,ZLEMA,matched,0,1,1,0,0,512,493,0,Pandas TA Classic,stats.json
+717,Zero-Lag Moving Average Selector,1,ZLSMA,matched,0,2,2,0,0,8192,8154,0,Pandas TA Classic,statscheck.json
+717,Zero-Lag Moving Average Selector,2,ZLWMA,matched,0,2,2,0,0,8192,8154,0,Pandas TA Classic,statscheck.json
+718,Acceleration,0,ACCEL,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+719,Continuous Wavelet Transform,0,CWT,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+720,Cumulative Sum,0,CUMSUM,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+721,Discrete Wavelet Transform,0,A4,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+721,Discrete Wavelet Transform,1,D1,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+721,Discrete Wavelet Transform,2,D2,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+721,Discrete Wavelet Transform,3,D3,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+721,Discrete Wavelet Transform,4,D4,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+722,Exponential Decay,0,EDECAY,matched,0,2,2,0,0,1024,1024,0,Pandas TA Classic | QuanTAlib,stats.json
+723,Fast Fourier Transform Cycle Detector,0,FFT,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+724,Finite-Difference Slope,0,SLOPE,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+724,Finite-Difference Slope,1,slope,matched,0,1,1,0,0,512,498,0,Pandas TA Classic,stats.json
+725,Inverse FFT Low-Pass Filter,0,IFFT,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+726,Jerk,0,JERK,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+727,Lag,0,LAG,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+728,Linear Decay,0,DECAY,matched,0,2,2,0,0,1024,1024,0,Pandas TA Classic | QuanTAlib,stats.json
+729,Linear Scaling,0,LINEARTRANS,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+730,Logistic Sigmoid,0,SIGMOID,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+731,Rectified Linear Unit,0,RELU,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+732,Rolling Maximum,0,MAX,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+733,Rolling Maximum Index,0,MAXINDEX,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+734,Rolling Minimum,0,MIN,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+735,Rolling Minimum Index,0,MININDEX,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+736,Rolling Min–Max Normalization,0,RollingMinMaxScaler,matched,0,1,1,0,0,512,499,0,Wickra,stats.json
+736,Rolling Min–Max Normalization,1,NORMALIZE,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+737,Rolling Sum,0,SUM,matched,0,1,1,0,0,4096,4083,0,TA-Lib,ta.json
+738,Beta Distribution,0,BETADIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+739,Binomial Distribution,0,BINOMDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+740,Exponential Distribution,0,EXPDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+741,F Distribution,0,FDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+742,Gamma Distribution,0,GAMMADIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+743,Lognormal Distribution,0,LOGNORMDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+744,Normal Distribution,0,NORMDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+745,Poisson Distribution,0,POISSONDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+746,Student’s t Distribution,0,TDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+747,Weibull Distribution,0,WEIBULLDIST,matched,0,1,1,0,0,512,512,0,QuanTAlib,stats.json
+748,Absolute Value,0,npabs,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+749,Addition,0,ADD,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+750,Base-10 Logarithm,0,LOG10,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+751,Ceiling,0,CEIL,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+752,Cosine,0,COS,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+753,Degrees to Radians,0,torad,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+754,Division,0,DIV,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+755,Exponential,0,EXP,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+756,Floor,0,FLOOR,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+757,Hyperbolic Cosine,0,COSH,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+758,Hyperbolic Sine,0,SINH,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+759,Hyperbolic Tangent,0,TANH,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+760,Inverse Cosine,0,ACOS,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+761,Inverse Sine,0,ASIN,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+762,Inverse Tangent,0,ATAN,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+763,Multiplication,0,MULT,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+764,Natural Logarithm,0,LN,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+765,Radians to Degrees,0,todeg,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+766,Rounding,0,npround,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+767,Sine,0,SIN,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+768,Square Root,0,SQRT,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+769,Subtraction,0,SUB,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+770,Tangent,0,TAN,matched,0,1,1,0,0,4096,4096,0,TA-Lib,ta.json
+771,Truncation,0,trunc,matched,0,1,1,0,0,512,512,0,Pandas TA Classic,stats.json
+772,Huber Loss,0,HUBER,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+773,Log-Cosh Loss,0,LOGCOSH,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+774,Mean Absolute Error,0,MAE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+775,Mean Absolute Percentage Deviation,0,MAPD,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+776,"Mean Absolute Relative Error (MAPE, MRAE)",0,MAPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+776,"Mean Absolute Relative Error (MAPE, MRAE)",1,MRAE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+777,Mean Absolute Scaled Error,0,MASE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+778,Mean Arctangent Absolute Percentage Error,0,MAAPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+779,Mean Error,0,ME,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+780,Mean Percentage Error,0,MPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+781,Mean Squared Error,0,MSE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+782,Mean Squared Logarithmic Error,0,MSLE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+783,Median Absolute Error,0,MDAE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+784,Median Absolute Percentage Error,0,MDAPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+785,Pseudo-Huber Loss,0,PSEUDOHUBER,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+786,Quantile Loss,0,QUANTILELOSS,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+787,Relative Absolute Error,0,RAE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+788,Relative Squared Error,0,RSE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+789,Root Mean Squared Error,0,RMSE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+790,Root Mean Squared Logarithmic Error,0,RMSLE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+791,Symmetric Mean Absolute Percentage Error,0,SMAPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+792,Theil’s U1,0,THEILU,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+793,Tukey Biweight Loss,0,TUKEY,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+794,Weighted Mean Absolute Percentage Error,0,WMAPE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json
+795,Weighted Root Mean Squared Error,0,WRMSE,matched,0,2,2,0,0,8192,8192,0,QuanTAlib,statscheck.json

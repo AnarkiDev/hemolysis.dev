@@ -1,0 +1,796 @@
+id,name,outputs,review,contract_status
+1,ADX Variable Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+2,Ahrens Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+3,Arnaud Legoux Moving Average (ALMA),3,no exception detected on tested inputs,No raw alias discrepancy detected
+4,Cumulative Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+5,Deviation-Scaled Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+6,Double Exponential Moving Average (DEMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+7,Elastic Volume-Weighted Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+8,Exponential Hull Moving Average (EHMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+9,Exponential Moving Average (EMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+10,Following Adaptive Moving Average (FAMA),1,no exception detected on tested inputs,No raw alias discrepancy detected
+11,Fractal Adaptive Moving Average (FRAMA),3,no exception detected on tested inputs,No raw alias discrepancy detected
+12,Generalized DEMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+13,Geometric Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+14,Holt Linear Smoothing,1,no exception detected on tested inputs,No raw alias discrepancy detected
+15,Holt–Winters Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+16,Hull Moving Average (HMA),3,no exception detected on tested inputs,No raw alias discrepancy detected
+17,Jurik Moving Average (JMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+18,Kaufman Adaptive Moving Average (KAMA),3,no exception detected on tested inputs,No raw alias discrepancy detected
+19,Madrid Moving Average Ribbon,6,no exception detected on tested inputs,No raw alias discrepancy detected
+20,McGinley Dynamic,4,no exception detected on tested inputs,No raw alias discrepancy detected
+21,MESA Adaptive Moving Average (MAMA),3,no exception detected on tested inputs,No raw alias discrepancy detected
+22,Modified Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+23,Natural Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+24,Rainbow Moving Average,11,no exception detected on tested inputs,No raw alias discrepancy detected
+25,Rolling Median,2,no exception detected on tested inputs,No raw alias discrepancy detected
+26,Simple Moving Average (SMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+27,Sine-Weighted Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+28,Symmetrically Weighted Moving Average,3,no exception detected on tested inputs,No raw alias discrepancy detected
+29,Tillson T3,2,no exception detected on tested inputs,No raw alias discrepancy detected
+30,Trend Regularity Adaptive Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+31,Triangular Moving Average (TRIMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+32,Triple Exponential Moving Average (TEMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+33,Variable Index Dynamic Average (VIDYA),4,no exception detected on tested inputs,No raw alias discrepancy detected
+34,Variable-Period Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+35,Volatility Adjusted Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+36,Volume-Weighted Moving Average (VWMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+37,Weighted Moving Average (WMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+38,"Wilder’s Smoothed Moving Average (RMA, SMMA)",2,no exception detected on tested inputs,No raw alias discrepancy detected
+39,Yang-Zhang Volatility Adjusted Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+40,Adaptive FIR Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+41,Bessel-Weighted Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+42,Blackman Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+43,Convolution Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+44,Cubic Regression Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+45,Double Weighted Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+46,Ehlers Predictive Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+47,Fibonacci Weighted Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+48,Gaussian Weighted Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+49,Hamming Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+50,Hann Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+51,Henderson Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+52,Integral of Linear Regression Slope,1,no exception detected on tested inputs,No raw alias discrepancy detected
+53,Kaiser Window Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+54,Lanczos Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+55,Leader EMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+56,Linear Regression Angle,1,no exception detected on tested inputs,No raw alias discrepancy detected
+57,Linear Regression Endpoint (LSMA),2,no exception detected on tested inputs,No raw alias discrepancy detected
+58,Linear Regression Intercept,1,no exception detected on tested inputs,No raw alias discrepancy detected
+59,Linear Regression Slope,1,no exception detected on tested inputs,No raw alias discrepancy detected
+60,McNicholl EMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+61,Non-Lag Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+62,Nyquist Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+63,Parzen Window Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+64,Pascal Weighted Moving Average,2,no exception detected on tested inputs,No raw alias discrepancy detected
+65,Quad Exponential Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+66,Quadratic Regression Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+67,Range Weighted Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+68,Recursive Gaussian Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+69,Regularized EMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+70,Savitzky–Golay Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+71,Spencer’s 15-Point Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+72,Time Series Forecast (TSF),2,no exception detected on tested inputs,No raw alias discrepancy detected
+73,Tukey Window Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+74,Zero-Lag DEMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+75,Zero-Lag EMA,2,no exception detected on tested inputs,No raw alias discrepancy detected
+76,Zero-Lag TEMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+77,Adaptive Cycle Length,1,no exception detected on tested inputs,No raw alias discrepancy detected
+78,Annual Solar Cycle,1,no exception detected on tested inputs,No raw alias discrepancy detected
+79,Autocorrelation Periodogram,3,no exception detected on tested inputs,No raw alias discrepancy detected
+80,Cascaded Band-Pass Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+81,Center of Gravity Oscillator,3,no exception detected on tested inputs,No raw alias discrepancy detected
+82,Decycler Oscillator,2,no exception detected on tested inputs,No raw alias discrepancy detected
+83,Detrended Synthetic Price,2,no exception detected on tested inputs,No raw alias discrepancy detected
+84,Ehlers AM and FM Detector,2,no exception detected on tested inputs,No raw alias discrepancy detected
+85,Ehlers Band-Pass Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+86,Ehlers Correlation Cycle,4,no exception detected on tested inputs,No raw alias discrepancy detected
+87,Ehlers Cyber Cycle,2,unstable optional Cyber Cycle variant,No raw alias discrepancy detected
+88,Ehlers Decycler,2,no exception detected on tested inputs,No raw alias discrepancy detected
+89,Ehlers Instantaneous Trendline (ITrend),1,no exception detected on tested inputs,No raw alias discrepancy detected
+90,Ehlers Linear Predictive Filter,3,no exception detected on tested inputs,No raw alias discrepancy detected
+91,Ehlers Phasor Analysis,3,no exception detected on tested inputs,No raw alias discrepancy detected
+92,Ehlers Reflex,2,no exception detected on tested inputs,No raw alias discrepancy detected
+93,Ehlers Roofing Filter,3,no exception detected on tested inputs,No raw alias discrepancy detected
+94,Ehlers Super Passband Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+95,Ehlers Super Smoother,4,no exception detected on tested inputs,No raw alias discrepancy detected
+96,Ehlers Swiss Army Knife,1,no exception detected on tested inputs,No raw alias discrepancy detected
+97,Ehlers Trendflex,2,no exception detected on tested inputs,No raw alias discrepancy detected
+98,Ehlers Ultimate Smoother,2,no exception detected on tested inputs,No raw alias discrepancy detected
+99,Ehlers Universal Oscillator,3,no exception detected on tested inputs,No raw alias discrepancy detected
+100,Empirical Mode Decomposition,3,no exception detected on tested inputs,No raw alias discrepancy detected
+101,Even Better Sinewave,2,no exception detected on tested inputs,No raw alias discrepancy detected
+102,Fourier Series Indicator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+103,Hilbert Dominant Cycle Period,3,no exception detected on tested inputs,No raw alias discrepancy detected
+104,Hilbert Dominant Cycle Phase,3,no exception detected on tested inputs,No raw alias discrepancy detected
+105,Hilbert Instantaneous Trendline,2,no exception detected on tested inputs,No raw alias discrepancy detected
+106,Hilbert Phasor Components,3,no exception detected on tested inputs,No raw alias discrepancy detected
+107,Hilbert Sine Wave,4,no exception detected on tested inputs,No raw alias discrepancy detected
+108,Hilbert Trend Mode,4,no exception detected on tested inputs,No raw alias discrepancy detected
+109,Homodyne Discriminator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+110,Lunar Phase,1,no exception detected on tested inputs,No raw alias discrepancy detected
+111,MESA Sine Wave,4,no exception detected on tested inputs,No raw alias discrepancy detected
+112,One-Pole High-Pass Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+113,Super Smoother Detrended Synthetic Price,1,no exception detected on tested inputs,No raw alias discrepancy detected
+114,Three-Pole Super Smoother,1,no exception detected on tested inputs,No raw alias discrepancy detected
+115,Truncated Band-Pass Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+116,Two-Pole High-Pass Filter,4,no exception detected on tested inputs,No raw alias discrepancy detected
+117,Voss Predictive Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+118,Adaptive Laguerre Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+119,Automatic Gain Control,1,no exception detected on tested inputs,No raw alias discrepancy detected
+120,Baxter–King Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+121,Bessel Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+122,Bilateral Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+123,Chebyshev Type I Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+124,Chebyshev Type II Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+125,Christiano–Fitzgerald Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+126,Coral Trend Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+127,Ehlers Distance Coefficient Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+128,Ehlers Noise Elimination Technology,1,no exception detected on tested inputs,No raw alias discrepancy detected
+129,Ehlers Recursive Median Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+130,Ehlers Reverse EMA,1,no exception detected on tested inputs,No raw alias discrepancy detected
+131,Elliptic Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+132,Hodrick–Prescott Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+133,Kalman Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+134,Laguerre Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+135,Least Mean Squares Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+136,Locally Estimated Scatterplot Smoothing,1,no exception detected on tested inputs,No raw alias discrepancy detected
+137,Modular Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+138,Nadaraya–Watson Kernel Regression,1,no exception detected on tested inputs,No raw alias discrepancy detected
+139,Notch Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+140,One Euro Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+141,Recursive Least Squares Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+142,Savitzky–Golay Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+143,Three-Pole Butterworth Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+144,Two-Pole Butterworth Filter,2,no exception detected on tested inputs,No raw alias discrepancy detected
+145,Two-Pole Gaussian Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+146,Wavelet Denoising Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+147,Wiener Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+148,Adaptive CCI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+149,Adaptive RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+150,Anchored RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+151,"Chande Momentum Oscillator, Unsmoothed",1,alternate reference differs,Open reference differences
+152,Commodity Channel Index (CCI),1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+153,Comparative Relative Strength,3,no exception detected on tested inputs,No raw alias discrepancy detected
+154,Connors RSI,1,alternate reference differs,Open reference differences
+155,Coppock Curve,1,alternate reference differs,Open reference differences
+156,Derivative Oscillator,1,alternate reference differs,Open reference differences
+157,"Disparity Index (BIAS, Kairi Relative Index)",1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+158,Dynamic Momentum Index,1,alternate reference differs,Open reference differences
+159,Extended Know Sure Thing,2,no exception detected on tested inputs,No raw alias discrepancy detected
+160,Fisher RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+161,Hann-Windowed RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+162,Intraday Momentum Index,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+163,Jurik Velocity,1,no exception detected on tested inputs,No raw alias discrepancy detected
+164,Know Sure Thing (KST),2,alternate reference differs,Open reference differences
+165,Laguerre RSI,1,alternate reference differs,Open reference differences
+166,Log Return,1,no exception detected on tested inputs,No raw alias discrepancy detected
+167,Momentum (MOM),1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+168,Price Momentum Oscillator,4,derived output,No raw alias discrepancy detected
+169,"Price Ratio (ROCR, ROCR100)",2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+170,Quantitative Qualitative Estimation (QQE),2,alternate reference differs,Open reference differences
+171,"Rate of Change (ROC, fractional or percent)",2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+172,Relative Momentum Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+173,Relative Strength Index (RSI),1,alternate reference differs,Open reference differences
+174,Relative Strength Xtra (RSX),1,alternate reference differs,Open reference differences
+175,Rocket RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+176,Slow RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+177,SMI Ergodic Indicator,3,no exception detected on tested inputs,No raw alias discrepancy detected
+178,Smoothed Adaptive Momentum,2,no exception detected on tested inputs,No raw alias discrepancy detected
+179,Smoothed Chande Momentum Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+180,True Strength Index (TSI),1,alternate reference differs,Open reference differences
+181,Ultimate Strength Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+182,Volume RSI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+183,Absolute Price Oscillator,1,alternate reference differs,Open reference differences
+184,Accelerator Oscillator,1,alternate reference differs,Open reference differences
+185,Awesome Oscillator,1,alternate reference differs,Open reference differences
+186,Awesome Oscillator Histogram Change,1,no exception detected on tested inputs,No raw alias discrepancy detected
+187,Balance of Power,1,no exception detected on tested inputs,No raw alias discrepancy detected
+188,BRAR Sentiment Ratio,2,alternate reference differs,Open reference differences
+189,Chande Forecast Oscillator,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+190,Detrended Price Oscillator,1,alternate reference differs,Open reference differences
+191,Deviation-Scaled Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+192,Dorsey Inertia,1,alternate reference differs,Open reference differences
+193,Ehlers Elegant Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+194,Elder Ray Index,2,alternate reference differs,Open reference differences
+195,Extended MACD,3,alternate reference differs,Open reference differences
+196,Fisher Transform,2,alternate reference differs,Open reference differences
+197,"Fisher Transform, 2004 Revision",2,no exception detected on tested inputs,No raw alias discrepancy detected
+198,Fixed 12/26 MACD,3,alternate reference differs,Open reference differences
+199,Forecast Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+200,Internal Bar Strength,1,no exception detected on tested inputs,No raw alias discrepancy detected
+201,Inverse Fisher Transform,1,no exception detected on tested inputs,No raw alias discrepancy detected
+202,Kase Wave PM,1,no exception detected on tested inputs,No raw alias discrepancy detected
+203,MACD Histogram,1,no exception detected on tested inputs,No raw alias discrepancy detected
+204,Moving Average Convergence Divergence (MACD),3,alternate reference differs,Open reference differences
+205,Moving Average Difference with Hann,1,no exception detected on tested inputs,No raw alias discrepancy detected
+206,Percentage Price Oscillator,1,alternate reference differs,Open reference differences
+207,Percentage Price Oscillator Histogram,1,no exception detected on tested inputs,No raw alias discrepancy detected
+208,Pretty Good Oscillator,1,alternate reference differs,Open reference differences
+209,Psychological Line,1,alternate reference differs,Open reference differences
+210,Qstick,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+211,Relative Vigor Index,3,alternate reference differs,Open reference differences
+212,Schaff Trend Cycle,1,alternate reference differs,Open reference differences
+213,Time Series Forecast Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+214,TRIX,1,alternate reference differs,Open reference differences
+215,TRIX Histogram,3,no exception detected on tested inputs,No raw alias discrepancy detected
+216,TTM Wave,8,no exception detected on tested inputs,No raw alias discrepancy detected
+217,Ultimate Oscillator,1,alternate reference differs,Open reference differences
+218,Volatility-Normalized MACD (MACD-V),3,no exception detected on tested inputs,No raw alias discrepancy detected
+219,Volume-Weighted MACD,6,no exception detected on tested inputs,No raw alias discrepancy detected
+220,WaveTrend Oscillator,2,alternate reference differs,Open reference differences
+221,Zero-Lag MACD,3,no exception detected on tested inputs,No raw alias discrepancy detected
+222,Bressert Double Stochastic,1,no exception detected on tested inputs,No raw alias discrepancy detected
+223,Ehlers Filtered Stochastic,1,no exception detected on tested inputs,No raw alias discrepancy detected
+224,Fast Stochastic Oscillator,2,alternate reference differs,Open reference differences
+225,Higher Highs and Lower Lows Stochastics,3,no exception detected on tested inputs,No raw alias discrepancy detected
+226,Kase Permission Stochastic,2,no exception detected on tested inputs,No raw alias discrepancy detected
+227,KDJ Oscillator,3,alternate reference differs,Open reference differences
+228,MESA Stochastic,1,no exception detected on tested inputs,No raw alias discrepancy detected
+229,Premier Stochastic Oscillator,1,alternate reference differs,Open reference differences
+230,Regression Projection Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+231,Slow Stochastic Oscillator,2,alternate reference differs,Open reference differences
+232,Stochastic CCI,1,no exception detected on tested inputs,No raw alias discrepancy detected
+233,Stochastic MACD,2,no exception detected on tested inputs,No raw alias discrepancy detected
+234,Stochastic Momentum Index (SMI),2,alternate reference differs,Open reference differences
+235,Stochastic RSI,2,alternate reference differs,Open reference differences
+236,Widner Projection Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+237,Williams %R,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+238,Accumulative Swing Index,1,alternate reference differs,Open reference differences
+239,Archer Moving Averages Trends,2,alternate reference differs,Open reference differences
+240,Aroon Oscillator,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+241,Aroon Up and Down,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+242,Average Directional Index (ADX),1,alternate reference differs,Open reference differences
+243,Average Directional Index Rating,1,alternate reference differs,Open reference differences
+244,Bulls and Bears Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+245,Choppiness Index,1,alternate reference differs,Open reference differences
+246,Composite Fractal Behavior,1,no exception detected on tested inputs,No raw alias discrepancy detected
+247,Correlation Trend Indicator,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+248,Directional Movement Index (DX),1,alternate reference differs,Open reference differences
+249,Directional Movement with Hann Smoothing,1,no exception detected on tested inputs,No raw alias discrepancy detected
+250,Ehlers Precision Trend Analysis,1,no exception detected on tested inputs,No raw alias discrepancy detected
+251,Elder Impulse System,1,alternate reference differs,Open reference differences
+252,Gator Oscillator,2,alternate reference differs,Open reference differences
+253,Ichimoku Cloud,4,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+254,Jurik Directional Movement Index,3,no exception detected on tested inputs,No raw alias discrepancy detected
+255,Kaufman Efficiency Ratio,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+256,Negative Directional Indicator (−DI),1,alternate reference differs,Open reference differences
+257,Negative Directional Movement (−DM),1,alternate reference differs,Open reference differences
+258,Polarized Fractal Efficiency,1,alternate reference differs,Open reference differences
+259,Positive Directional Indicator (+DI),1,alternate reference differs,Open reference differences
+260,Positive Directional Movement (+DM),1,alternate reference differs,Open reference differences
+261,Random Walk Index,2,no exception detected on tested inputs,No raw alias discrepancy detected
+262,Range Action Verification Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+263,Trend Direction Label,1,no exception detected on tested inputs,No raw alias discrepancy detected
+264,Trend Intensity Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+265,Trend Strength Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+266,True Range Box Choppiness Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+267,TTM Trend,3,alternate reference differs,Open reference differences
+268,Vertical Horizontal Filter,1,alternate reference differs,Open reference differences
+269,Vortex Indicator,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+270,Wilder Swing Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+271,Williams Alligator,3,alternate reference differs,Open reference differences
+272,ATR Ratchet,2,no exception detected on tested inputs,No raw alias discrepancy detected
+273,ATR Trailing Stop,1,alternate reference differs,Open reference differences
+274,Chande Kroll Stop,2,alternate reference differs,Open reference differences
+275,Chandelier Exit,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+276,Donchian Stop,2,no exception detected on tested inputs,No raw alias discrepancy detected
+277,Elder SafeZone Stop,2,no exception detected on tested inputs,No raw alias discrepancy detected
+278,Extended Parabolic SAR,1,alternate reference differs,Open reference differences
+279,Gann High–Low Activator,1,alternate reference differs,Open reference differences
+280,Kase DevStop,2,no exception detected on tested inputs,No raw alias discrepancy detected
+281,Modified Moving Average Stop,2,no exception detected on tested inputs,No raw alias discrepancy detected
+282,Parabolic Stop and Reverse (SAR),1,alternate reference differs,Open reference differences
+283,Percentage Trailing Stop (Nick Rypock Trailing Reverse),3,no exception detected on tested inputs,No raw alias discrepancy detected
+284,Price Max (PMax),2,no exception detected on tested inputs,No raw alias discrepancy detected
+285,Renko Trailing Stop,1,no exception detected on tested inputs,No raw alias discrepancy detected
+286,Step Trailing Stop,1,no exception detected on tested inputs,No raw alias discrepancy detected
+287,SuperTrend,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+288,Time-Based Stop,1,no exception detected on tested inputs,No raw alias discrepancy detected
+289,Volatility Stop,1,alternate reference differs,Open reference differences
+290,Yo-Yo Exit,3,derived output,No raw alias discrepancy detected
+291,DeMarker Oscillator,2,no exception detected on tested inputs,No raw alias discrepancy detected
+292,TD Camouflage,1,no exception detected on tested inputs,No raw alias discrepancy detected
+293,TD Clop,1,no exception detected on tested inputs,No raw alias discrepancy detected
+294,TD Clopwin,1,no exception detected on tested inputs,No raw alias discrepancy detected
+295,TD Combo,2,no exception detected on tested inputs,No raw alias discrepancy detected
+296,TD Countdown,2,no exception detected on tested inputs,No raw alias discrepancy detected
+297,TD Differential,1,no exception detected on tested inputs,No raw alias discrepancy detected
+298,TD D-Wave,1,no exception detected on tested inputs,No raw alias discrepancy detected
+299,TD Moving Averages,2,no exception detected on tested inputs,No raw alias discrepancy detected
+300,TD Open,1,no exception detected on tested inputs,No raw alias discrepancy detected
+301,TD Pressure,1,no exception detected on tested inputs,No raw alias discrepancy detected
+302,TD Propulsion,1,no exception detected on tested inputs,No raw alias discrepancy detected
+303,TD Range Expansion Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+304,TD Range Projection,2,no exception detected on tested inputs,No raw alias discrepancy detected
+305,TD Risk Level,2,no exception detected on tested inputs,No raw alias discrepancy detected
+306,TD Sequential,3,alternate reference differs,Open reference differences
+307,TD Setup and Consecutive Close Count,1,alternate reference differs,Open reference differences
+308,TD Setup Trend Lines (TDST),2,no exception detected on tested inputs,No raw alias discrepancy detected
+309,TD Trap,1,no exception detected on tested inputs,No raw alias discrepancy detected
+310,Average Daily Range (ADR),1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+311,Average True Range (ATR),1,alternate reference differs,Open reference differences
+312,Chaikin Volatility,1,alternate reference differs,Open reference differences
+313,Coefficient of Variation,1,alternate reference differs,Open reference differences
+314,Detrended Standard Deviation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+315,Elder’s Thermometer,4,alternate reference differs,Open reference differences
+316,Exponentially Weighted Volatility,1,alternate reference differs,Open reference differences
+317,"GARCH(1,1) Volatility",1,no exception detected on tested inputs,No raw alias discrepancy detected
+318,Garman–Klass Volatility,1,alternate reference differs,Open reference differences
+319,Historical Close-to-Close Volatility,1,alternate reference differs,Open reference differences
+320,Jurik Volatility,3,no exception detected on tested inputs,No raw alias discrepancy detected
+321,Mass Index,1,alternate reference differs,Open reference differences
+322,Min–Max Scaled ATR,2,no exception detected on tested inputs,No raw alias discrepancy detected
+323,Normalized ATR,1,alternate reference differs,Open reference differences
+324,Normalized Jurik Volatility,4,no exception detected on tested inputs,No raw alias discrepancy detected
+325,Parkinson High–Low Volatility,1,alternate reference differs,Open reference differences
+326,Realized Bipower Variation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+327,Realized Volatility,1,alternate reference differs,Open reference differences
+328,Refined Relative Volatility Index,1,alternate reference differs,Open reference differences
+329,Relative Volatility Index,1,alternate reference differs,Open reference differences
+330,Return Jump Indicator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+331,Rogers–Satchell Volatility,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+332,True Range,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+333,"Ulcer Index, Rolling High",1,alternate reference differs,Open reference differences
+334,"Ulcer Index, Window Reset",1,no exception detected on tested inputs,No raw alias discrepancy detected
+335,Volatility Cone,5,no exception detected on tested inputs,No raw alias discrepancy detected
+336,Volatility of Volatility,1,alternate reference differs,Open reference differences
+337,Volatility Ratio,1,alternate reference differs,Open reference differences
+338,Volatility Regime Label,1,no exception detected on tested inputs,No raw alias discrepancy detected
+339,Yang–Zhang Volatility,1,alternate reference differs,Open reference differences
+340,"Aberration Bands, Absolute Deviation",3,no exception detected on tested inputs,No raw alias discrepancy detected
+341,"Aberration Bands, True Range",4,no exception detected on tested inputs,No raw alias discrepancy detected
+342,Acceleration Bands,3,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+343,Adaptive Price Channel,3,no exception detected on tested inputs,No raw alias discrepancy detected
+344,Adaptive Price Zone,3,no exception detected on tested inputs,No raw alias discrepancy detected
+345,Bollinger %B,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+346,Bollinger Bands,4,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+347,Bollinger Band Squeeze,3,no exception detected on tested inputs,No raw alias discrepancy detected
+348,Bollinger BandWidth,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+349,Bollinger BandWidth Percentile,1,no exception detected on tested inputs,No raw alias discrepancy detected
+350,Bomar Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+351,Close-Based ATR Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+352,Decaying Min–Max Channel,3,no exception detected on tested inputs,No raw alias discrepancy detected
+353,Donchian Channel (Price Channel),3,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+354,Double Bollinger Bands,5,no exception detected on tested inputs,No raw alias discrepancy detected
+355,Ehlers Ultimate Bands,4,no exception detected on tested inputs,No raw alias discrepancy detected
+356,Ehlers Ultimate Channel,5,no exception detected on tested inputs,No raw alias discrepancy detected
+357,Fractal Chaos Bands,2,alternate reference differs,Open reference differences
+358,Holt–Winters Channel,3,alternate reference differs,Open reference differences
+359,Hurst Cycle Channel,3,no exception detected on tested inputs,No raw alias discrepancy detected
+360,Jurik Adaptive Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+361,Keltner Channel,6,alternate reference differs,Open reference differences
+362,Linear Regression Channel,4,no exception detected on tested inputs,No raw alias discrepancy detected
+363,Median Channel,3,no exception detected on tested inputs,No raw alias discrepancy detected
+364,Moving Average Envelope,3,alternate reference differs,Open reference differences
+365,Normalized Bollinger BandWidth,1,no exception detected on tested inputs,No raw alias discrepancy detected
+366,Projection Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+367,Quartile Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+368,Squeeze Pro,6,alternate reference differs,Open reference differences
+369,Standard Error Bands,3,no exception detected on tested inputs,No raw alias discrepancy detected
+370,"Stoller Average Range Channel (STARC, SMA-Based ATR Bands)",4,no exception detected on tested inputs,No raw alias discrepancy detected
+371,SuperTrend Bands,5,no exception detected on tested inputs,No raw alias discrepancy detected
+372,TTM Linear Regression Channel,7,derived output,No raw alias discrepancy detected
+373,TTM Squeeze Momentum,4,alternate reference differs,Open reference differences
+374,VWAP Standard Deviation Bands,4,alternate reference differs,Open reference differences
+375,Anchored VWAP,1,no exception detected on tested inputs,No raw alias discrepancy detected
+376,Archer On-Balance Volume,9,no exception detected on tested inputs,No raw alias discrepancy detected
+377,Better Volume,1,no exception detected on tested inputs,No raw alias discrepancy detected
+378,Chaikin Accumulation/Distribution Line,2,no exception detected on tested inputs,No raw alias discrepancy detected
+379,Chaikin Money Flow,3,no exception detected on tested inputs,No raw alias discrepancy detected
+380,Chaikin Oscillator,4,no exception detected on tested inputs,No raw alias discrepancy detected
+381,Cumulative Volume-Weighted Average Price (VWAP),2,no exception detected on tested inputs,No raw alias discrepancy detected
+382,Ease of Movement,4,no exception detected on tested inputs,No raw alias discrepancy detected
+383,Elder Force Index (Volume Force),3,no exception detected on tested inputs,No raw alias discrepancy detected
+384,Intraday Intensity Index,2,no exception detected on tested inputs,No raw alias discrepancy detected
+385,Klinger Volume Oscillator,7,no exception detected on tested inputs,No raw alias discrepancy detected
+386,Modified On-Balance Volume,2,no exception detected on tested inputs,No raw alias discrepancy detected
+387,Money Flow Index,2,no exception detected on tested inputs,No raw alias discrepancy detected
+388,Negative Volume Index,3,no exception detected on tested inputs,No raw alias discrepancy detected
+389,On-Balance Volume (OBV),2,no exception detected on tested inputs,No raw alias discrepancy detected
+390,Percentage Volume Oscillator,6,no exception detected on tested inputs,No raw alias discrepancy detected
+391,Positive Volume Index,3,no exception detected on tested inputs,No raw alias discrepancy detected
+392,Price–Volume Divergence,1,no exception detected on tested inputs,No raw alias discrepancy detected
+393,Price–Volume Product,1,no exception detected on tested inputs,No raw alias discrepancy detected
+394,Price–Volume Rank,2,no exception detected on tested inputs,No raw alias discrepancy detected
+395,"Price–Volume Trend (PVT, VPT)",2,no exception detected on tested inputs,No raw alias discrepancy detected
+396,Relative Volume,1,no exception detected on tested inputs,No raw alias discrepancy detected
+397,Rolling VWAP,1,no exception detected on tested inputs,No raw alias discrepancy detected
+398,Session VWAP,1,no exception detected on tested inputs,No raw alias discrepancy detected
+399,Sibbet Demand Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+400,Time Segmented Volume,1,no exception detected on tested inputs,No raw alias discrepancy detected
+401,Time-Weighted Average Price,1,no exception detected on tested inputs,No raw alias discrepancy detected
+402,Trade Volume Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+403,Twiggs Money Flow,1,no exception detected on tested inputs,No raw alias discrepancy detected
+404,Volume Accumulation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+405,Volume Flow Indicator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+406,Volume Oscillator,3,no exception detected on tested inputs,No raw alias discrepancy detected
+407,Volume Rate of Change,1,no exception detected on tested inputs,No raw alias discrepancy detected
+408,Volume-Weighted Accumulation/Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+409,Volume Zone Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+410,Williams Accumulation/Distribution,3,no exception detected on tested inputs,No raw alias discrepancy detected
+411,Williams Accumulation/Distribution Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+412,Williams Market Facilitation Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+413,Andrews’ Pitchfork,3,no exception detected on tested inputs,No raw alias discrepancy detected
+414,Automatic Fibonacci Retracement,7,no exception detected on tested inputs,No raw alias discrepancy detected
+415,Camarilla Pivot Points,9,no exception detected on tested inputs,No raw alias discrepancy detected
+416,Central Pivot Range,3,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+417,Classic Pivot Points,7,no exception detected on tested inputs,No raw alias discrepancy detected
+418,DeMark Pivot Points,3,no exception detected on tested inputs,No raw alias discrepancy detected
+419,Extended Traditional Pivots,11,no exception detected on tested inputs,No raw alias discrepancy detected
+420,Fibonacci Arcs,3,no exception detected on tested inputs,No raw alias discrepancy detected
+421,Fibonacci Channel,4,no exception detected on tested inputs,No raw alias discrepancy detected
+422,Fibonacci Confluence,2,no exception detected on tested inputs,No raw alias discrepancy detected
+423,Fibonacci Extension,5,no exception detected on tested inputs,No raw alias discrepancy detected
+424,Fibonacci Fan,3,no exception detected on tested inputs,No raw alias discrepancy detected
+425,Fibonacci Pivot Points,7,no exception detected on tested inputs,No raw alias discrepancy detected
+426,Fibonacci Projection,4,no exception detected on tested inputs,No raw alias discrepancy detected
+427,Fibonacci Retracement,7,no exception detected on tested inputs,No raw alias discrepancy detected
+428,Fibonacci Time Zones,2,no exception detected on tested inputs,No raw alias discrepancy detected
+429,Golden Pocket,3,no exception detected on tested inputs,No raw alias discrepancy detected
+430,Liquidity Sweep,1,no exception detected on tested inputs,No raw alias discrepancy detected
+431,Murrey Math Lines,9,no exception detected on tested inputs,No raw alias discrepancy detected
+432,Pivot Reversal,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+433,Swing Highs and Lows,4,no exception detected on tested inputs,No raw alias discrepancy detected
+434,TTM Scalper Alert,2,no exception detected on tested inputs,No raw alias discrepancy detected
+435,Volume-Weighted Support and Resistance,2,no exception detected on tested inputs,No raw alias discrepancy detected
+436,Williams Fractals,2,alternate reference differs,Open reference differences
+437,Woodie Pivot Points,5,no exception detected on tested inputs,No raw alias discrepancy detected
+438,Zig Zag,3,no exception detected on tested inputs,No raw alias discrepancy detected
+439,Absolute Breadth Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+440,Advance–Decline Line,1,no exception detected on tested inputs,No raw alias discrepancy detected
+441,Advance–Decline Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+442,Advance–Decline Volume Line (Cumulative Volume Index),1,no exception detected on tested inputs,No raw alias discrepancy detected
+443,Arms Index (TRIN),1,no exception detected on tested inputs,No raw alias discrepancy detected
+444,Bullish Percent Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+445,High–Low Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+446,McClellan Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+447,McClellan Summation Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+448,New Highs Minus New Lows,1,no exception detected on tested inputs,No raw alias discrepancy detected
+449,Percent Above Moving Average,1,no exception detected on tested inputs,No raw alias discrepancy detected
+450,Tick Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+451,Up–Down Volume Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+452,Zweig Breadth Thrust,1,no exception detected on tested inputs,No raw alias discrepancy detected
+453,Composite Profile,3,no exception detected on tested inputs,No raw alias discrepancy detected
+454,Day-of-Week Return Profile,7,no exception detected on tested inputs,No raw alias discrepancy detected
+455,High and Low Volume Nodes,2,no exception detected on tested inputs,No raw alias discrepancy detected
+456,Intraday Volatility Profile,24,no exception detected on tested inputs,No raw alias discrepancy detected
+457,Opening Range and Initial Balance,3,no exception detected on tested inputs,No raw alias discrepancy detected
+458,Overnight and Intraday Returns,2,no exception detected on tested inputs,No raw alias discrepancy detected
+459,Overnight Gap,1,no exception detected on tested inputs,No raw alias discrepancy detected
+460,Regional Session Ranges,3,no exception detected on tested inputs,No raw alias discrepancy detected
+461,Seasonal Z-Score,1,no exception detected on tested inputs,No raw alias discrepancy detected
+462,Session High and Low,2,no exception detected on tested inputs,No raw alias discrepancy detected
+463,Single Prints,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+464,Time-of-Day Return Profile,24,no exception detected on tested inputs,No raw alias discrepancy detected
+465,Time Price Opportunity Profile,34,no exception detected on tested inputs,No raw alias discrepancy detected
+466,Turn-of-Month Effect,1,no exception detected on tested inputs,No raw alias discrepancy detected
+467,Untested Point of Control,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+468,Volume-by-Time Profile,24,no exception detected on tested inputs,No raw alias discrepancy detected
+469,Volume Profile,34,alternate reference differs,Open reference differences
+470,Volume Profile Shape,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+471,Volume Value Area,3,no exception detected on tested inputs,No raw alias discrepancy detected
+472,Amihud Illiquidity,1,no exception detected on tested inputs,No raw alias discrepancy detected
+473,Cumulative Volume Delta,1,no exception detected on tested inputs,No raw alias discrepancy detected
+474,Effective Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+475,Hasbrouck Information Share,1,no exception detected on tested inputs,No raw alias discrepancy detected
+476,Kyle’s Lambda,1,no exception detected on tested inputs,No raw alias discrepancy detected
+477,Microprice,1,no exception detected on tested inputs,No raw alias discrepancy detected
+478,Order Book Depth Slope,1,no exception detected on tested inputs,No raw alias discrepancy detected
+479,Order Book Imbalance,3,no exception detected on tested inputs,No raw alias discrepancy detected
+480,Order Flow Imbalance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+481,Probability of Informed Trading (PIN),1,no exception detected on tested inputs,No raw alias discrepancy detected
+482,Quoted Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+483,Realized Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+484,Roll Implied Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+485,Signed Volume,1,no exception detected on tested inputs,No raw alias discrepancy detected
+486,Trade Sign Autocorrelation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+487,Trade Volume Imbalance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+488,Volume Footprint,3,no exception detected on tested inputs,No raw alias discrepancy detected
+489,Volume-Synchronized Probability of Informed Trading (VPIN),1,no exception detected on tested inputs,No raw alias discrepancy detected
+490,Dated Futures Basis,1,no exception detected on tested inputs,No raw alias discrepancy detected
+491,Estimated Leverage Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+492,Funding-Implied Annual Rate,1,no exception detected on tested inputs,No raw alias discrepancy detected
+493,Funding Rate Z-Score,1,no exception detected on tested inputs,No raw alias discrepancy detected
+494,Futures–Perpetual Calendar Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+495,Liquidation Breakdown,5,no exception detected on tested inputs,No raw alias discrepancy detected
+496,Long–Short Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+497,Mean Funding Rate,1,no exception detected on tested inputs,No raw alias discrepancy detected
+498,Open Interest Delta,1,no exception detected on tested inputs,No raw alias discrepancy detected
+499,Open Interest Momentum,1,no exception detected on tested inputs,No raw alias discrepancy detected
+500,Open Interest–Price Divergence,1,no exception detected on tested inputs,No raw alias discrepancy detected
+501,Open Interest to Volume,1,no exception detected on tested inputs,No raw alias discrepancy detected
+502,Open-Interest-Weighted Price,1,no exception detected on tested inputs,No raw alias discrepancy detected
+503,Perpetual Funding Rate,1,no exception detected on tested inputs,No raw alias discrepancy detected
+504,Perpetual Premium Index (Funding Basis),1,no exception detected on tested inputs,No raw alias discrepancy detected
+505,Taker Buy–Sell Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+506,Average Price (OHLC4),1,no exception detected on tested inputs,No raw alias discrepancy detected
+507,Candle Body Midpoint,1,no exception detected on tested inputs,No raw alias discrepancy detected
+508,Candle Body Percentage,2,derived output,No raw alias discrepancy detected
+509,Candle Z-Scores,4,no exception detected on tested inputs,No raw alias discrepancy detected
+510,Close Versus Open,1,no exception detected on tested inputs,No raw alias discrepancy detected
+511,Median Price (HL2),1,no exception detected on tested inputs,No raw alias discrepancy detected
+512,Price Distance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+513,Relative High–Low Range,1,no exception detected on tested inputs,No raw alias discrepancy detected
+514,Rolling Midpoint,2,no exception detected on tested inputs,No raw alias discrepancy detected
+515,Rolling Midprice,2,no exception detected on tested inputs,No raw alias discrepancy detected
+516,Typical Price (HLC3),2,no exception detected on tested inputs,No raw alias discrepancy detected
+517,Weighted Close,1,no exception detected on tested inputs,No raw alias discrepancy detected
+518,Wick Imbalance Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+519,CandleVolume,2,no exception detected on tested inputs,No raw alias discrepancy detected
+520,Dollar Bars,8,no exception detected on tested inputs,No raw alias discrepancy detected
+521,Equivolume,2,no exception detected on tested inputs,No raw alias discrepancy detected
+522,Heikin-Ashi,4,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+523,Heikin-Ashi Oscillator,1,no exception detected on tested inputs,No raw alias discrepancy detected
+524,Kagi Lines,7,no exception detected on tested inputs,No raw alias discrepancy detected
+525,Point and Figure Columns,7,no exception detected on tested inputs,No raw alias discrepancy detected
+526,Range Bars,7,no exception detected on tested inputs,No raw alias discrepancy detected
+527,Renko Bricks,7,no exception detected on tested inputs,No raw alias discrepancy detected
+528,Run Bars,8,no exception detected on tested inputs,No raw alias discrepancy detected
+529,Smoothed Heikin-Ashi,5,no exception detected on tested inputs,No raw alias discrepancy detected
+530,Three-Line Break Bars,7,no exception detected on tested inputs,No raw alias discrepancy detected
+531,Three-Line Break Direction,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+532,Tick Bars,7,no exception detected on tested inputs,No raw alias discrepancy detected
+533,Tick Imbalance Bars,8,no exception detected on tested inputs,No raw alias discrepancy detected
+534,Volume Bars,7,no exception detected on tested inputs,No raw alias discrepancy detected
+535,AB=CD,1,no exception detected on tested inputs,No raw alias discrepancy detected
+536,Bat,1,no exception detected on tested inputs,No raw alias discrepancy detected
+537,Butterfly,1,no exception detected on tested inputs,No raw alias discrepancy detected
+538,Crab,1,no exception detected on tested inputs,No raw alias discrepancy detected
+539,Cup and Handle,1,no exception detected on tested inputs,No raw alias discrepancy detected
+540,Cypher,1,no exception detected on tested inputs,No raw alias discrepancy detected
+541,Double Top or Bottom,1,no exception detected on tested inputs,No raw alias discrepancy detected
+542,Flag or Pennant,1,no exception detected on tested inputs,No raw alias discrepancy detected
+543,Gartley,1,no exception detected on tested inputs,No raw alias discrepancy detected
+544,"Head and Shoulders, Including Inverse",1,no exception detected on tested inputs,No raw alias discrepancy detected
+545,Rectangle or Trading Range,1,no exception detected on tested inputs,No raw alias discrepancy detected
+546,Shark,1,no exception detected on tested inputs,No raw alias discrepancy detected
+547,Three Drives,1,no exception detected on tested inputs,No raw alias discrepancy detected
+548,Triangle,1,no exception detected on tested inputs,No raw alias discrepancy detected
+549,Triple Top or Bottom,1,no exception detected on tested inputs,No raw alias discrepancy detected
+550,Wedge,1,no exception detected on tested inputs,No raw alias discrepancy detected
+551,Abandoned Baby,3,no exception detected on tested inputs,No raw alias discrepancy detected
+552,Advance Block,3,no exception detected on tested inputs,No raw alias discrepancy detected
+553,Belt Hold,3,no exception detected on tested inputs,No raw alias discrepancy detected
+554,Breakaway,3,no exception detected on tested inputs,No raw alias discrepancy detected
+555,Closing Marubozu,3,no exception detected on tested inputs,No raw alias discrepancy detected
+556,Concealing Baby Swallow,3,no exception detected on tested inputs,No raw alias discrepancy detected
+557,Counterattack Lines,3,no exception detected on tested inputs,No raw alias discrepancy detected
+558,Dark Cloud Cover or Piercing Line,5,no exception detected on tested inputs,No raw alias discrepancy detected
+559,Doji,3,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+560,Doji Star,3,no exception detected on tested inputs,No raw alias discrepancy detected
+561,Dragonfly Doji,3,no exception detected on tested inputs,No raw alias discrepancy detected
+562,Dumpling Top,1,no exception detected on tested inputs,No raw alias discrepancy detected
+563,Engulfing Pattern,3,no exception detected on tested inputs,No raw alias discrepancy detected
+564,Evening Doji Star or Morning Doji Star,6,no exception detected on tested inputs,No raw alias discrepancy detected
+565,Evening Star or Morning Star,5,no exception detected on tested inputs,No raw alias discrepancy detected
+566,Fry Pan Bottom,1,no exception detected on tested inputs,No raw alias discrepancy detected
+567,Gap Side-by-Side White Lines,3,no exception detected on tested inputs,No raw alias discrepancy detected
+568,Gravestone Doji,3,no exception detected on tested inputs,No raw alias discrepancy detected
+569,Hammer,3,no exception detected on tested inputs,No raw alias discrepancy detected
+570,Hanging Man,3,no exception detected on tested inputs,No raw alias discrepancy detected
+571,Harami,3,no exception detected on tested inputs,No raw alias discrepancy detected
+572,Harami Cross,3,no exception detected on tested inputs,No raw alias discrepancy detected
+573,High-Wave Candle,3,no exception detected on tested inputs,No raw alias discrepancy detected
+574,Hikkake,3,no exception detected on tested inputs,No raw alias discrepancy detected
+575,Homing Pigeon,3,no exception detected on tested inputs,No raw alias discrepancy detected
+576,Identical Three Crows,3,no exception detected on tested inputs,No raw alias discrepancy detected
+577,In-Neck Pattern,3,no exception detected on tested inputs,No raw alias discrepancy detected
+578,Inside Bar,1,no exception detected on tested inputs,No raw alias discrepancy detected
+579,Inverted Hammer,3,no exception detected on tested inputs,No raw alias discrepancy detected
+580,Kicking,3,no exception detected on tested inputs,No raw alias discrepancy detected
+581,Kicking by Length,3,no exception detected on tested inputs,No raw alias discrepancy detected
+582,Ladder Bottom,3,no exception detected on tested inputs,No raw alias discrepancy detected
+583,Long-Legged Doji,3,no exception detected on tested inputs,No raw alias discrepancy detected
+584,Long Line,3,no exception detected on tested inputs,No raw alias discrepancy detected
+585,Marubozu,3,no exception detected on tested inputs,No raw alias discrepancy detected
+586,Matching Low,3,no exception detected on tested inputs,No raw alias discrepancy detected
+587,Mat Hold,3,no exception detected on tested inputs,No raw alias discrepancy detected
+588,Modified Hikkake,3,no exception detected on tested inputs,No raw alias discrepancy detected
+589,New Price Lines,1,no exception detected on tested inputs,No raw alias discrepancy detected
+590,On-Neck Pattern,3,no exception detected on tested inputs,No raw alias discrepancy detected
+591,Opening Marubozu,1,no exception detected on tested inputs,No raw alias discrepancy detected
+592,Rickshaw Man,3,no exception detected on tested inputs,No raw alias discrepancy detected
+593,Rising Three Methods or Falling Three Methods,4,no exception detected on tested inputs,No raw alias discrepancy detected
+594,Separating Lines,3,no exception detected on tested inputs,No raw alias discrepancy detected
+595,Shooting Star,3,no exception detected on tested inputs,No raw alias discrepancy detected
+596,Short Line,3,no exception detected on tested inputs,No raw alias discrepancy detected
+597,Spinning Top,3,no exception detected on tested inputs,No raw alias discrepancy detected
+598,Stalled Pattern,3,no exception detected on tested inputs,No raw alias discrepancy detected
+599,Stick Sandwich,3,no exception detected on tested inputs,No raw alias discrepancy detected
+600,Takuri,3,no exception detected on tested inputs,No raw alias discrepancy detected
+601,Tasuki Gap,3,no exception detected on tested inputs,No raw alias discrepancy detected
+602,Three Black Crows or Three White Soldiers,5,no exception detected on tested inputs,No raw alias discrepancy detected
+603,Three Inside Up or Down,3,no exception detected on tested inputs,No raw alias discrepancy detected
+604,Three-Line Strike,3,no exception detected on tested inputs,No raw alias discrepancy detected
+605,Three Outside Up or Down,3,no exception detected on tested inputs,No raw alias discrepancy detected
+606,Three Stars in the South,3,no exception detected on tested inputs,No raw alias discrepancy detected
+607,Thrusting Pattern,3,no exception detected on tested inputs,No raw alias discrepancy detected
+608,Tower Top or Bottom,1,no exception detected on tested inputs,No raw alias discrepancy detected
+609,Tristar,3,no exception detected on tested inputs,No raw alias discrepancy detected
+610,Tweezer Top or Bottom,1,no exception detected on tested inputs,No raw alias discrepancy detected
+611,Two Crows,3,no exception detected on tested inputs,No raw alias discrepancy detected
+612,Unique Three River Bottom,3,no exception detected on tested inputs,No raw alias discrepancy detected
+613,Upside Gap Three Methods or Downside Gap Three Methods,4,no exception detected on tested inputs,No raw alias discrepancy detected
+614,Upside Gap Two Crows,3,no exception detected on tested inputs,No raw alias discrepancy detected
+615,Average Drawdown,1,no exception detected on tested inputs,No raw alias discrepancy detected
+616,Average Gain–Loss Ratio,1,infinite result,No raw alias discrepancy detected
+617,Burke Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+618,Calmar Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+619,Common Sense Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+620,Conditional Value at Risk (Expected Shortfall),1,no exception detected on tested inputs,No raw alias discrepancy detected
+621,Drawdown Duration,1,no exception detected on tested inputs,No raw alias discrepancy detected
+622,Gain-to-Pain Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+623,Historical Value at Risk (VaR),1,no exception detected on tested inputs,No raw alias discrepancy detected
+624,Information Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+625,Jensen’s Alpha,1,no exception detected on tested inputs,No raw alias discrepancy detected
+626,Kelly Criterion,1,no exception detected on tested inputs,No raw alias discrepancy detected
+627,Kestner K-Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+628,Martin Ratio (Ulcer Performance Index),1,no exception detected on tested inputs,No raw alias discrepancy detected
+629,Modigliani–Modigliani Measure (M²),1,no exception detected on tested inputs,No raw alias discrepancy detected
+630,Omega Ratio,1,infinite result,No raw alias discrepancy detected
+631,Pain Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+632,Profit Factor,1,infinite result,No raw alias discrepancy detected
+633,Recovery Factor,1,no exception detected on tested inputs,No raw alias discrepancy detected
+634,Rolling Maximum Drawdown,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+635,Running Drawdown,5,no exception detected on tested inputs,No raw alias discrepancy detected
+636,Sharpe Ratio,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+637,Sortino Ratio,1,infinite result,No raw alias discrepancy detected
+638,Sterling Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+639,Tail Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+640,Trade Expectancy,1,no exception detected on tested inputs,No raw alias discrepancy detected
+641,Treynor Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+642,Upside Potential Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+643,Win Rate,1,no exception detected on tested inputs,No raw alias discrepancy detected
+644,Augmented Dickey–Fuller Test,3,QuanTAlib ADF p-value uses an approximate normal CDF,No raw alias discrepancy detected
+645,Autocorrelation,2,no exception detected on tested inputs,No raw alias discrepancy detected
+646,Beta Convexity,5,no exception detected on tested inputs,No raw alias discrepancy detected
+647,Beta-Neutral Spread,1,no exception detected on tested inputs,No raw alias discrepancy detected
+648,Beta of Supplied Series,1,no exception detected on tested inputs,No raw alias discrepancy detected
+649,Covariance of Supplied Series,1,no exception detected on tested inputs,No raw alias discrepancy detected
+650,Engle–Granger Cointegration,3,no exception detected on tested inputs,No raw alias discrepancy detected
+651,Gatev Squared Distance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+652,Granger Causality Test,1,no exception detected on tested inputs,No raw alias discrepancy detected
+653,Hurst Exponent,1,no exception detected on tested inputs,No raw alias discrepancy detected
+654,Kalman Hedge Ratio,3,no exception detected on tested inputs,No raw alias discrepancy detected
+655,Kendall’s Tau,1,no exception detected on tested inputs,No raw alias discrepancy detected
+656,Lead–Lag Cross-Correlation,2,no exception detected on tested inputs,No raw alias discrepancy detected
+657,Lo–MacKinlay Variance Ratio,1,no exception detected on tested inputs,No raw alias discrepancy detected
+658,Ornstein–Uhlenbeck Half-Life,1,no exception detected on tested inputs,No raw alias discrepancy detected
+659,Pair Spread Z-Score,1,no exception detected on tested inputs,No raw alias discrepancy detected
+660,Partial Autocorrelation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+661,Pearson Correlation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+662,Return Beta,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+663,Rolling Return Correlation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+664,Rolling Return Covariance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+665,Spearman Rank Correlation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+666,Spread AR(1) Coefficient,1,no exception detected on tested inputs,No raw alias discrepancy detected
+667,Spread Bollinger Bands,4,no exception detected on tested inputs,No raw alias discrepancy detected
+668,Spread Hurst Exponent,1,no exception detected on tested inputs,No raw alias discrepancy detected
+669,Coefficient of Determination (R²),1,no exception detected on tested inputs,No raw alias discrepancy detected
+670,Harmonic Mean,1,no exception detected on tested inputs,No raw alias discrepancy detected
+671,Interpolated Quantile or Percentile,3,no exception detected on tested inputs,No raw alias discrepancy detected
+672,Interquartile Range,2,no exception detected on tested inputs,No raw alias discrepancy detected
+673,Jarque–Bera Statistic,2,no exception detected on tested inputs,No raw alias discrepancy detected
+674,Kurtosis,1,alternate reference differs,Open reference differences
+675,Mean Absolute Deviation,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+676,Median Absolute Deviation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+677,Nearest-Rank Percentile,1,no exception detected on tested inputs,No raw alias discrepancy detected
+678,One-Sample t-Statistic,1,no exception detected on tested inputs,No raw alias discrepancy detected
+679,Percentile Rank,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+680,Polynomial Regression,1,no exception detected on tested inputs,No raw alias discrepancy detected
+681,Rolling Mode,1,no exception detected on tested inputs,No raw alias discrepancy detected
+682,Sample Entropy,1,no exception detected on tested inputs,No raw alias discrepancy detected
+683,Shannon Entropy,3,no exception detected on tested inputs,No raw alias discrepancy detected
+684,Skewness,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+685,Standard Deviation,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+686,Standard Error of Regression,2,no exception detected on tested inputs,No raw alias discrepancy detected
+687,Standard Error of the Mean,1,no exception detected on tested inputs,No raw alias discrepancy detected
+688,Theil T Index,1,no exception detected on tested inputs,No raw alias discrepancy detected
+689,Thinkorswim Standard Deviation All,7,revises history,No raw alias discrepancy detected
+690,Trimmed Mean,1,no exception detected on tested inputs,No raw alias discrepancy detected
+691,Variance,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+692,Winsorized Mean,1,no exception detected on tested inputs,No raw alias discrepancy detected
+693,Z-Score,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+694,Above,1,no exception detected on tested inputs,No raw alias discrepancy detected
+695,Approximate Equality,1,no exception detected on tested inputs,No raw alias discrepancy detected
+696,At Window High,1,no exception detected on tested inputs,No raw alias discrepancy detected
+697,At Window Low,1,no exception detected on tested inputs,No raw alias discrepancy detected
+698,Below,1,no exception detected on tested inputs,No raw alias discrepancy detected
+699,Break Above Prior High,1,no exception detected on tested inputs,No raw alias discrepancy detected
+700,Break Below Prior Low,1,no exception detected on tested inputs,No raw alias discrepancy detected
+701,Crossing Signals,4,no exception detected on tested inputs,No raw alias discrepancy detected
+702,Decreasing Series,1,no exception detected on tested inputs,No raw alias discrepancy detected
+703,Hysteresis Switch,1,no exception detected on tested inputs,No raw alias discrepancy detected
+704,Increasing Series,1,no exception detected on tested inputs,No raw alias discrepancy detected
+705,Inside Channel,1,no exception detected on tested inputs,No raw alias discrepancy detected
+706,Long Run,1,no exception detected on tested inputs,No raw alias discrepancy detected
+707,Normalized Channel Position,1,no exception detected on tested inputs,No raw alias discrepancy detected
+708,Outside Channel,1,no exception detected on tested inputs,No raw alias discrepancy detected
+709,Relative Distance,1,no exception detected on tested inputs,No raw alias discrepancy detected
+710,Short Run,1,no exception detected on tested inputs,No raw alias discrepancy detected
+711,Trend Signals,4,no exception detected on tested inputs,No raw alias discrepancy detected
+712,Candlestick Pattern Selector,62,no exception detected on tested inputs,No raw alias discrepancy detected
+713,Directional Movement Pair,2,no exception detected on tested inputs,No raw alias discrepancy detected
+714,Moving Average Selector,1,no exception detected on tested inputs,No raw alias discrepancy detected
+715,Rolling Extreme Indices,2,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+716,Rolling Minimum and Maximum,2,no exception detected on tested inputs,No raw alias discrepancy detected
+717,Zero-Lag Moving Average Selector,3,no exception detected on tested inputs,No raw alias discrepancy detected
+718,Acceleration,1,no exception detected on tested inputs,No raw alias discrepancy detected
+719,Continuous Wavelet Transform,1,no exception detected on tested inputs,No raw alias discrepancy detected
+720,Cumulative Sum,1,no exception detected on tested inputs,No raw alias discrepancy detected
+721,Discrete Wavelet Transform,5,no exception detected on tested inputs,No raw alias discrepancy detected
+722,Exponential Decay,1,no exception detected on tested inputs,No raw alias discrepancy detected
+723,Fast Fourier Transform Cycle Detector,1,no exception detected on tested inputs,No raw alias discrepancy detected
+724,Finite-Difference Slope,2,no exception detected on tested inputs,No raw alias discrepancy detected
+725,Inverse FFT Low-Pass Filter,1,no exception detected on tested inputs,No raw alias discrepancy detected
+726,Jerk,1,no exception detected on tested inputs,No raw alias discrepancy detected
+727,Lag,1,no exception detected on tested inputs,No raw alias discrepancy detected
+728,Linear Decay,1,no exception detected on tested inputs,No raw alias discrepancy detected
+729,Linear Scaling,1,no exception detected on tested inputs,No raw alias discrepancy detected
+730,Logistic Sigmoid,1,no exception detected on tested inputs,No raw alias discrepancy detected
+731,Rectified Linear Unit,1,no exception detected on tested inputs,No raw alias discrepancy detected
+732,Rolling Maximum,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+733,Rolling Maximum Index,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+734,Rolling Minimum,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+735,Rolling Minimum Index,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+736,Rolling Min–Max Normalization,2,no exception detected on tested inputs,No raw alias discrepancy detected
+737,Rolling Sum,1,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs
+738,Beta Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+739,Binomial Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+740,Exponential Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+741,F Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+742,Gamma Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+743,Lognormal Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+744,Normal Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+745,Poisson Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+746,Student’s t Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+747,Weibull Distribution,1,no exception detected on tested inputs,No raw alias discrepancy detected
+748,Absolute Value,1,no exception detected on tested inputs,No raw alias discrepancy detected
+749,Addition,1,no exception detected on tested inputs,No raw alias discrepancy detected
+750,Base-10 Logarithm,1,no exception detected on tested inputs,No raw alias discrepancy detected
+751,Ceiling,1,no exception detected on tested inputs,No raw alias discrepancy detected
+752,Cosine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+753,Degrees to Radians,1,no exception detected on tested inputs,No raw alias discrepancy detected
+754,Division,1,no exception detected on tested inputs,No raw alias discrepancy detected
+755,Exponential,1,no exception detected on tested inputs,No raw alias discrepancy detected
+756,Floor,1,no exception detected on tested inputs,No raw alias discrepancy detected
+757,Hyperbolic Cosine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+758,Hyperbolic Sine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+759,Hyperbolic Tangent,1,no exception detected on tested inputs,No raw alias discrepancy detected
+760,Inverse Cosine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+761,Inverse Sine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+762,Inverse Tangent,1,no exception detected on tested inputs,No raw alias discrepancy detected
+763,Multiplication,1,no exception detected on tested inputs,No raw alias discrepancy detected
+764,Natural Logarithm,1,no exception detected on tested inputs,No raw alias discrepancy detected
+765,Radians to Degrees,1,no exception detected on tested inputs,No raw alias discrepancy detected
+766,Rounding,1,no exception detected on tested inputs,No raw alias discrepancy detected
+767,Sine,1,no exception detected on tested inputs,No raw alias discrepancy detected
+768,Square Root,1,no exception detected on tested inputs,No raw alias discrepancy detected
+769,Subtraction,1,no exception detected on tested inputs,No raw alias discrepancy detected
+770,Tangent,1,no exception detected on tested inputs,No raw alias discrepancy detected
+771,Truncation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+772,Huber Loss,1,no exception detected on tested inputs,No raw alias discrepancy detected
+773,Log-Cosh Loss,1,no exception detected on tested inputs,No raw alias discrepancy detected
+774,Mean Absolute Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+775,Mean Absolute Percentage Deviation,1,no exception detected on tested inputs,No raw alias discrepancy detected
+776,"Mean Absolute Relative Error (MAPE, MRAE)",2,no exception detected on tested inputs,No raw alias discrepancy detected
+777,Mean Absolute Scaled Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+778,Mean Arctangent Absolute Percentage Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+779,Mean Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+780,Mean Percentage Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+781,Mean Squared Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+782,Mean Squared Logarithmic Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+783,Median Absolute Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+784,Median Absolute Percentage Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+785,Pseudo-Huber Loss,1,no exception detected on tested inputs,No raw alias discrepancy detected
+786,Quantile Loss,1,no exception detected on tested inputs,No raw alias discrepancy detected
+787,Relative Absolute Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+788,Relative Squared Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+789,Root Mean Squared Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+790,Root Mean Squared Logarithmic Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+791,Symmetric Mean Absolute Percentage Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+792,Theil’s U1,1,no exception detected on tested inputs,No raw alias discrepancy detected
+793,Tukey Biweight Loss,1,no exception detected on tested inputs,No raw alias discrepancy detected
+794,Weighted Mean Absolute Percentage Error,1,no exception detected on tested inputs,No raw alias discrepancy detected
+795,Weighted Root Mean Squared Error,1,no exception detected on tested inputs,No raw alias discrepancy detected

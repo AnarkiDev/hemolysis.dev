@@ -1,0 +1,114 @@
+id,name,original,current,reference_conventions,status
+87,Ehlers Cyber Cycle,unstable optional Cyber Cycle variant,unstable optional Cyber Cycle variant,No raw alias discrepancy detected,open
+151,"Chande Momentum Oscillator, Unsmoothed",alternate reference differs,alternate reference differs,Open reference differences,open
+154,Connors RSI,alternate reference differs,alternate reference differs,Open reference differences,open
+155,Coppock Curve,alternate reference differs,alternate reference differs,Open reference differences,open
+156,Derivative Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+158,Dynamic Momentum Index,alternate reference differs,alternate reference differs,Open reference differences,open
+164,Know Sure Thing (KST),alternate reference differs,alternate reference differs,Open reference differences,open
+165,Laguerre RSI,alternate reference differs,alternate reference differs,Open reference differences,open
+168,Price Momentum Oscillator,derived output,derived output,No raw alias discrepancy detected,open
+170,Quantitative Qualitative Estimation (QQE),alternate reference differs,alternate reference differs,Open reference differences,open
+173,Relative Strength Index (RSI),alternate reference differs,alternate reference differs,Open reference differences,open
+174,Relative Strength Xtra (RSX),alternate reference differs,alternate reference differs,Open reference differences,open
+180,True Strength Index (TSI),alternate reference differs,alternate reference differs,Open reference differences,open
+183,Absolute Price Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+184,Accelerator Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+185,Awesome Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+188,BRAR Sentiment Ratio,alternate reference differs,alternate reference differs,Open reference differences,open
+190,Detrended Price Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+192,Dorsey Inertia,alternate reference differs,alternate reference differs,Open reference differences,open
+194,Elder Ray Index,alternate reference differs,alternate reference differs,Open reference differences,open
+195,Extended MACD,alternate reference differs,alternate reference differs,Open reference differences,open
+196,Fisher Transform,alternate reference differs,alternate reference differs,Open reference differences,open
+198,Fixed 12/26 MACD,alternate reference differs,alternate reference differs,Open reference differences,open
+204,Moving Average Convergence Divergence (MACD),alternate reference differs,alternate reference differs,Open reference differences,open
+206,Percentage Price Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+208,Pretty Good Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+209,Psychological Line,alternate reference differs,alternate reference differs,Open reference differences,open
+211,Relative Vigor Index,alternate reference differs,alternate reference differs,Open reference differences,open
+212,Schaff Trend Cycle,alternate reference differs,alternate reference differs,Open reference differences,open
+214,TRIX,alternate reference differs,alternate reference differs,Open reference differences,open
+217,Ultimate Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+220,WaveTrend Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+224,Fast Stochastic Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+227,KDJ Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+229,Premier Stochastic Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+231,Slow Stochastic Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+234,Stochastic Momentum Index (SMI),alternate reference differs,alternate reference differs,Open reference differences,open
+235,Stochastic RSI,alternate reference differs,alternate reference differs,Open reference differences,open
+238,Accumulative Swing Index,alternate reference differs,alternate reference differs,Open reference differences,open
+239,Archer Moving Averages Trends,alternate reference differs,alternate reference differs,Open reference differences,open
+242,Average Directional Index (ADX),alternate reference differs,alternate reference differs,Open reference differences,open
+243,Average Directional Index Rating,alternate reference differs,alternate reference differs,Open reference differences,open
+245,Choppiness Index,alternate reference differs,alternate reference differs,Open reference differences,open
+248,Directional Movement Index (DX),alternate reference differs,alternate reference differs,Open reference differences,open
+251,Elder Impulse System,alternate reference differs,alternate reference differs,Open reference differences,open
+252,Gator Oscillator,alternate reference differs,alternate reference differs,Open reference differences,open
+253,Ichimoku Cloud,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+256,Negative Directional Indicator (−DI),alternate reference differs,alternate reference differs,Open reference differences,open
+257,Negative Directional Movement (−DM),alternate reference differs,alternate reference differs,Open reference differences,open
+258,Polarized Fractal Efficiency,alternate reference differs,alternate reference differs,Open reference differences,open
+259,Positive Directional Indicator (+DI),alternate reference differs,alternate reference differs,Open reference differences,open
+260,Positive Directional Movement (+DM),alternate reference differs,alternate reference differs,Open reference differences,open
+267,TTM Trend,alternate reference differs,alternate reference differs,Open reference differences,open
+268,Vertical Horizontal Filter,alternate reference differs,alternate reference differs,Open reference differences,open
+271,Williams Alligator,alternate reference differs,alternate reference differs,Open reference differences,open
+273,ATR Trailing Stop,alternate reference differs,alternate reference differs,Open reference differences,open
+274,Chande Kroll Stop,alternate reference differs,alternate reference differs,Open reference differences,open
+278,Extended Parabolic SAR,alternate reference differs,alternate reference differs,Open reference differences,open
+279,Gann High–Low Activator,alternate reference differs,alternate reference differs,Open reference differences,open
+282,Parabolic Stop and Reverse (SAR),alternate reference differs,alternate reference differs,Open reference differences,open
+287,SuperTrend,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+289,Volatility Stop,alternate reference differs,alternate reference differs,Open reference differences,open
+290,Yo-Yo Exit,derived output,derived output,No raw alias discrepancy detected,open
+306,TD Sequential,alternate reference differs,alternate reference differs,Open reference differences,open
+307,TD Setup and Consecutive Close Count,alternate reference differs,alternate reference differs,Open reference differences,open
+310,Average Daily Range (ADR),alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+311,Average True Range (ATR),alternate reference differs,alternate reference differs,Open reference differences,open
+312,Chaikin Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+313,Coefficient of Variation,alternate reference differs,alternate reference differs,Open reference differences,open
+315,Elder’s Thermometer,alternate reference differs,alternate reference differs,Open reference differences,open
+316,Exponentially Weighted Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+318,Garman–Klass Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+319,Historical Close-to-Close Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+321,Mass Index,alternate reference differs,alternate reference differs,Open reference differences,open
+323,Normalized ATR,alternate reference differs,alternate reference differs,Open reference differences,open
+325,Parkinson High–Low Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+327,Realized Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+328,Refined Relative Volatility Index,alternate reference differs,alternate reference differs,Open reference differences,open
+329,Relative Volatility Index,alternate reference differs,alternate reference differs,Open reference differences,open
+332,True Range,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+333,"Ulcer Index, Rolling High",alternate reference differs,alternate reference differs,Open reference differences,open
+336,Volatility of Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+337,Volatility Ratio,alternate reference differs,alternate reference differs,Open reference differences,open
+339,Yang–Zhang Volatility,alternate reference differs,alternate reference differs,Open reference differences,open
+346,Bollinger Bands,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+357,Fractal Chaos Bands,alternate reference differs,alternate reference differs,Open reference differences,open
+358,Holt–Winters Channel,alternate reference differs,alternate reference differs,Open reference differences,open
+361,Keltner Channel,alternate reference differs,alternate reference differs,Open reference differences,open
+364,Moving Average Envelope,alternate reference differs,alternate reference differs,Open reference differences,open
+368,Squeeze Pro,alternate reference differs,alternate reference differs,Open reference differences,open
+372,TTM Linear Regression Channel,derived output,derived output,No raw alias discrepancy detected,open
+373,TTM Squeeze Momentum,alternate reference differs,alternate reference differs,Open reference differences,open
+374,VWAP Standard Deviation Bands,alternate reference differs,alternate reference differs,Open reference differences,open
+416,Central Pivot Range,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+432,Pivot Reversal,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+436,Williams Fractals,alternate reference differs,alternate reference differs,Open reference differences,open
+463,Single Prints,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+467,Untested Point of Control,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+469,Volume Profile,alternate reference differs,alternate reference differs,Open reference differences,open
+470,Volume Profile Shape,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+508,Candle Body Percentage,derived output,derived output,No raw alias discrepancy detected,open
+531,Three-Line Break Direction,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+559,Doji,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+616,Average Gain–Loss Ratio,infinite result,infinite result,No raw alias discrepancy detected,open
+630,Omega Ratio,infinite result,infinite result,No raw alias discrepancy detected,open
+632,Profit Factor,infinite result,infinite result,No raw alias discrepancy detected,open
+634,Rolling Maximum Drawdown,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+637,Sortino Ratio,infinite result,infinite result,No raw alias discrepancy detected,open
+644,Augmented Dickey–Fuller Test,QuanTAlib ADF p-value uses an approximate normal CDF,QuanTAlib ADF p-value uses an approximate normal CDF,No raw alias discrepancy detected,open
+662,Return Beta,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+674,Kurtosis,alternate reference differs,alternate reference differs,Open reference differences,open
+679,Percentile Rank,alternate reference differs,no exception detected on tested inputs,Verified under explicit reference conventions · raw alias differs,verified under conventions
+689,Thinkorswim Standard Deviation All,revises history,revises history,No raw alias discrepancy detected,open

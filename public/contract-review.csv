@@ -1,0 +1,262 @@
+id,study,library,name,rules,disposition,finite,finite_holdout,unready,unready_holdout,value_errors,value_errors_holdout,gap_errors,gap_errors_holdout
+154,Connors RSI,wick,ConnorsRsi,,open,,,,,,,,
+155,Coppock Curve,wick,Coppock,,open,,,,,,,,
+156,Derivative Oscillator,wick,DerivativeOscillator,,open,,,,,,,,
+180,True Strength Index (TSI),wick,Tsi,,open,,,,,,,,
+185,Awesome Oscillator,wick,AwesomeOscillator,,open,,,,,,,,
+196,Fisher Transform,wick,FisherTransform,,open,,,,,,,,
+217,Ultimate Oscillator,wick,UltimateOscillator,,open,,,,,,,,
+234,Stochastic Momentum Index (SMI),wick,Smi,,open,,,,,,,,
+235,Stochastic RSI,wick,StochRsi,,open,,,,,,,,
+243,Average Directional Index Rating,wick,Adxr,hemolysis_source channel 2 · full period seed with period ADX history,contract verified,472,472,0,0,0,0,0,0
+245,Choppiness Index,wick,ChoppinessIndex,,open,,,,,,,,
+248,Directional Movement Index (DX),wick,Dx,hemolysis_source channel 0 · full period seed,contract verified,498,498,0,0,0,0,0,0
+256,Negative Directional Indicator (−DI),wick,MinusDi,hemolysis_source channel 0 · full period seed,contract verified,498,498,0,0,0,0,0,0
+257,Negative Directional Movement (−DM),wick,MinusDm,hemolysis_source channel 0 · full period seed,contract verified,498,498,0,0,0,0,0,0
+259,Positive Directional Indicator (+DI),wick,PlusDi,hemolysis_source channel 0 · full period seed,contract verified,498,498,0,0,0,0,0,0
+260,Positive Directional Movement (+DM),wick,PlusDm,hemolysis_source channel 0 · full period seed,contract verified,498,498,0,0,0,0,0,0
+310,Average Daily Range (ADR),wick,AverageDailyRange,"hemolysis_source channel 0 · completed UTC days, expanding until full",contract verified,488,488,0,0,0,0,0,0
+311,Average True Range (ATR),wick,Atr,hemolysis_source channel 0 · Wilder seed including bar zero,contract verified,499,499,0,0,0,0,0,0
+312,Chaikin Volatility,wick,ChaikinVolatility,,open,,,,,,,,
+319,Historical Close-to-Close Volatility,wick,HistoricalVolatility,annual volatility in percent,contract verified,498,498,0,0,0,0,0,0
+321,Mass Index,wick,MassIndex,,open,,,,,,,,
+323,Normalized ATR,wick,Natr,hemolysis_source channel 0 · normalized Wilder seed including bar zero,contract verified,499,499,0,0,0,0,0,0
+329,Relative Volatility Index,wick,RviVolatility,,open,,,,,,,,
+331,Rogers–Satchell Volatility,wick,RogersSatchellVolatility,annual volatility in percent,contract verified,499,499,0,0,0,0,0,0
+332,True Range,wick,TrueRange,hemolysis_source channel 0 · first bar high minus low,contract verified,512,512,0,0,0,0,0,0
+432,Pivot Reversal,wick,PivotReversal,hemolysis_source channel 0 · symmetric period wings,contract verified,484,484,0,0,0,0,0,0
+463,Single Prints,wick,SinglePrints,hemolysis_source channel 0 · 10 profile bins,contract verified,499,499,0,0,0,0,0,0
+467,Untested Point of Control,wick,NakedPoc,hemolysis_source channel 0 · period bars per session and 10 bins,contract verified,499,499,0,0,0,0,0,0
+470,Volume Profile Shape,wick,ProfileShape,hemolysis_source channel 0 · 10 profile bins,contract verified,499,499,0,0,0,0,0,0
+531,Three-Line Break Direction,wick,ThreeLineBreak,hemolysis_source channel 0 · period lines to reverse,contract verified,511,511,0,0,0,0,0,0
+634,Rolling Maximum Drawdown,wick,MaxDrawdown,"hemolysis_source channel 0 · simple returns as runner input, only positive peaks",contract verified,498,498,0,0,0,0,0,0
+636,Sharpe Ratio,wick,SharpeRatio,per-period Sharpe ratio,contract verified,498,498,0,0,0,0,0,0
+662,Return Beta,wick,PairwiseBeta,hemolysis_source channel 0 · paired log returns with benchmark independent,contract verified,498,498,0,0,0,0,0,0
+674,Kurtosis,wick,Kurtosis,population excess kurtosis from Fisher sample excess,contract verified,499,499,0,0,0,0,0,0
+679,Percentile Rank,wick,RollingPercentileRank,hemolysis_source channel 0 · inclusive period with half weight for ties,contract verified,499,499,0,0,0,0,0,0
+684,Skewness,wick,Skewness,population skewness from corrected sample skewness,contract verified,499,499,0,0,0,0,0,0
+151,"Chande Momentum Oscillator, Unsmoothed",quant,CMO,QuanTAlib IsHot,open,498,498,13,13,0,0,1,1
+152,Commodity Channel Index (CCI),quant,CCI,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+154,Connors RSI,quant,CRSI,QuanTAlib IsHot,open,411,411,99,99,0,0,2,2
+155,Coppock Curve,quant,COPPOCK,QuanTAlib IsHot,open,489,489,22,22,489,489,1,1
+156,Derivative Oscillator,quant,DOSC,QuanTAlib IsHot,open,484,484,22,22,231,215,6,6
+157,"Disparity Index (BIAS, Kairi Relative Index)",quant,BIAS,QuanTAlib IsHot + percentage points to fractional bias,contract verified,499,499,13,13,0,0,0,0
+157,"Disparity Index (BIAS, Kairi Relative Index)",quant,KRI,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+158,Dynamic Momentum Index,quant,DYMI,QuanTAlib IsHot,open,100,87,412,425,100,87,382,395
+162,Intraday Momentum Index,quant,IMI,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+164,Know Sure Thing (KST),quant,KST,QuanTAlib IsHot,open,460,460,51,51,460,460,1,1
+165,Laguerre RSI,quant,LRSI,QuanTAlib IsHot,open,509,509,0,0,28,23,3,3
+167,Momentum (MOM),quant,MOM,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+169,"Price Ratio (ROCR, ROCR100)",quant,ROCR,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+170,Quantitative Qualitative Estimation (QQE),quant,QQE,QuanTAlib IsHot,open,441,441,37,37,441,441,34,34
+171,"Rate of Change (ROC, fractional or percent)",quant,ROC,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+171,"Rate of Change (ROC, fractional or percent)",quant,ROCP,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+171,"Rate of Change (ROC, fractional or percent)",quant,CHANGE,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+173,Relative Strength Index (RSI),quant,RSI,QuanTAlib IsHot,open,472,472,40,40,198,172,26,26
+174,Relative Strength Xtra (RSX),quant,RSX,QuanTAlib IsHot,open,498,498,0,0,0,0,14,14
+180,True Strength Index (TSI),quant,TSI,QuanTAlib IsHot,open,475,475,19,19,231,219,18,18
+183,Absolute Price Oscillator,quant,APO,QuanTAlib IsHot,open,474,474,38,38,229,212,13,13
+184,Accelerator Oscillator,quant,AC,QuanTAlib IsHot,open,475,475,4,4,0,0,33,33
+185,Awesome Oscillator,quant,AO,QuanTAlib IsHot,contract verified,479,479,33,33,0,0,0,0
+188,BRAR Sentiment Ratio,quant,BRAR,QuanTAlib IsHot,open,498,498,13,13,0,0,1,1
+189,Chande Forecast Oscillator,quant,CFO,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+190,Detrended Price Oscillator,quant,DPO,QuanTAlib IsHot,open,491,491,21,21,491,491,8,8
+192,Dorsey Inertia,quant,INERTIA,QuanTAlib IsHot,open,473,473,13,13,473,473,26,26
+194,Elder Ray Index,quant,ERI,QuanTAlib IsHot,open,499,499,13,13,144,143,0,0
+196,Fisher Transform,quant,FISHER,QuanTAlib IsHot,open,499,499,13,13,499,499,0,0
+204,Moving Average Convergence Divergence (MACD),quant,MACD,QuanTAlib IsHot,open,474,474,38,38,229,212,5,5
+206,Percentage Price Oscillator,quant,PPO,QuanTAlib IsHot,open,474,474,38,38,227,212,13,13
+208,Pretty Good Oscillator,quant,PGO,QuanTAlib IsHot,open,499,499,13,13,499,499,0,0
+209,Psychological Line,quant,PSL,QuanTAlib IsHot,open,498,498,13,13,0,0,1,1
+210,Qstick,quant,QSTICK,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+211,Relative Vigor Index,quant,RVGI,QuanTAlib IsHot,open,496,496,13,13,0,0,3,3
+212,Schaff Trend Cycle,quant,STC,QuanTAlib IsHot,open,445,445,59,59,303,338,8,8
+214,TRIX,quant,TRIX,QuanTAlib IsHot,open,471,471,41,41,148,149,1,1
+217,Ultimate Oscillator,quant,ULTOSC,QuanTAlib IsHot,open,484,484,27,27,0,0,1,1
+224,Fast Stochastic Oscillator,quant,STOCH,QuanTAlib IsHot,open,499,499,13,13,487,489,7,7
+224,Fast Stochastic Oscillator,quant,STOCHF,QuanTAlib IsHot,open,506,506,4,4,0,0,2,2
+227,KDJ Oscillator,quant,KDJ,QuanTAlib IsHot,open,499,499,13,13,499,499,1,1
+234,Stochastic Momentum Index (SMI),quant,SMI,QuanTAlib IsHot,open,466,466,9,9,466,466,37,37
+235,Stochastic RSI,quant,STOCHRSI,QuanTAlib IsHot,open,483,483,29,29,464,436,9,9
+237,Williams %R,quant,WILLR,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+239,Archer Moving Averages Trends,quant,AMAT,QuanTAlib IsHot,open,438,438,74,74,117,145,52,52
+240,Aroon Oscillator,quant,AROONOSC,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+241,Aroon Up and Down,quant,AROON,QuanTAlib IsHot + Aroon Up minus Down,contract verified,498,498,14,14,0,0,0,0
+242,Average Directional Index (ADX),quant,ADX,QuanTAlib IsHot,open,485,485,27,27,310,308,0,0
+243,Average Directional Index Rating,quant,ADXR,QuanTAlib IsHot,open,472,472,27,27,307,303,13,13
+245,Choppiness Index,quant,CHOP,QuanTAlib IsHot,open,498,498,13,13,0,0,1,1
+247,Correlation Trend Indicator,quant,CTI,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+248,Directional Movement Index (DX),quant,DX,QuanTAlib IsHot,open,498,498,14,14,221,196,0,0
+251,Elder Impulse System,quant,IMPULSE,QuanTAlib IsHot,open,474,474,38,38,474,474,4,4
+252,Gator Oscillator,quant,GATOR,QuanTAlib IsHot,open,497,497,8,8,497,497,7,7
+253,Ichimoku Cloud,quant,ICHIMOKU,QuanTAlib IsHot,contract verified,461,461,51,51,0,0,0,0
+255,Kaufman Efficiency Ratio,quant,ER,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+256,Negative Directional Indicator (−DI),quant,MINUS_DI,QuanTAlib IsHot,open,498,498,14,14,185,179,0,0
+257,Negative Directional Movement (−DM),quant,MINUS_DM,QuanTAlib IsHot,open,498,498,14,14,210,208,1,1
+258,Polarized Fractal Efficiency,quant,PFE,QuanTAlib IsHot,open,485,485,21,21,485,485,6,6
+259,Positive Directional Indicator (+DI),quant,PLUS_DI,QuanTAlib IsHot,open,498,498,14,14,196,191,0,0
+260,Positive Directional Movement (+DM),quant,PLUS_DM,QuanTAlib IsHot,open,498,498,14,14,212,206,1,1
+267,TTM Trend,quant,TTM_TREND,QuanTAlib IsHot,open,511,511,1,1,511,511,1,1
+268,Vertical Horizontal Filter,quant,VHF,QuanTAlib IsHot,open,498,498,14,14,154,155,0,0
+269,Vortex Indicator,quant,VORTEX,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+271,Williams Alligator,quant,ALLIGATOR,QuanTAlib IsHot,open,475,475,37,37,475,475,25,25
+273,ATR Trailing Stop,quant,ATRSTOP,QuanTAlib IsHot,open,472,472,14,14,472,472,27,27
+274,Chande Kroll Stop,quant,CKSTOP,QuanTAlib IsHot,open,490,490,18,18,490,490,4,4
+275,Chandelier Exit,quant,CHANDELIER,QuanTAlib IsHot,contract verified,498,498,14,14,0,0,0,0
+278,Extended Parabolic SAR,quant,SAREXT,QuanTAlib IsHot,open,511,511,1,1,3,4,0,0
+279,Gann High–Low Activator,quant,GHLA,QuanTAlib IsHot,open,498,498,13,13,498,498,1,1
+282,Parabolic Stop and Reverse (SAR),quant,SAR,QuanTAlib IsHot,open,511,511,0,0,3,4,1,1
+289,Volatility Stop,quant,VSTOP,QuanTAlib IsHot,open,472,472,13,13,472,472,27,27
+306,TD Sequential,quant,TD_SEQ,QuanTAlib IsHot,open,508,508,4,4,495,490,0,0
+310,Average Daily Range (ADR),quant,ADR,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+311,Average True Range (ATR),quant,ATR,QuanTAlib IsHot,open,472,472,40,40,178,172,26,26
+312,Chaikin Volatility,quant,CVI,QuanTAlib IsHot,open,489,489,19,19,489,489,4,4
+313,Coefficient of Variation,quant,CV,QuanTAlib IsHot,open,499,499,13,13,499,499,0,0
+315,Elder’s Thermometer,quant,ETHERM,QuanTAlib IsHot,open,492,492,20,20,253,231,19,19
+316,Exponentially Weighted Volatility,quant,EWMA,QuanTAlib IsHot,open,499,499,13,13,499,499,12,12
+318,Garman–Klass Volatility,quant,GKV,QuanTAlib IsHot + annualized over 252 periods,open,499,499,13,13,499,499,0,0
+319,Historical Close-to-Close Volatility,quant,CCV,QuanTAlib IsHot + population volatility ddof=0,open,498,498,13,13,0,0,1,1
+319,Historical Close-to-Close Volatility,quant,HV,QuanTAlib IsHot + population volatility ddof=0,contract verified,498,498,14,14,0,0,0,0
+321,Mass Index,quant,MASSI,QuanTAlib IsHot,open,472,472,33,33,73,73,7,7
+323,Normalized ATR,quant,NATR,QuanTAlib IsHot,open,472,472,40,40,178,170,26,26
+325,Parkinson High–Low Volatility,quant,HLV,QuanTAlib IsHot + annualized over 252 periods,open,499,499,13,13,499,499,0,0
+327,Realized Volatility,quant,RV,QuanTAlib IsHot,open,492,492,20,20,492,492,6,6
+328,Refined Relative Volatility Index,quant,RVI,QuanTAlib IsHot,open,490,490,9,9,237,219,13,13
+331,Rogers–Satchell Volatility,quant,RSV,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+332,True Range,quant,TR,QuanTAlib IsHot + hemolysis_source channel 0 · first bar high minus low,contract verified,512,512,0,0,0,0,0,0
+333,"Ulcer Index, Rolling High",quant,UI,QuanTAlib IsHot,open,486,486,13,13,0,0,13,13
+336,Volatility of Volatility,quant,VOV,QuanTAlib IsHot,open,484,484,28,28,484,484,1,1
+337,Volatility Ratio,quant,VR,QuanTAlib IsHot,open,497,497,13,13,497,497,2,2
+339,Yang–Zhang Volatility,quant,YZV,QuanTAlib IsHot,open,498,498,13,13,498,498,1,1
+342,Acceleration Bands,quant,ACCBANDS,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+345,Bollinger %B,quant,BBB,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+346,Bollinger Bands,quant,BBANDS,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+348,Bollinger BandWidth,quant,BBW,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+353,Donchian Channel (Price Channel),quant,DC,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+353,Donchian Channel (Price Channel),quant,MMCHANNEL,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+353,Donchian Channel (Price Channel),quant,PC,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+357,Fractal Chaos Bands,quant,FCB,QuanTAlib IsHot,open,495,497,15,15,495,497,2,2
+358,Holt–Winters Channel,quant,HWC,QuanTAlib IsHot,open,512,512,0,0,511,511,0,0
+361,Keltner Channel,quant,KC,QuanTAlib IsHot,open,485,485,27,27,485,485,14,14
+364,Moving Average Envelope,quant,MAENV,QuanTAlib IsHot,open,499,499,13,13,499,499,0,0
+368,Squeeze Pro,quant,SQUEEZE_PRO,QuanTAlib IsHot,open,495,495,11,11,0,0,6,6
+373,TTM Squeeze Momentum,quant,TTM_SQUEEZE,QuanTAlib IsHot,open,474,474,19,19,474,474,19,19
+373,TTM Squeeze Momentum,quant,SQUEEZE,QuanTAlib IsHot,open,486,486,13,13,0,0,13,13
+374,VWAP Standard Deviation Bands,quant,VWAPBANDS,QuanTAlib IsHot,open,511,511,1,1,511,511,1,1
+374,VWAP Standard Deviation Bands,quant,VWAPSD,QuanTAlib IsHot,open,511,511,1,1,511,511,1,1
+436,Williams Fractals,quant,FRACTALS,QuanTAlib IsHot,open,72,62,4,4,72,62,436,446
+522,Heikin-Ashi,quant,HA,QuanTAlib IsHot + Ha.Update(TValue) close replicated to OHLC,contract verified,512,512,0,0,0,0,0,0
+674,Kurtosis,quant,KURTOSIS,QuanTAlib IsHot,open,499,499,13,13,371,376,0,0
+675,Mean Absolute Deviation,quant,MEANDEV,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+684,Skewness,quant,SKEW,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+685,Standard Deviation,quant,STDDEV,QuanTAlib IsHot + QuanTAlib sample default ddof=1,contract verified,499,499,13,13,0,0,0,0
+691,Variance,quant,VARIANCE,QuanTAlib IsHot + QuanTAlib sample default ddof=1,contract verified,499,499,13,13,0,0,0,0
+693,Z-Score,quant,ZSCORE,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+732,Rolling Maximum,quant,HIGHEST,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+733,Rolling Maximum Index,quant,MAXINDEX,QuanTAlib IsHot + QuanTAlib bars ago,contract verified,499,499,13,13,0,0,0,0
+734,Rolling Minimum,quant,LOWEST,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+735,Rolling Minimum Index,quant,MININDEX,QuanTAlib IsHot + QuanTAlib bars ago,contract verified,499,499,13,13,0,0,0,0
+737,Rolling Sum,quant,SUM,QuanTAlib IsHot,contract verified,499,499,13,13,0,0,0,0
+154,Connors RSI,pandas,crsi:CRSI_14_2_100,,open,,,,,,,,
+155,Coppock Curve,pandas,coppock:COPC_11_14_14,,open,,,,,,,,
+157,"Disparity Index (BIAS, Kairi Relative Index)",pandas,bias:BIAS_SMA_14,percentage points to fractional bias,contract verified,499,499,0,0,0,0,0,0
+164,Know Sure Thing (KST),pandas,kst:KST_10_15_20_30_10_10_10_15,,open,,,,,,,,
+165,Laguerre RSI,pandas,lrsi:LRSI_14,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQE_14_5_4.236_RSIMA,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEl_14_5_4.236,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEs_14_5_4.236,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEb_l_14_5_4.236,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEb_s_14_5_4.236,,open,,,,,,,,
+170,Quantitative Qualitative Estimation (QQE),pandas,qqe:QQEd_14_5_4.236,,open,,,,,,,,
+174,Relative Strength Xtra (RSX),pandas,rsx:RSX_14,,open,,,,,,,,
+180,True Strength Index (TSI),pandas,tsi:TSIs_13_25_13,,open,,,,,,,,
+183,Absolute Price Oscillator,pandas,apo:APO_12_26,,open,,,,,,,,
+190,Detrended Price Oscillator,pandas,dpo:DPO_14,,open,,,,,,,,
+192,Dorsey Inertia,pandas,inertia:INERTIA_14_14,,open,,,,,,,,
+195,Extended MACD,pandas,macdext:MACDEXT_12_26_9,,open,,,,,,,,
+195,Extended MACD,pandas,macdext:MACDEXTs_12_26_9,,open,,,,,,,,
+195,Extended MACD,pandas,macdext:MACDEXTh_12_26_9,,open,,,,,,,,
+196,Fisher Transform,pandas,fisher:FISHERTs_14_1,,open,,,,,,,,
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIX_9_9,,open,,,,,,,,
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIXh_9_9,,open,,,,,,,,
+198,Fixed 12/26 MACD,pandas,macdfix:MACDFIXs_9_9,,open,,,,,,,,
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACD_12_26_9,,open,,,,,,,,
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACDh_12_26_9,,open,,,,,,,,
+204,Moving Average Convergence Divergence (MACD),pandas,macd:MACDs_12_26_9,,open,,,,,,,,
+206,Percentage Price Oscillator,pandas,ppo:PPO_12_26_9,,open,,,,,,,,
+206,Percentage Price Oscillator,pandas,ppo:PPOh_12_26_9,,open,,,,,,,,
+206,Percentage Price Oscillator,pandas,ppo:PPOs_12_26_9,,open,,,,,,,,
+208,Pretty Good Oscillator,pandas,pgo:PGO_14,,open,,,,,,,,
+209,Psychological Line,pandas,psl:PSL_14,,open,,,,,,,,
+212,Schaff Trend Cycle,pandas,stc:STC_10_12_26_0.5,,open,,,,,,,,
+212,Schaff Trend Cycle,pandas,stc:STCmacd_10_12_26_0.5,,open,,,,,,,,
+212,Schaff Trend Cycle,pandas,stc:STCstoch_10_12_26_0.5,,open,,,,,,,,
+214,TRIX,pandas,trix:TRIXs_14_9,,open,,,,,,,,
+220,WaveTrend Oscillator,pandas,wavetrend:WT_10_21_4,,open,,,,,,,,
+224,Fast Stochastic Oscillator,pandas,stochf:STOCHFk_5_3,,open,,,,,,,,
+227,KDJ Oscillator,pandas,kdj:K_14_3,,open,,,,,,,,
+227,KDJ Oscillator,pandas,kdj:D_14_3,,open,,,,,,,,
+227,KDJ Oscillator,pandas,kdj:J_14_3,,open,,,,,,,,
+229,Premier Stochastic Oscillator,pandas,pso:PSO_14_5,,open,,,,,,,,
+231,Slow Stochastic Oscillator,pandas,stoch:STOCHk_14_3_3,,open,,,,,,,,
+231,Slow Stochastic Oscillator,pandas,stoch:STOCHd_14_3_3,,open,,,,,,,,
+234,Stochastic Momentum Index (SMI),pandas,stoch_mi:STOCHMI_14_2_25_9,,open,,,,,,,,
+235,Stochastic RSI,pandas,stochrsi:STOCHRSIk_14_14_3_3,,open,,,,,,,,
+235,Stochastic RSI,pandas,stochrsi:STOCHRSId_14_14_3_3,,open,,,,,,,,
+238,Accumulative Swing Index,pandas,asi:ASI,,open,,,,,,,,
+241,Aroon Up and Down,pandas,aroon:AROONOSC_14,Aroon Up minus Down,contract verified,498,498,0,0,0,0,0,0
+242,Average Directional Index (ADX),pandas,adx:DMP_14,hemolysis_source channel 0 · positive DI,contract verified,498,498,0,0,0,0,0,0
+242,Average Directional Index (ADX),pandas,adx:DMN_14,hemolysis_source channel 1 · negative DI,contract verified,498,498,0,0,0,0,0,0
+243,Average Directional Index Rating,pandas,adxr:DMP_14,hemolysis_source channel 0 · positive DI,contract verified,498,498,0,0,0,0,0,0
+243,Average Directional Index Rating,pandas,adxr:DMN_14,hemolysis_source channel 1 · negative DI,contract verified,498,498,0,0,0,0,0,0
+253,Ichimoku Cloud,pandas,ichimoku:ISA_9,hemolysis_source channel 2 · span A projected forward 26 bars,contract verified,461,461,0,0,0,0,0,0
+253,Ichimoku Cloud,pandas,ichimoku:ISB_26,hemolysis_source channel 3 · span B projected forward 26 bars,contract verified,435,435,0,0,0,0,0,0
+253,Ichimoku Cloud,pandas,ichimoku:ITS_9,hemolysis_source channel 0 · 9-bar midpoint,contract verified,504,504,0,0,0,0,0,0
+253,Ichimoku Cloud,pandas,ichimoku:IKS_26,hemolysis_source channel 1 · 26-bar midpoint,contract verified,487,487,0,0,0,0,0,0
+253,Ichimoku Cloud,pandas,ichimoku:ICS_26,"hemolysis_source channel 4 · historical display only, noncausal close shifted back 26 bars",contract verified,486,486,0,0,0,0,0,0
+279,Gann High–Low Activator,pandas,hilo:HILO_13_21,,open,,,,,,,,
+279,Gann High–Low Activator,pandas,hilo:HILOl_13_21,,open,,,,,,,,
+279,Gann High–Low Activator,pandas,hilo:HILOs_13_21,,open,,,,,,,,
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARl_0.02_0.2,,open,,,,,,,,
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARs_0.02_0.2,,open,,,,,,,,
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARaf_0.02_0.2,,open,,,,,,,,
+282,Parabolic Stop and Reverse (SAR),pandas,psar:PSARr_0.02_0.2,,open,,,,,,,,
+287,SuperTrend,pandas,supertrend:SUPERTl_14_3.0,hemolysis_source channel 0 · long stop,contract verified,352,344,0,0,0,0,0,0
+287,SuperTrend,pandas,supertrend:SUPERTs_14_3.0,hemolysis_source channel 1 · short stop,contract verified,146,154,0,0,0,0,0,0
+307,TD Setup and Consecutive Close Count,pandas,td_seq:TD_SEQ_UPa,,open,,,,,,,,
+307,TD Setup and Consecutive Close Count,pandas,td_seq:TD_SEQ_DNa,,open,,,,,,,,
+312,Chaikin Volatility,pandas,cvi:CVI_14,,open,,,,,,,,
+319,Historical Close-to-Close Volatility,pandas,hvol:HVOL_14,annual volatility in percent,contract verified,498,498,0,0,0,0,0,0
+319,Historical Close-to-Close Volatility,pandas,avolume:AVOLUME_14,population volatility ddof=0,contract verified,498,498,0,0,0,0,0,0
+329,Relative Volatility Index,pandas,rvi:RVI_14,,open,,,,,,,,
+346,Bollinger Bands,pandas,bbands:BBB_14_2.0,hemolysis_source channel 0 · percentage bandwidth,contract verified,499,499,0,0,0,0,0,0
+346,Bollinger Bands,pandas,bbands:BBP_14_2.0,hemolysis_source channel 1 · fractional band position,contract verified,499,499,0,0,0,0,0,0
+361,Keltner Channel,pandas,kc:KCLe_14_2,hemolysis_source channel 0 · lower band with EMA true range,contract verified,498,498,0,0,0,0,0,0
+361,Keltner Channel,pandas,kc:KCUe_14_2,hemolysis_source channel 1 · upper band with EMA true range,contract verified,498,498,0,0,0,0,0,0
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_20_2.0_20_1.5,,open,,,,,,,,
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_ON,,open,,,,,,,,
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_OFF,,open,,,,,,,,
+373,TTM Squeeze Momentum,pandas,squeeze:SQZ_NO,,open,,,,,,,,
+416,Central Pivot Range,pandas,cpr:CPR_TC,hemolysis_source channel 0 · classic CPR TC,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_BC,hemolysis_source channel 1 · classic CPR BC,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_R1,hemolysis_source channel 2 · classic CPR R1,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_R2,hemolysis_source channel 3 · classic CPR R2,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_S1,hemolysis_source channel 4 · classic CPR S1,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_S2,hemolysis_source channel 5 · classic CPR S2,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH,hemolysis_source channel 6 · classic CPR WIDTH,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH_PCT,hemolysis_source channel 7 · classic CPR WIDTH_PCT,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_WIDTH_CLASS,hemolysis_source channel 8 · classic CPR WIDTH_CLASS,contract verified,511,511,0,0,0,0,0,0
+416,Central Pivot Range,pandas,cpr:CPR_POSITION,hemolysis_source channel 9 · classic CPR POSITION,contract verified,511,511,0,0,0,0,0,0
+469,Volume Profile,pandas,vp:low_3,,open,,,,,,,,
+469,Volume Profile,pandas,vp:mean_3,,open,,,,,,,,
+469,Volume Profile,pandas,vp:high_3,,open,,,,,,,,
+469,Volume Profile,pandas,vp:pos_4,,open,,,,,,,,
+469,Volume Profile,pandas,vp:neg_4,,open,,,,,,,,
+469,Volume Profile,pandas,vp:total_4,,open,,,,,,,,
+559,Doji,pandas,cdl_doji:CDL_DOJI_14_0.1,hemolysis_source channel 0 · previous period mean candle range,contract verified,512,512,0,0,0,0,0,0
+662,Return Beta,pandas,beta:BETA_14,benchmark as independent variable,contract verified,498,498,0,0,0,0,0,0
+693,Z-Score,pandas,zscore:ZS_14,pandas z-score ddof=1,contract verified,499,499,0,0,0,0,0,0
+715,Rolling Extreme Indices,pandas,minmaxindex:MINIDX_14,pandas window-relative index from oldest,contract verified,499,499,0,0,0,0,0,0
+715,Rolling Extreme Indices,pandas,minmaxindex:MAXIDX_14,pandas window-relative index from oldest,contract verified,499,499,0,0,0,0,0,0
+733,Rolling Maximum Index,pandas,maxindex:MAXINDEX_14,pandas window-relative index from oldest,contract verified,499,499,0,0,0,0,0,0
+735,Rolling Minimum Index,pandas,minindex:MININDEX_14,pandas window-relative index from oldest,contract verified,499,499,0,0,0,0,0,0
