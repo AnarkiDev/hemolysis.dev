@@ -1,3 +1,35 @@
+// Follow both diagonal edges of the red benchmark section through the sticky header.
+;(()=>{
+ const header=document.querySelector('body > header')
+ const logo=header.querySelector('.brand svg')
+ const benchmarks=document.getElementById('benchmarks')
+ const slope=0.0714 // --shape-slope: 7.14vw
+ const projection=1/Math.hypot(1,slope)
+ function syncHeader(){
+  const section=benchmarks.getBoundingClientRect()
+  const bar=header.getBoundingClientRect()
+  const overlaps=section.top<bar.bottom+28 && section.bottom>bar.top
+  if(!overlaps){
+   header.classList.remove('over-benchmarks','on-red')
+   return
+  }
+  const mark=logo.getBoundingClientRect()
+  // Project the left edge of the clipped section onto the gradient axis.
+  const start=section.top-bar.top+innerWidth*slope
+  const end=section.bottom-bar.top
+  const center=mark.top+mark.height/2-bar.top+(mark.left+mark.width/2-bar.left)*slope
+  header.style.setProperty('--red-start',start*projection+'px')
+  header.style.setProperty('--red-end',end*projection+'px')
+  header.classList.add('over-benchmarks')
+  header.classList.toggle('on-red',start<=center && center<end)
+ }
+ const resize=new ResizeObserver(syncHeader)
+ for(const element of [header,benchmarks,document.querySelector('main')])resize.observe(element)
+ addEventListener('scroll',syncHeader,{passive:true})
+ addEventListener('resize',syncHeader)
+ syncHeader()
+})()
+
 // Anarki product.js particle burst. The dashboard provides the measured times in µs.
 ;(()=>{
 function burst(origin, kind = "number") {
