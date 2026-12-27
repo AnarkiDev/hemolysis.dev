@@ -1,0 +1,13 @@
+name = "hemolysis"
+compatibility_date = "2026-03-01"
+workers_dev = true
+preview_urls = false
+routes = [
+  { pattern = "hemolysis.dev", custom_domain = true },
+  { pattern = "www.hemolysis.dev", custom_domain = true }
+]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"
+not_found_handling = "none"
