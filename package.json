@@ -2,7 +2,8 @@
   "name": "hemolysis-production",
   "private": true,
   "scripts": {
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
     "wrangler": "4.177.0"

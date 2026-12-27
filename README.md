@@ -1,0 +1,19 @@
+# Hemolysis production website
+
+The Cloudflare Worker `hemolysis` serves the contents of `public/` on [hemolysis.dev](https://hemolysis.dev/) and [www.hemolysis.dev](https://www.hemolysis.dev/). Only the contents of that directory are public. Keep credentials, raw research, build tools and local paths out of it.
+
+## Release checks
+
+Use Node.js 22.14 or newer. From the repository root, install the pinned toolchain with `npm ci`. Validate the static assets and deployment configuration locally with `npm run deploy -- --dry-run`. Run `git diff --stat` and review any new files before pushing.
+
+After production deployment, run `npm run verify` from the exact checkout that was deployed. The check compares every public file over HTTPS and also checks the www homepage. It exits with a failure if any request fails or its contents differ.
+
+## Recovery
+
+Revert a faulty release with `git revert <commit>` on main and push the revert. After the new deployment succeeds, run `npm run verify`. If builds are unavailable, restore the last known good version in Cloudflare's deployment history and reconcile main before the next release.
+
+## Automatic deployment
+
+Every push to main runs [Deploy Hemolysis](https://github.com/AnarkiDev/hemolysis.dev/actions/workflows/production.yml) in GitHub Actions. Runs queue in one production group. Each run publishes the checked-in assets with the pinned Wrangler version, includes the Git commit in Cloudflare's deployment history and checks the public files over HTTPS.
+
+The deploy step uses the repository variable `CLOUDFLARE_ACCOUNT_ID` and encrypted secret `CLOUDFLARE_API_TOKEN`. To rotate the token, use **Cloudflare → hemolysis → Settings → Builds → API token for external CI/CD**. Keep the scope limited to this Worker and hemolysis.dev routes. Replace the GitHub Actions secret and verify a release before revoking the old token.
