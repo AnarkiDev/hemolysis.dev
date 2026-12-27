@@ -1,6 +1,15 @@
 /* Anarki 0.5.0 draft · Technical indicator explorer */
 :root{--rule:var(--shape-line) solid var(--color-line)}
-.hg header .brand{display:flex;align-items:center}
+/* Keep section links and keyboard focus below the pinned logo. */
+:root{--brand-clearance:clamp(var(--space-16),5vw,120px);scroll-padding-top:var(--brand-clearance)}
+.hg>header{
+ position:sticky;top:0;z-index:4;
+ background:transparent;pointer-events:none
+}
+.hg>header .brand{display:flex;align-items:center;pointer-events:auto}
+.hg>header .brand svg{filter:drop-shadow(0 1px 2px var(--color-ink))}
+.hg .hero{padding-bottom:var(--brand-clearance)}
+#charts{scroll-margin-top:0}
 .hg .intro p{font:var(--type-section);font-size:clamp(21px,2.1vw,42px);letter-spacing:-.03em}
 .hg .intro a.primary:hover{background:var(--color-text);color:var(--color-ink)}
 #frame{position:relative}
