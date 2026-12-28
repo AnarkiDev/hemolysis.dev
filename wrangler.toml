@@ -1,4 +1,5 @@
 name = "hemolysis"
+main = "worker.mjs"
 compatibility_date = "2026-03-01"
 workers_dev = true
 preview_urls = false
@@ -9,5 +10,7 @@ routes = [
 
 [assets]
 directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/", "/latest.tgz"]
 html_handling = "auto-trailing-slash"
 not_found_handling = "none"

@@ -2,6 +2,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
+import assert from 'node:assert/strict'
 
 const root = fileURLToPath(new URL('../public/', import.meta.url))
 const entries = await readdir(root, {recursive:true, withFileTypes:true})
@@ -40,3 +41,33 @@ async function checkFiles() {
 await Promise.all(Array.from({length:5}, checkFiles))
 console.log(total - failures, 'of', total, 'production responses match this release')
 if (failures) process.exitCode = 1
+
+// Check each detection path independently, without following a broken redirect.
+const origin = 'https://hemolysis.dev'
+for (const method of ['GET', 'HEAD']) {
+  for (const headers of [{'user-agent':'npm/11'}, {'pacote-req-type':'tarball'}]) {
+    const response = await fetch(origin + '/?check=install', {
+      method, headers, redirect:'manual', signal:AbortSignal.timeout(15000)
+    })
+    assert.equal(response.status, 302)
+    assert.equal(response.headers.get('location'), origin + '/latest.tgz')
+    assert.equal(response.headers.get('cache-control'), 'no-store')
+  }
+}
+for (const agent of ['Mozilla/5.0', 'Twitterbot/1.0']) {
+  const response = await fetch(origin, {
+    headers:{'user-agent':agent}, redirect:'error', signal:AbortSignal.timeout(15000)
+  })
+  assert.equal(response.status, 200)
+  assert.match(response.headers.get('content-type'), /^text\/html/)
+  assert.match(await response.text(), /property="og:image"/)
+}
+const latest = await fetch(origin + '/latest.tgz', {
+  headers:{'user-agent':'npm/11'}, redirect:'error', signal:AbortSignal.timeout(25000)
+})
+assert.equal(latest.status, 200)
+assert.equal(latest.headers.get('cache-control'), 'no-store')
+const {version} = JSON.parse(await readFile(join(root,'../sdk/package.json')))
+const pinned = await readFile(join(root, 'releases', 'hemolysis-' + version + '.tgz'))
+assert.ok(Buffer.from(await latest.arrayBuffer()).equals(pinned), 'Latest SDK differs from pinned archive')
+console.log('Browser, link preview, npm redirects and SDK ' + version + ' passed')

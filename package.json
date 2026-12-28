@@ -2,6 +2,7 @@
   "name": "hemolysis-production",
   "private": true,
   "scripts": {
+    "predeploy": "node --test scripts/worker.test.mjs",
     "deploy": "wrangler deploy",
     "verify": "node scripts/verify.mjs"
   },
