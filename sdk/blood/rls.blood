@@ -1,0 +1,65 @@
+namespace studies;
+
+// Study 141. Maintain the triangular factor of [lagged closes | target].
+// The initial 0.1 I gives the same ridge penalty as inverse covariance 100 I.
+// Orthogonal updates avoid subtracting nearly equal covariance entries.
+pub fn rls(c: [f64], mut y: [f64]) {
+    for i in 0..std.num.min(c.len(),16) { y[i] = c[i] }
+    if c.len() <= 16 { return }
+
+    let discount = sqrt(0.99)
+    let factor: [f64;272] = [0.0;272]
+    let row: [f64;17] = [0.0;17]
+    let weights: [f64;16] = [0.0;16]
+    for k in 0..16 { factor[17*k+k] = 0.1 }
+
+    for i in 16..c.len() {
+        // Solve R w = z before including the current target.
+        let prediction: f64 = 0.0
+        for offset in 0..16 {
+            let k = 15-offset
+            let base = 17*k
+            let residual = factor[base+16]
+            for j in k+1..16 { residual -= factor[base+j]*weights[j] }
+            weights[k] = residual/factor[base+k]
+            row[k] = c[i-1-k]
+            prediction += row[k]*weights[k]
+        }
+        y[i] = prediction
+        row[16] = c[i]
+
+        // Discount each old row once, then eliminate the incoming lag
+        // with a Givens rotation. Column 16 transforms the target too.
+        for k in 0..16 {
+            let base = 17*k
+            let a = discount*factor[base+k]
+            let b = row[k]
+            let scale = hi(a,abs(b))
+            let ratio = lo(a,abs(b))/scale
+            let radius = scale*sqrt(1.0+ratio*ratio)
+            let cosine = a/radius
+            let sine = b/radius
+            factor[base+k] = radius
+            for j in k+1..17 {
+                let old = discount*factor[base+j]
+                let incoming = row[j]
+                factor[base+j] = cosine*old+sine*incoming
+                row[j] = cosine*incoming-sine*old
+            }
+        }
+    }
+}
+
+test "RLS predicts before training and preserves precision after 16 updates" {
+    let x = Vec.filled<f64>(40*34,0.0)
+    let y: [f64;34] = [0.0;34]
+    for i in 0..34 {
+        x[3*34+i] = (10000000+(i*7919+i*i*33521)%310001).to_f64()/100.0
+    }
+    assert output(141,0,14,x,mut y)==1
+    for i in 0..16 { assert y[i]==x[3*34+i] }
+    assert y[16]==0.0
+    // Independent 60-digit discounted least squares on the synthetic series.
+    assert abs(y[32]-104051.38562683476)<1.0e-6
+    assert abs(y[33]-101767.25243122937)<1.0e-6
+}

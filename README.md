@@ -6,7 +6,7 @@ Use 799 Blood studies in JavaScript and TypeScript charts. The [interactive demo
 npm install https://hemolysis.dev
 ```
 
-Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.2.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.2.1.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 See the [installation guide](https://hemolysis.dev/docs) for examples. The **Agent instructions** button on the homepage copies the command and a prompt for connecting the indicators to your charts.
 
@@ -18,7 +18,9 @@ At the apex root, `worker.mjs` redirects npm GET and HEAD requests to `/latest.t
 
 The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `sh .refs/hemolysis.dev/sdk/build.sh` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
 
-Run `node --test scripts/sdk.test.mjs` to compare the packaged SDK to 0.1.0 and test all preset names. With a local Studio checkout that contains the retired test implementation, run `node sdk/audit-studio.mjs <frontend> <market.json> <installed-sdk-directory>` to check every preset on original and revised bars, visible windows and long periods. Keep captured data outside the repository.
+Study 141 uses the same square-root recursion in the chart and SDK builds. When upgrading an original 0.2.0 research workspace, apply `sdk/blood/rls-dispatch.patch` once from the workspace root with `git apply` and copy `sdk/blood/rls.blood` alongside the research sources before building the charts. The patch routes both filter entry points to the same implementation. The SDK build copies the Blood file automatically.
+
+Run `node --test scripts/sdk.test.mjs` to compare the packaged SDK with 0.1.0 and 0.2.0, check independent RLS predictions and test all preset names. With a local Studio checkout that contains the retired test implementation, run `node sdk/audit-studio.mjs <frontend> <market.json> <installed-sdk-directory>` to check every preset on original and revised bars, visible windows and long periods. Keep captured data outside the repository.
 
 ## Interface
 

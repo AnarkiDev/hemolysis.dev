@@ -23,12 +23,9 @@ const sample = Array.from({length:2100}, (_, time) => {
 const points = (...prices) => prices.map((close,time) => ({time,close}))
 const values = (rows,options) => Array.from(h.calculate(rows,options))
 
-test('the installed SDK matches its tracked implementation and preserves 0.1.0', async () => {
+test('the installed SDK matches its tracked implementation and preserves prior releases outside the RLS correction', async () => {
   for (const name of ['index.js','options.js','index.d.ts','README.md','package.json'])
     assert.deepEqual(readFileSync(join(dir,'package',name)),readFileSync('sdk/'+name))
-  const previous = await load(unpack('public/releases/hemolysis-0.1.0.tgz'))
-  const old = await previous.createHemolysis()
-  assert.deepEqual(catalog.slice(0,795),previous.catalog)
   assert.equal(catalog.length,799)
   assert.equal(catalog.flatMap(s=>s.outputs).length,1709)
   const rows = sample.slice(0,512).map(({time,...rest})=>({
@@ -39,15 +36,62 @@ test('the installed SDK matches its tracked implementation and preserves 0.1.0',
     futures:rest.close+0.005, reserves:900, longLiq:11, shortLiq:10, longs:12, shorts:10,
     sell:45, bucket:400, bidDepth2:44, askDepth2:47
   }))
-  let checked=0
-  for (const {id,outputs} of previous.catalog) {
-    for (const output of outputs.keys()) {
-      const options = {id,output}
-      assert.deepEqual(h.calculate(rows,options),old.calculate(rows,options),id+'/'+output)
-      checked++
+  for (const [version, studies, count] of [['0.1.0',795,1701], ['0.2.0',799,1709]]) {
+    const previous = await load(unpack('public/releases/hemolysis-'+version+'.tgz'))
+    const old = await previous.createHemolysis()
+    assert.deepEqual(catalog.slice(0,studies),previous.catalog)
+    let checked = 0
+    for (const {id,outputs} of previous.catalog) {
+      for (const output of outputs.keys()) {
+        const options = {id,output}
+        const actual = h.calculate(rows,options)
+        const expected = old.calculate(rows,options)
+        if (id === 141 && output === 0) {
+          // The old recursion is accurate on this low-price fixture.
+          assert.equal(actual.length, expected.length)
+          assert.ok(actual.every((v,i) => Math.abs(v-expected[i]) < 1e-10))
+        } else {
+          assert.deepEqual(actual,expected,version+' '+id+'/'+output)
+        }
+        checked++
+      }
     }
+    assert.equal(checked,count)
   }
-  assert.equal(checked,1701)
+})
+
+test('RLS retains its discounted 16-lag fit across price scales and chart updates', async () => {
+  // Synthetic series. Checkpoints from 60-digit decimal RLS, independently
+  // checked by SVD of the weighted lag matrix augmented with the decaying prior.
+  const indices = [17,32,33,34,100,256,495,511]
+  const cases = [
+    [100, [100285.04943048499,104051.38562683476,101767.25243122937,102133.87843278385,
+      101698.19180660986,102216.5048532983,101646.06660288243,102105.45109085577]],
+    [100000000, [0.09459160770913091,0.10141624151853383,0.10152169693258893,0.10152436747130883,
+      0.10172420765377851,0.10217860558657293,0.10181886780304418,0.10179521761631935]]
+  ]
+  const options = {id:141, output:0, period:14}
+  for (const [scale,expected] of cases) {
+    const rows = Array.from({length:512}, (_,i) => {
+      const close = (10000000+(i*7919+i*i*33521)%310001)/scale
+      return {time:i, open:close, high:close, low:close, close, volume:1}
+    })
+    const fresh = await createHemolysis()
+    const result = fresh.calculate(rows,options)
+    assert.equal(result.length, rows.length)
+    assert.ok(result.every(Number.isFinite))
+    assert.deepEqual([...result.slice(0,16)],rows.slice(0,16).map(r=>r.close))
+    assert.equal(result[16],0)
+    indices.forEach((i,k) => assert.ok(Math.abs(result[i]-expected[k]) <= 1e-8*(1+Math.abs(expected[k])),
+      'RLS scale '+scale+' at bar '+i+' got '+result[i]+' expected '+expected[k]))
+    for (const period of [2,14,16,50,512])
+      assert.deepEqual(h.calculate(rows,{...options, period}),result)
+    for (const n of [1,15,16,17,34,511])
+      assert.deepEqual(h.calculate(rows.slice(0,n),options),result.slice(0,n))
+    const revised = rows.slice(0,34)
+    revised[33] = {...revised[33],close:0,low:0}
+    assert.deepEqual(h.series(revised,options),revised.map(({time},i)=>({time,value:result[i]})))
+  }
 })
 
 test('all saved recipe names resolve with stable output order', () => {
