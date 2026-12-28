@@ -2,7 +2,8 @@
   "name": "hemolysis-production",
   "private": true,
   "scripts": {
-    "predeploy": "npm run check:design && node --test scripts/worker.test.mjs scripts/sdk.test.mjs scripts/signals.test.mjs",
+    "index:releases": "node scripts/index-releases.mjs --write",
+    "predeploy": "node scripts/index-releases.mjs && npm run check:design && node --test scripts/worker.test.mjs scripts/sdk.test.mjs scripts/signals.test.mjs scripts/deployment.test.mjs",
     "deploy": "wrangler deploy",
     "verify": "npm run check:design && node scripts/verify.mjs",
     "check:design": "npm exec --offline -- anarki-design check public/index.html public/docs.html public/chart.html public/hemograph.html public/visual/index.html public/anarki && npm exec --offline -- anarki-design identity public/index.html public/docs.html public/chart.html public/hemograph.html public/visual/index.html && node scripts/design.mjs",

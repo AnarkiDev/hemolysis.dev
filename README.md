@@ -14,9 +14,11 @@ This repository contains the production website, SDK source and packaged WebAsse
 
 ## Indicator package
 
-At the apex root, `worker.mjs` redirects npm GET and HEAD requests to `/latest.tgz` with HTTP 302. Browsers and link previews receive the homepage. The headers only select a public response. The production generator copies the release selected by `sdk/package.json` from `public/releases/` to `public/latest.tgz`. Predeploy checks verify the archive and routing, and the live checks exercise both npm headers and compare the SDK bytes.
+The Cloudflare Worker serves npm GET and HEAD requests at the apex and direct reads of `/latest.tgz` from the versioned archive in the same deployment. Browsers and link previews receive the homepage. The headers only select a public response.
 
-The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `sh .refs/hemolysis.dev/sdk/build.sh` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
+The package response uses `private, no-cache, must-revalidate`. npm can save the archive, record its SHA-512 integrity and reuse the exact bytes for extraction. A new lookup revalidates the moving URL. If npm sends `pacote-integrity` for a locked install, the Worker selects the matching release from `release-integrity.json`. An unknown digest returns HTTP 412. Upgrade older lockfiles without integrity by running the domain command again and committing the refreshed lockfile. Use the versioned URL for clients that omit integrity headers.
+
+The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `sh .refs/hemolysis.dev/sdk/build.sh` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. In the production repository, run `npm run index:releases` and commit the updated digest index alongside the archive. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
 
 Study 141 uses the same square-root recursion in the chart and SDK builds. When upgrading an original 0.2.0 research workspace, apply `sdk/blood/rls-dispatch.patch` once from the workspace root with `git apply` and copy `sdk/blood/rls.blood` alongside the research sources before building the charts. The patch routes both filter entry points to the same implementation. The SDK build copies the Blood file automatically.
 
@@ -40,9 +42,9 @@ Run `npm run check:design` to check the UI source, five public HTML heads, insta
 
 ## Release checks
 
-Use Node.js 22.14 or newer. From the repository root, install the pinned toolchain with `npm ci`. Validate the static assets and deployment configuration locally with `npm run deploy -- --dry-run`. Run `git diff --stat` and review any new files before pushing.
+Use Node.js 22.14 or newer. From the repository root, install the pinned toolchain with `npm ci`. Validate the static assets and deployment configuration locally with `npm run deploy -- --dry-run`. Predeploy checks the archive index and runs real npm installs against a local Worker harness that switches releases mid-install. Run `git diff --stat` and review any new files before pushing.
 
-After production deployment, run `npm run verify` from the exact checkout that was deployed. The check compares every public file over HTTPS and also checks the www homepage. It exits with a failure if any request fails or its contents differ.
+After production deployment, run `npm run verify` from the exact checkout that was deployed. The check compares every public file over HTTPS and also checks the www homepage. It also runs a fresh npm install against the apex and a cold-cache npm ci. Both checks compare the manifest, lockfile version, integrity and extracted engine with the selected release.
 
 ## Recovery
 

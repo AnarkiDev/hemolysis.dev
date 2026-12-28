@@ -76,7 +76,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 <details class="a-details" id="versions">
 <summary>Upgrades, CI and direct downloads</summary>
 <p>Run the domain command again to upgrade to the latest stable SDK. Review and commit the updated lockfile. Existing installs stay on their current version until you upgrade.</p>
-<p>For reproducible builds, pin a release. When the latest archive changes, <code>npm ci</code> can reject it because the lockfile still has the previous integrity hash.</p>
+<p>With npm 10 and 11, <code>npm ci</code> uses the integrity hash in your lockfile to restore the same release. If your lockfile lacks a hash, run the install command again. You can also pin a version directly.</p>
 <div class="codebox">
 <div class="between"><span class="endpoint">Pin v0.3.1</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
 <pre id="pinned">npm install https://hemolysis.dev/releases/hemolysis-0.3.1.tgz</pre>

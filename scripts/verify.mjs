@@ -3,6 +3,8 @@ import { readFile, readdir } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join, extname } from 'node:path'
 import assert from 'node:assert/strict'
+import releases from '../release-integrity.json' with { type: 'json' }
+import { withConsumer } from './npm-consumer.mjs'
 
 const root = fileURLToPath(new URL('../public/', import.meta.url))
 const entries = await readdir(root, {recursive:true, withFileTypes:true})
@@ -47,18 +49,31 @@ await Promise.all(Array.from({length:5}, checkFiles))
 console.log(total - failures, 'of', total, 'production responses match this release')
 if (failures) process.exitCode = 1
 
-// Check each detection path independently, without following a broken redirect.
+// Verify the actual response bytes for both npm detection paths. Requests
+// for a locked archive must still work when the default release advances.
 const origin = 'https://hemolysis.dev'
-for (const method of ['GET', 'HEAD']) {
-  for (const headers of [{'user-agent':'npm/11'}, {'pacote-req-type':'tarball'}]) {
-    const response = await fetch(origin + '/?check=install', {
-      method, headers, redirect:'manual', signal:AbortSignal.timeout(15000)
-    })
-    assert.equal(response.status, 302)
-    assert.equal(response.headers.get('location'), origin + '/latest.tgz')
-    assert.equal(response.headers.get('cache-control'), 'no-store')
+const {version} = JSON.parse(await readFile(join(root,'../sdk/package.json')))
+async function checkArchive(path, headers, method='GET', selected=version) {
+  const response = await fetch(origin+path, {
+    method, headers, redirect:'error', signal:AbortSignal.timeout(25000)
+  })
+  const archive='/releases/hemolysis-'+selected+'.tgz'
+  assert.equal(response.status,200)
+  assert.equal(response.headers.get('content-location'),archive)
+  assert.equal(response.headers.get('content-type'),'application/octet-stream')
+  assert.equal(response.headers.get('cache-control'),'private, no-cache, must-revalidate')
+  if (method==='GET') {
+    const expected=await readFile(join(root,archive))
+    assert.ok(Buffer.from(await response.arrayBuffer()).equals(expected),path+' differs from '+archive)
   }
 }
+for (const method of ['GET','HEAD']) {
+  for (const headers of [{'user-agent':'npm/11'}, {'pacote-req-type':'tarball'}])
+    await checkArchive('/?check=install',headers,method)
+}
+await checkArchive('/latest.tgz',{})
+const historical=Object.keys(releases).find(v=>v!==version)
+await checkArchive('/',{'pacote-req-type':'tarball','pacote-integrity':releases[historical]},'GET',historical)
 for (const agent of ['Mozilla/5.0', 'Twitterbot/1.0']) {
   const response = await fetch(origin, {
     headers:{'user-agent':agent}, redirect:'error', signal:AbortSignal.timeout(15000)
@@ -67,12 +82,8 @@ for (const agent of ['Mozilla/5.0', 'Twitterbot/1.0']) {
   assert.match(response.headers.get('content-type'), /^text\/html/)
   assert.match(await response.text(), /property="og:image"/)
 }
-const latest = await fetch(origin + '/latest.tgz', {
-  headers:{'user-agent':'npm/11'}, redirect:'error', signal:AbortSignal.timeout(25000)
+await withConsumer(async install=>{
+  await install(origin,version)
+  await install(null,version,'empty-cache')
 })
-assert.equal(latest.status, 200)
-assert.equal(latest.headers.get('cache-control'), 'no-store')
-const {version} = JSON.parse(await readFile(join(root,'../sdk/package.json')))
-const pinned = await readFile(join(root, 'releases', 'hemolysis-' + version + '.tgz'))
-assert.ok(Buffer.from(await latest.arrayBuffer()).equals(pinned), 'Latest SDK differs from pinned archive')
-console.log('Browser, link preview, npm redirects and SDK ' + version + ' passed')
+console.log('Browser, link preview, npm install and cold-cache npm ci for SDK '+version+' passed')
