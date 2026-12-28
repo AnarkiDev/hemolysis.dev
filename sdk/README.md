@@ -4,7 +4,7 @@
 
 Run `npm install https://hemolysis.dev` in the JS or TS app. This ES module includes the Blood WebAssembly engine, types, 881 studies and 1,791 outputs. No runtime network requests or install scripts.
 
-Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.3.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.3.1.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 ```js
 import { createHemolysis, catalog, requiredInputs } from '@anarki/hemolysis'
@@ -20,6 +20,10 @@ Initialize once per app or worker. Call the shared function for each chart with 
 Bars have numeric time (Unix seconds), open, high, low, close and volume. Add numeric fields from `requiredInputs(id, output)` at each timestamp. Inspect `catalog` for names and output order. Optional period, weight and anchor fields default to the selected period, 1 and 0. The standard period is 2–512 (default 14), output is zero-based (default 0).
 
 `engine.calculate(bars, options)` returns a Float64Array. `engine.series(bars, options)` returns {time, value} or {time} for gaps. Keep gaps, including warm-up. Study 689 can revise past values. Check [study exceptions](https://hemolysis.dev/study-review.csv) before relying on library equivalence. Third-party notices are in licenses/.
+
+## Close in Outer Quarter in 0.3.1
+
+Study 817 includes closes at exactly 25% (−1) and 75% (+1) of a non-flat range. For comparisons near a quarter boundary, the engine checks for a common decimal unit that preserves all three prices exactly on conversion back to binary64. It compares whole ticks when available and otherwise uses the original price differences. Flat bars return zero.
 
 ## Signals and comparison functions in 0.3.0
 

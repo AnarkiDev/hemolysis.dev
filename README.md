@@ -6,7 +6,7 @@ Use 881 Blood studies, including 100 signals and comparison functions, in JavaSc
 npm install https://hemolysis.dev
 ```
 
-Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.3.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.3.1.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 See the [installation guide](https://hemolysis.dev/docs) for examples. The **Agent instructions** button on the homepage copies the command and a prompt for connecting the indicators to your charts.
 
@@ -20,7 +20,7 @@ The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball serv
 
 Study 141 uses the same square-root recursion in the chart and SDK builds. When upgrading an original 0.2.0 research workspace, apply `sdk/blood/rls-dispatch.patch` once from the workspace root with `git apply` and copy `sdk/blood/rls.blood` alongside the research sources before building the charts. The patch routes both filter entry points to the same implementation. The SDK build copies the Blood file automatically.
 
-Run `node --test scripts/sdk.test.mjs scripts/signals.test.mjs` to compare the packaged SDK with 0.1.0, 0.2.0 and 0.2.1, check independent RLS predictions and test all preset names. With a local Studio checkout that contains the retired test implementation, run `node sdk/audit-studio.mjs <frontend> <market.json> <installed-sdk-directory>` to check every preset on original and revised bars, visible windows and long periods. Keep captured data outside the repository.
+Run `node --test scripts/sdk.test.mjs scripts/signals.test.mjs` to compare the packaged SDK with 0.1.0, 0.2.0, 0.2.1 and 0.3.0, check independent RLS predictions and test all preset names. With a local Studio checkout that contains the retired test implementation, run `node sdk/audit-studio.mjs <frontend> <market.json> <installed-sdk-directory>` to check every preset on original and revised bars, visible windows and long periods. Keep captured data outside the repository.
 
 ## Interface
 

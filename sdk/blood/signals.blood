@@ -24,6 +24,34 @@ priv fn sig_first(id: u64,p: u64) -> u64 {
     }
 }
 
+// A subtraction of quoted prices can move an inclusive decimal boundary
+// into the middle half. Only recheck ambiguous comparisons. The error
+// bound selects the arithmetic path and never widens either quarter.
+priv fn sig_quarter(low: f64,high: f64,close: f64) -> f64 {
+    if high<=low || close<low || close>high { return 0.0 }
+    let span=high-low
+    let upper=4.0*(high-close)
+    let lower=4.0*(close-low)
+    let magnitude=hi(abs(low),abs(high))
+    let bound=8.0*2.220446049250313e-16*magnitude
+    if lo(abs(upper-span),abs(lower-span))<=bound {
+        // Find a common decimal unit that round-trips all three prices.
+        // 10^22 is the last consecutive exact power of ten in binary64.
+        // Below 2^52, differences of these whole ticks are exact as well.
+        let scale: f64=1.0
+        while scale<=1.0e22 && magnitude*scale<4503599627370496.0 {
+            let l=std.f64.round(low*scale)
+            let h=std.f64.round(high*scale)
+            let c=std.f64.round(close*scale)
+            if l/scale==low && h/scale==high && c/scale==close {
+                return sig_pair(4.0*(h-c)<=h-l,4.0*(c-l)<=h-l)
+            }
+            scale*=10.0
+        }
+    }
+    sig_pair(upper<=span,lower<=span)
+}
+
 priv fn sig_bar(id: u64,i: u64,o: [f64],h: [f64],l: [f64],c: [f64]) -> f64 {
     let a=o[i]
     let b=c[i]
@@ -35,7 +63,7 @@ priv fn sig_bar(id: u64,i: u64,o: [f64],h: [f64],l: [f64],c: [f64]) -> f64 {
     if id==814 { return sig_pair(b==top,b==bottom) }
     if id==815 { return sig_pair(2.0*(lo(a,b)-bottom)>span,2.0*(top-hi(a,b))>span) }
     if id==816 { return side*sig_flag(body*4.0>=span*3.0) }
-    if id==817 { return sig_pair(4.0*(top-b)<=span,4.0*(b-bottom)<=span) }
+    if id==817 { return sig_quarter(bottom,top,b) }
 
     let j=i-1
     let up=h[j]
@@ -286,6 +314,14 @@ pub fn signal_output(code: u32,channel: u32,period: u32,x: [f64],mut y: [f64]) -
         y[i]=if result==0.0 { 0.0 } else { result }
     }
     1
+}
+
+test "outer quarters include decimal boundaries but not adjacent interior closes" {
+    assert sig_quarter(23.95,24.19,24.01)== -1.0
+    assert sig_quarter(23.95,24.19,24.010000000000005)==0.0
+    assert sig_quarter(116.69,117.53,117.32)==1.0
+    assert sig_quarter(116.69,117.53,117.31999999999998)==0.0
+    assert sig_quarter(0.1,0.1,0.1)==0.0
 }
 
 test "signal bounds, signed gaps and a delayed pivot" {

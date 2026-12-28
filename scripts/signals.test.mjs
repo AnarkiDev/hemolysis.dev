@@ -194,3 +194,39 @@ test('the 82 rules have distinct histories and fractional flat bars stay neutral
   }
   assert.equal(histories.size,82)
 })
+
+test('#817 includes decimal quarter closes but excludes even the next float toward the middle',()=>{
+  const opts=options(817,14)
+  const fixtures=[
+    ['2016-02-19',24,24.19,23.95,24.01,141496800,-1],
+    ['2010-03-29',117.17,117.53,116.69,117.32,134513500,1]
+  ]
+  for (const [date,open,high,low,close,volume,expected] of fixtures) {
+    const time=Date.parse(date)/1000
+    const bar={time,open,high,low,close,volume}
+    assert.deepEqual(engine.series([bar],opts),[{time,value:expected}])
+    const price=Float64Array.of(close)
+    const bits=new BigUint64Array(price.buffer)
+    bits[0]-=BigInt(expected)
+    assert.equal(engine.calculate([{...bar,close:price[0]}],opts)[0],0)
+    bits[0]+=2n*BigInt(expected)
+    assert.equal(engine.calculate([{...bar,close:price[0]}],opts)[0],expected)
+  }
+})
+
+test('#817 tracks exact price ticks across scales and leaves flat candles neutral',()=>{
+  const bars=[], expected=[]
+  for(const unit of [1,100,10000,1e8,1e12,1e18,1e22]){
+    for(const start of [-11753,0,2395,11669,800000000003]){
+      for(const range of [0,4,24,84,85]){
+        for(let i=0;i<=range;i++){
+          const low=start/unit,high=(start+range)/unit,close=(start+i)/unit
+          bars.push({time:bars.length,open:low,high,low,close,volume:0})
+          expected.push(range===0?0:4*i<=range?-1:4*(range-i)<=range?1:0)
+        }
+      }
+    }
+  }
+  const actual=engine.calculate(bars,options(817,14))
+  for(let i=0;i<bars.length;i++)assert.equal(actual[i],expected[i],JSON.stringify(bars[i]))
+})
