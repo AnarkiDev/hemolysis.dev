@@ -31,10 +31,29 @@
 <script defer src="anarki/ui.js"></script>
 <script defer src="anarki/fields.js"></script>
 <script defer src="anarki/benchmark.js"></script>
+<script defer src="anarki/agent.js"></script>
 </head>
 <body class="a-page hg a-form-black" id="top">
 <header><a class="brand" aria-label="Hemolysis" href="#top"><svg viewBox="0 0 112 102" aria-hidden="true"><path d="M12 0H39V39H83V0H110V46L12 54ZM2 60L100 52V102H73V64H29V102H2Z"/></svg></a>
-<a class="docs-link" href="docs.html">Docs</a></header>
+<div class="header-actions">
+<a class="docs-link" href="docs.html">Docs</a>
+<button id="copy-agent" class="a-button secondary" type="button" aria-label="Copy agent instructions" title="Copy the npm install command and agent instructions">
+<span class="copy-label">Agent instructions</span>
+<span class="copy-status" role="status"></span>
+<svg viewBox="0 0 20 20" aria-hidden="true"><g class="copy-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 13H3a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h8a1 1 0 0 1 1 1v1"/></g><path class="check-icon" d="m3 10 5 5 9-10"/></svg>
+</button>
+</div></header>
+<dialog class="a-modal" id="agent-dialog" aria-labelledby="agent-title">
+<form method="dialog">
+<h2 id="agent-title">Copy instructions manually</h2>
+<button class="a-button ghost a-dismiss" aria-label="Close">✕</button>
+<p id="agent-prompt">Read https://hemolysis.dev/docs and inspect this app’s chart components. In the package that owns the charts, run:
+npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz
+
+Import @anarki/hemolysis and initialize createHemolysis() once per app or worker. Connect the catalog to the shared indicator picker across all compatible charts. Preserve the existing chart renderer, settings and interactions. Use each chart’s full, ordered OHLCV history with Unix seconds. Check requiredInputs(id, output) and show missing feeds. Keep warm-up gaps. Calculate on data or settings changes, including live updates, and align by timestamp. Keep each chart’s series separate and clean up on unmount. Test two charts with different symbols, pan, zoom and live updates. Run the project’s tests and build. Report any charts that could not be connected.</p>
+<button class="a-button secondary">Done</button>
+</form>
+</dialog>
 <main>
 <section class="hero">
 <h1 class="a-display" aria-label="Hemolysis"><span>HEMOLYSIS</span><span aria-hidden="true">HEMOLYSIS</span></h1>

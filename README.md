@@ -1,6 +1,14 @@
-# Hemolysis production website
+# Hemolysis
 
-The Cloudflare Worker `hemolysis` serves the contents of `public/` on [hemolysis.dev](https://hemolysis.dev/) and [www.hemolysis.dev](https://www.hemolysis.dev/). Only the contents of that directory are public. Keep credentials, raw research, build tools and local paths out of it.
+Explore [795 technical indicators](https://hemolysis.dev/) built with Blood, or use them in a JavaScript or TypeScript chart.
+
+```sh
+npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz
+```
+
+See the [installation guide](https://hemolysis.dev/docs) for examples. The **Agent instructions** button on the homepage copies the command and a prompt for connecting the indicators to your charts.
+
+This repository contains the production website, SDK source and packaged WebAssembly engine. The Blood research workspace is separate. The Cloudflare Worker serves the contents of `public/` on [hemolysis.dev](https://hemolysis.dev/) and [www.hemolysis.dev](https://www.hemolysis.dev/).
 
 ## Indicator package
 
