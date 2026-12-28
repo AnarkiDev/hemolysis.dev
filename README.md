@@ -3,8 +3,10 @@
 Explore [795 technical indicators](https://hemolysis.dev/) built with Blood, or use them in a JavaScript or TypeScript chart.
 
 ```sh
-npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz
+npm install https://hemolysis.dev
 ```
+
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 See the [installation guide](https://hemolysis.dev/docs) for examples. The **Agent instructions** button on the homepage copies the command and a prompt for connecting the indicators to your charts.
 
@@ -12,7 +14,9 @@ This repository contains the production website, SDK source and packaged WebAsse
 
 ## Indicator package
 
-The [docs](https://hemolysis.dev/docs) link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `node .refs/hemolysis.dev/sdk/pack.mjs` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
+At the apex root, `worker.mjs` redirects npm GET and HEAD requests to `/latest.tgz` with HTTP 302. Browsers and link previews receive the homepage. The headers only select a public response. The production generator copies the release selected by `sdk/package.json` from `public/releases/` to `public/latest.tgz`. Predeploy checks verify the archive and routing, and the live checks exercise both npm headers and compare the SDK bytes.
+
+The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `node .refs/hemolysis.dev/sdk/pack.mjs` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
 
 ## Release checks
 

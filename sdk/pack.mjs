@@ -1,5 +1,5 @@
 // Run from the research workspace with the verified engine and catalog.
-import { readFileSync as read, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
+import { readFileSync as read, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync, existsSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { execFileSync } from 'node:child_process'
@@ -29,7 +29,11 @@ try {
   const file = execFileSync('npm',['pack','--offline','--silent','--ignore-scripts','--cache',join(staging,'.cache')],{cwd:staging,encoding:'utf8'}).trim()
   const { version } = JSON.parse(read(join(staging,'package.json')))
   const release = 'hemolysis-' + version + '.tgz'
-  writeFileSync(join(dest,release),read(join(staging,file)))
+  const packed = read(join(staging,file))
+  const published = new URL('../public/releases/' + release, import.meta.url)
+  if (existsSync(published) && !read(published).equals(packed))
+    throw new Error('Already published ' + release + '. Bump the SDK version before repacking.')
+  writeFileSync(join(dest,release),packed)
   console.log(release)
 } finally {
   rmSync(staging,{recursive:true,force:true})

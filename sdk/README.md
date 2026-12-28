@@ -2,7 +2,9 @@
 
 [Installation and chart integration](https://hemolysis.dev/docs) · [Study guide](https://hemolysis.dev/visual/)
 
-Run `npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz` in the JS or TS app. This ES module includes the Blood WebAssembly engine, types, 795 studies and 1,701 outputs. No runtime network requests or install scripts.
+Run `npm install https://hemolysis.dev` in the JS or TS app. This ES module includes the Blood WebAssembly engine, types, 795 studies and 1,701 outputs. No runtime network requests or install scripts.
+
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 ```js
 import { createHemolysis, catalog, requiredInputs } from '@anarki/hemolysis'

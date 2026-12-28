@@ -15,3 +15,5 @@ code{font:var(--type-mono);color:var(--color-text);overflow-wrap:anywhere}
  .codebox .a-button{padding-inline:var(--space-2)}
  .chapter h2,.a-display{overflow-wrap:anywhere}
 }
+#versions{width:100%}
+#versions .codebox{margin-bottom:var(--space-5)}

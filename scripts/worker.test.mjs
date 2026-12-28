@@ -31,6 +31,19 @@ test('only npm reads of the apex root redirect, without the query string', async
   }
 })
 
+test('docs and homepage copy the same domain install command', () => {
+  const docs = readFileSync('public/docs.html', 'utf8')
+  const home = readFileSync('public/index.html', 'utf8')
+  const prompt = docs.match(/<pre id="prompt" hidden>([\s\S]*?)<\/pre>/)?.[1]
+  const command = 'npm install ' + origin
+  assert.ok(docs.includes('<pre id="command">' + command + '</pre>'))
+  assert.ok(prompt?.split('\n').includes(command))
+  assert.ok(home.includes('<p id="agent-prompt">' + prompt + '</p>'))
+  const {version} = JSON.parse(readFileSync('sdk/package.json'))
+  assert.ok(docs.includes(command + '/releases/hemolysis-' + version + '.tgz'))
+  assert.ok(docs.includes(command + '/latest.tgz'))
+})
+
 test('normal requests and the SDK redirect target reach static assets', async () => {
   for (const agent of ['Mozilla/5.0', 'Twitterbot/1.0', 'other npm/11']) {
     const page = await route(origin, {'user-agent':agent})

@@ -54,13 +54,27 @@
 </div>
 <button type="button" class="a-button ghost" data-copy>Copy</button>
 </div>
-<pre id="command">npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz</pre>
+<pre id="command">npm install https://hemolysis.dev</pre>
 <pre id="prompt" hidden>Read https://hemolysis.dev/docs and inspect this app’s chart components. In the package that owns the charts, run:
-npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz
+npm install https://hemolysis.dev
 
 Import @anarki/hemolysis and initialize createHemolysis() once per app or worker. Connect the catalog to the shared indicator picker across all compatible charts. Preserve the existing chart renderer, settings and interactions. Use each chart’s full, ordered OHLCV history with Unix seconds. Check requiredInputs(id, output) and show missing feeds. Keep warm-up gaps. Calculate on data or settings changes, including live updates, and align by timestamp. Keep each chart’s series separate and clean up on unmount. Test two charts with different symbols, pan, zoom and live updates. Run the project’s tests and build. Report any charts that could not be connected.</pre>
 </div>
 <p>The package includes the Blood engine compiled to WebAssembly and TypeScript types. It runs locally. Your app supplies the data and draws the chart.</p>
+<details class="a-details" id="versions">
+<summary>Upgrades, CI and direct downloads</summary>
+<p>Run the domain command again to upgrade to the latest stable SDK. Review and commit the updated lockfile. Existing installs stay on their current version until you upgrade.</p>
+<p>For reproducible builds, pin a release. When the latest archive changes, <code>npm ci</code> can reject it because the lockfile still has the previous integrity hash.</p>
+<div class="codebox">
+<div class="between"><span class="endpoint">Pin v0.1.0</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
+<pre id="pinned">npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz</pre>
+</div>
+<p>If a proxy strips npm’s request headers and you get HTML, install the latest archive directly.</p>
+<div class="codebox">
+<div class="between"><span class="endpoint">Latest archive</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
+<pre id="direct">npm install https://hemolysis.dev/latest.tgz</pre>
+</div>
+</details>
 <h2 class="a-section">Check the installation</h2>
 <p>Run this in the same folder with Node.js. The first two bars need more history. The next three averages should be 11, 12 and 13.</p>
 <div class="codebox">
