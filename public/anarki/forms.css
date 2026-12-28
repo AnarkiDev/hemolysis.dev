@@ -114,3 +114,5 @@
 .a-form-white .a-select-menu{background:var(--color-text);--color-hover:var(--color-fill)}
 .a-form-red .a-select-menu{background:color-mix(in srgb,var(--color-text) 24%,var(--color-signal))}
 .a-form-red .a-select-menu [aria-selected=true]::after{border-color:var(--color-ink)}
+.a-form-red .a-link.home:hover,.a-form-red .a-link[aria-current]{color:inherit;text-decoration:underline;text-decoration-color:currentColor}
+:is(.a-form-white,.a-form-red) .a-header.sticky{background:var(--form-background)}

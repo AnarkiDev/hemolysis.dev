@@ -1,8 +1,8 @@
 ;(()=>{
- const button=document.getElementById('copy-agent')
+ const button=document.querySelector('[data-copy-agent]')
  const prompt=document.getElementById('agent-prompt')
  const dialog=document.getElementById('agent-dialog')
- const status=button.querySelector('.copy-status')
+ const status=document.getElementById('agent-status')
  let timer
  function reset(){
   button.classList.remove('copied')
@@ -13,7 +13,7 @@
   try{
    await navigator.clipboard.writeText(prompt.textContent)
    button.classList.add('copied')
-   status.textContent='Copied'
+   status.textContent='Agent instructions copied'
    timer=setTimeout(reset,2200)
   }catch{
    reset()

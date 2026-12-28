@@ -160,3 +160,33 @@
  .a-select-menu [data-active]{outline:2px solid Highlight;outline-offset:-2px}
  .a-select:has(.a-select-trigger)::after{display:block}
 }
+
+/* Product navigation. Keep layout independent of the page's global nav styles. */
+.a-page .a-link{display:inline-flex;align-items:center;gap:var(--space-1);font:var(--type-label);color:inherit;text-decoration:none;transition:color var(--motion-fast) var(--motion-ease)}
+.a-page .a-link:hover,.a-page .a-link[aria-current]{text-decoration:underline;text-underline-offset:var(--space-1)}
+.a-page .a-link[aria-current]{text-decoration-color:var(--color-signal)}
+.a-page .a-link.home{font:var(--type-title);letter-spacing:-.04em;gap:var(--space-2);min-width:44px;min-height:44px;text-decoration:none}
+.a-page .a-link.home:hover{color:var(--color-signal)}
+.a-page a.a-button{text-decoration:none}
+.a-page a.a-button.secondary:hover{background:var(--color-hover);color:inherit}
+.a-header,.a-nav{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-5)}
+.a-header{container:anarki-header / inline-size;min-height:clamp(76px,6.6vw,120px);padding-inline:var(--layout-product-gutter);row-gap:var(--space-1)}
+.a-header.sticky{position:sticky;top:0;z-index:4;background:var(--color-canvas)}
+html:has(.a-header.sticky){scroll-padding-top:clamp(76px,6.6vw,120px)}
+.a-header>.a-nav{margin-left:auto}
+.a-header .a-link,.a-nav .a-link{min-height:44px;white-space:nowrap}
+.a-header>.a-button{flex:none;white-space:nowrap}
+.a-short{display:none}
+@container anarki-header (max-width:530px){
+ .a-header .a-wide{display:none}
+ .a-header .a-short{display:inline}
+ .a-header .a-button.compact{width:44px;padding:0}
+ .a-header .a-nav{gap:var(--space-3)}
+}
+@media(max-width:600px){.a-header{column-gap:var(--space-2)}}
+@media(prefers-reduced-motion:reduce){.a-page .a-link{transition:none}}
+.a-page .a-header .a-button.secondary{color:inherit}
+@container anarki-header (max-width:360px){
+ .a-header .a-button.secondary{padding-inline:var(--space-2)}
+ .a-header .a-nav{gap:var(--space-2)}
+}

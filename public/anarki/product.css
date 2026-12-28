@@ -41,7 +41,6 @@ a:hover,
 #ranges button:hover {
   color: var(--r);
 }
-header,
 footer,
 .intro,
 .tools,
@@ -51,14 +50,12 @@ footer,
 #ranges,
 .engineTools,
 #markets,
-header a,
 footer .brand,
 button,
 .row {
   display: flex;
   align-items: center;
 }
-header,
 footer,
 .intro,
 .tools,
@@ -67,20 +64,15 @@ footer,
 .row {
   justify-content: space-between;
 }
-header,
 footer,
 section {
   padding-inline: var(--pad);
 }
-header {
-  height: clamp(76px, 6.6vw, 120px);
-}
-header > a,
 footer .brand {
   min-width: 44px;
   min-height: 44px;
 }
-header svg,
+.hg .a-link.home svg,
 footer svg {
   height: 26px;
   width: auto;
@@ -399,9 +391,6 @@ footer {
   display: none;
 }
 @media (max-width: 720px) {
-  header {
-    font-size: 14px;
-  }
   .hero {
     padding-block: 10vw;
   }
@@ -465,9 +454,6 @@ footer {
   }
 }
 @media (min-width: 950px) and (min-aspect-ratio: 8/5) {
-  header {
-    height: 5.7vw;
-  }
   .hero {
     padding-block: 2.6vw 3.2vw;
   }
@@ -592,7 +578,6 @@ footer p a:hover {
 }
 
 .hg .a-inverse :focus-visible {outline-color:var(--color-ink)}
-.hg header .gallery-link {margin-left:auto;font:var(--type-label)}
 .specimen {display:flow-root;padding-block:20px}
 .specimen #stage {height:370px}
 .specimen #charts:not(.large) #plot {height:300px}

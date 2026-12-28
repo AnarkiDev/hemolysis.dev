@@ -1,34 +1,14 @@
-// Follow both diagonal edges of the red benchmark section through the sticky header.
+// Keep the full sticky bar on one kit surface as the diagonal passes the mark.
 ;(()=>{
- const header=document.querySelector('body > header')
- const logo=header.querySelector('.brand svg')
- const actions=header.querySelectorAll('.header-actions > *')
+ const header=document.querySelector('.a-header.sticky')
+ const logo=header.querySelector('.a-link.home svg')
  const benchmarks=document.getElementById('benchmarks')
- const tokens=getComputedStyle(document.documentElement)
- const slope=parseFloat(tokens.getPropertyValue('--shape-slope'))/100
- const fade=parseFloat(tokens.getPropertyValue('--space-6'))
+ const slope=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--shape-slope'))/100
  function syncHeader(){
   const section=benchmarks.getBoundingClientRect()
-  const bar=header.getBoundingClientRect()
-  const overlaps=section.top<bar.bottom+fade && section.bottom>bar.top
-  if(!overlaps){
-   header.classList.remove('over-benchmarks','on-red')
-   for(const action of actions)action.classList.remove('on-red')
-   return
-  }
-  const start=section.top-bar.top+innerWidth*slope
-  const end=section.bottom-bar.top
-  function overRed(element){
-   const mark=element.getBoundingClientRect()
-   const center=mark.top+mark.height/2-bar.top+(mark.left+mark.width/2-bar.left)*slope
-   return start<=center && center<end
-  }
-  const darkLogo=overRed(logo), darkActions=Array.from(actions,overRed)
-  header.style.setProperty('--red-top',section.top-bar.top+'px')
-  header.style.setProperty('--red-bottom',end+'px')
-  header.classList.add('over-benchmarks')
-  header.classList.toggle('on-red',darkLogo)
-  actions.forEach((action,index)=>action.classList.toggle('on-red',darkActions[index]))
+  const mark=logo.getBoundingClientRect()
+  const center=mark.top+mark.height/2+(mark.left+mark.width/2)*slope
+  header.classList.toggle('a-form-red',section.top+innerWidth*slope<=center && center<section.bottom)
  }
  const resize=new ResizeObserver(syncHeader)
  for(const element of [header,benchmarks,document.querySelector('main')])resize.observe(element)

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-anarki-ui="0.7.1">
+<html lang="en" data-anarki-ui="0.8.0">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hemolysis — 795 technical indicators built with Blood</title>
@@ -42,15 +42,17 @@
 <script defer src="anarki/agent.js"></script>
 </head>
 <body class="a-page hg a-form-black" id="top">
-<header><a class="brand" aria-label="Hemolysis" href="#top"><svg viewBox="0 0 112 102" aria-hidden="true"><path d="M12 0H39V39H83V0H110V46L12 54ZM2 60L100 52V102H73V64H29V102H2Z"/></svg></a>
-<div class="header-actions">
-<a class="docs-link" href="docs.html">Docs</a>
-<button id="copy-agent" class="a-button secondary" type="button" aria-label="Copy agent instructions" title="Copy the npm install command and agent instructions">
-<span class="copy-label">Agent instructions</span>
-<span class="copy-status" role="status"></span>
-<svg viewBox="0 0 20 20" aria-hidden="true"><g class="copy-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 13H3a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h8a1 1 0 0 1 1 1v1"/></g><path class="check-icon" d="m3 10 5 5 9-10"/></svg>
-</button>
-</div></header>
+<header class="a-header sticky">
+<a class="a-link home" href="#top" aria-label="Hemolysis home"><svg width="28" height="28" aria-hidden="true" viewBox="0 0 112 102" fill="currentColor"><path d="M12 0H39V39H83V0H110V46L12 54ZM2 60L100 52V102H73V64H29V102H2Z"/></svg></a>
+<nav class="a-nav" aria-label="Hemolysis">
+<a class="a-link" href="visual/index.html" aria-label="Study guide"><span class="a-wide">Study guide</span><span class="a-short">Guide</span></a>
+<a class="a-link" href="docs.html">Docs</a>
+</nav>
+<button class="a-button secondary compact" type="button" id="copy-agent" data-copy-agent aria-label="Copy agent instructions" title="Copy agent instructions">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8h13v13H8zM4 16H3V3h13v1"/></svg>
+<span class="a-wide">Agent instructions</span></button>
+</header>
+<div role="status" id="agent-status" aria-atomic="true"></div>
 <dialog class="a-modal" id="agent-dialog" aria-labelledby="agent-title">
 <form method="dialog">
 <h2 id="agent-title">Copy instructions manually</h2>

@@ -22,15 +22,17 @@ Run `node --test scripts/sdk.test.mjs` to compare the packaged SDK to 0.1.0 and 
 
 ## Interface
 
-After `npm ci`, read `.agents/skills/anarki-design/SKILL.md` and the installed `@anarkidev/design/kit/AGENTS.md`. The website uses Anarki Design 0.7.1. Run `npm run sync:design` to refresh the shared files in `public/anarki/` from the pinned kit. Keep local behavior separate. For example, `choices.js` connects the kit's select control to filtered lists of studies and outputs.
+After `npm ci`, read `.agents/skills/anarki-design/SKILL.md` and the installed `@anarkidev/design/kit/AGENTS.md`. The website uses Anarki Design 0.8.0. Run `npm run sync:design` to refresh the shared files in `public/anarki/` from the pinned kit. Keep local behavior separate. For example, `choices.js` connects the kit's select control to filtered lists of studies and outputs.
 
 | Route | Kit template | Main components |
 | --- | --- | --- |
-| `/` | hemograph_page | product_intro, split_wordmark, expandable_viewport, inline_selector, benchmark_panel, product_footer |
-| `/chart` | hemograph_page, settings_page | chart_workspace, expandable_viewport, workspace_editor, select_pair, segments |
-| `/hemograph` | hemograph_page, settings_page | chart_workspace, inline_selector, performance_indicator, comparison_metrics, technical_disclosure |
-| `/visual/` | help_page, settings_page | search_hero, support_search, topic_filters, select_pair, dialog |
-| `/docs` | docs_page | site_header, site_nav, api_intro, api_schema, segments, site_footer |
+| `/` | hemograph_page | product_header, agent_header, product_intro, split_wordmark, expandable_viewport, inline_selector, benchmark_panel, product_footer |
+| `/chart` | hemograph_page, settings_page | product_header, chart_workspace, expandable_viewport, workspace_editor, select_pair, segments |
+| `/hemograph` | hemograph_page, settings_page | product_header, chart_workspace, inline_selector, performance_indicator, comparison_metrics, technical_disclosure |
+| `/visual/` | help_page, settings_page | product_header, search_hero, support_search, topic_filters, select_pair, dialog |
+| `/docs` | docs_page | product_header, site_nav, api_intro, api_schema, segments, site_footer |
+
+Each product header uses the kit's home link, navigation links and one secondary action. Keep the chart's `guide` and `expand` IDs for the selected study link and fullscreen command. The sticky homepage header uses the agent copy command and follows the red benchmark surface. Test compact labels, focus, copy feedback and fallback at 320 pixels and in narrow containers as well.
 
 Run `npm run check:design` to check the UI source, five public HTML heads, installed assets and Hemolysis images in `public/identity/`. Both predeploy and verification include these checks. Review the matching template screenshots and walkthroughs, then test at 375, 768 and 1440 pixels with keyboard navigation and reduced motion.
 

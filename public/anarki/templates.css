@@ -6,13 +6,9 @@ a.a-button.primary:hover{background:var(--color-text)}
 a.a-button.secondary:hover,a.a-button.ghost:hover{background:var(--color-hover);color:var(--color-text)}
 p{color:var(--color-muted);max-width:70ch}
 .wrap{width:min(100%,1240px);margin:auto;padding-inline:var(--space-12)}
-.mast,.base,.wordmark,nav,.between,.actions{display:flex;align-items:center;gap:var(--space-3)}
-.mast,.base,.between{justify-content:space-between}
-.mast{padding-block:var(--space-5);border-bottom:var(--shape-line) solid var(--color-line)}
-.wordmark{font:var(--type-section);letter-spacing:-.03em;gap:var(--space-2)}
+.base,.between,.actions{display:flex;align-items:center;gap:var(--space-3)}
+.base,.between{justify-content:space-between}
 .wordmark svg,.kicker,.orbit{color:var(--color-signal)}
-nav{gap:var(--space-8);color:var(--color-muted)}
-nav [aria-current]{color:var(--color-text)}
 main.wrap{padding-block:var(--space-12);min-height:75vh}
 .base{padding-block:var(--space-6);color:var(--color-muted);font:var(--type-mono);border-top:var(--shape-line) solid var(--color-line)}
 .stack{display:flex;flex-direction:column;gap:var(--space-6)}
@@ -22,7 +18,6 @@ main.wrap{padding-block:var(--space-12);min-height:75vh}
 html{overflow-x:clip}
 .a-page{overflow-x:clip}
 .wrap{width:min(100%,1520px);padding-inline:var(--gutter)}
-.mast{border:0}
 main.wrap{padding-block:0}
 .a-display{letter-spacing:-.055em;font-size:clamp(48px,7vw,108px);line-height:.96}
 .a-display span,.analytics output{color:var(--color-signal)}
@@ -110,9 +105,6 @@ small,aside,.caption,.dates,.workspace-art small,.trace small,.trace-body p,.run
 @media(max-width:900px){:root{--gutter:var(--space-6)}.split{gap:var(--space-6)}.metrics strong{font-size:32px}}
 @media(max-width:740px){
  :root{--gutter:var(--space-5)}
- .mast{flex-wrap:wrap;padding-block:var(--space-3)}
- nav{order:3;flex-basis:100%;justify-content:space-between;gap:var(--space-3)}
- nav a{display:grid;align-items:center;min-height:44px}
  .split,.essay{grid-template-columns:1fr}
  .launch,.support{display:block;padding:var(--space-8) 0 0}
  .intro{max-width:none;gap:var(--space-4)}
@@ -172,9 +164,6 @@ small,aside,.caption,.dates,.workspace-art small,.trace small,.trace-body p,.run
 .person b{display:grid;place-items:center;background:var(--color-fill);width:44px;height:44px;border-radius:50%;font:var(--type-label)}
 .roster{gap:0}
 .roster p{margin-block:var(--space-6)}
-.studio{padding-block:var(--space-6)}
-.studio>a:first-child{font:var(--type-title);letter-spacing:-.04em}
-.studio nav{gap:var(--space-6)}
 .poster{overflow:hidden;background:var(--color-signal);color:var(--color-ink);padding:var(--gutter);margin-inline:calc(50% - 50vw);position:relative;isolation:isolate;display:grid;gap:clamp(60px,8vw,130px)}
 .poster h1{font-size:clamp(96px,16vw,270px);line-height:.78;letter-spacing:-.08em;font-weight:900}
 .poster a:hover{color:var(--color-text)}
@@ -236,5 +225,3 @@ small,aside,.caption,.dates,.workspace-art small,.trace small,.trace-body p,.run
  .jump{gap:var(--space-3)}
  .program summary{font:var(--type-title)}
 }
-.studio span{color:var(--color-signal)}
-@media(max-width:740px){.studio nav{gap:var(--space-3)}}
