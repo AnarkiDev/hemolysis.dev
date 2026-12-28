@@ -61,44 +61,29 @@ function enhanceSelect(select){
  shell.prepend(trigger)
  let active=-1,typed='',lastKey=0
  const open=()=>menu.matches(':popover-open')
- // Hemolysis replaces the native options when the user filters or changes study.
- let options=[],rows=[],previous=-1
- function rebuild(){
-  active=-1
-  previous=-1
-  typed=''
-  trigger.removeAttribute('aria-activedescendant')
-  menu.replaceChildren()
-  options=Array.from(select.options)
-  rows=options.map((option,i)=>{
-   const row=document.createElement('div')
-   row.id=id+'-'+i
-   row.setAttribute('role','option')
-   row.textContent=option.label
-   row.setAttribute('aria-selected','false')
-   row.setAttribute('aria-disabled',String(option.disabled))
-   row.onpointermove=()=>highlight(i)
-   row.onmousedown=e=>e.preventDefault()
-   row.onclick=()=>choose(i)
-   menu.append(row)
-   return row
-  })
- }
+ const rows=Array.from(select.options,(option,i)=>{
+  const row=document.createElement('div')
+  row.id=id+'-'+i
+  row.setAttribute('role','option')
+  row.textContent=option.label
+  row.onpointermove=()=>highlight(i)
+  row.onmousedown=e=>e.preventDefault()
+  row.onclick=()=>choose(i)
+  menu.append(row)
+  return row
+ })
  function sync(){
-  if(select.options.length!==options.length||select.options[0]!==options[0])rebuild()
-  trigger.textContent=select.selectedOptions[0]?.label||'—'
-  trigger.disabled=select.matches(':disabled')||!rows.length
-  if(previous!==select.selectedIndex){
-   rows[previous]?.setAttribute('aria-selected','false')
-   previous=select.selectedIndex
-   rows[previous]?.setAttribute('aria-selected','true')
-  }
+  trigger.textContent=select.selectedOptions[0]?.label||''
+  trigger.disabled=select.matches(':disabled')
+  rows.forEach((row,i)=>{
+   row.setAttribute('aria-selected',String(i===select.selectedIndex))
+   row.setAttribute('aria-disabled',String(select.options[i].disabled))
+  })
  }
  function highlight(i){
   if(!rows[i]||select.options[i].disabled)return
   active=i
-  menu.querySelector('[data-active]')?.removeAttribute('data-active')
-  rows[i].setAttribute('data-active','')
+  rows.forEach((row,j)=>row.toggleAttribute('data-active',i===j))
   trigger.setAttribute('aria-activedescendant',rows[i].id)
   rows[i].scrollIntoView({block:'nearest'})
  }
@@ -178,11 +163,7 @@ function enhanceSelect(select){
  select.addEventListener('change',sync)
  select.addEventListener('input',sync)
  select.form?.addEventListener('reset',()=>requestAnimationFrame(sync))
- new MutationObserver(changes=>{
-  if(changes.some(c=>c.type==='childList')&&options.some((o,i)=>select.options[i]!==o))rebuild()
-  sync()
-  for(const {target} of changes)if(target instanceof HTMLOptionElement)rows[target.index]?.setAttribute('aria-disabled',String(target.disabled))
- }).observe(select,{childList:true,attributes:true,attributeFilter:['disabled','selected'],subtree:true})
+ new MutationObserver(sync).observe(select,{attributes:true,attributeFilter:['disabled','selected'],subtree:true})
  select.refreshChoice=sync
  sync()
 }

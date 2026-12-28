@@ -1,8 +1,15 @@
 <!doctype html>
-<html lang="en" data-anarki-ui="0.5.0-draft-f9eae53ab3912321">
+<html lang="en" data-anarki-ui="0.7.1">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hemolysis</title>
+<title>Hemolysis — 795 technical indicators built with Blood</title>
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" type="image/png" sizes="16x16" href="identity/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="identity/favicon-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="identity/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="identity/apple-touch-icon.png">
+<link rel="manifest" href="identity/manifest.json">
+<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square.png">
 <link rel="canonical" href="https://hemolysis.dev/">
 <meta name="description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
 <meta property="og:type" content="website">
@@ -10,24 +17,25 @@
 <meta property="og:url" content="https://hemolysis.dev/">
 <meta property="og:title" content="Hemolysis — 795 technical indicators built with Blood">
 <meta property="og:description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
-<meta property="og:image" content="https://hemolysis.dev/hemolysis-share.png">
-<meta property="og:image:secure_url" content="https://hemolysis.dev/hemolysis-share.png">
+<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
+<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@AnarkiDeveloper">
 <meta name="twitter:title" content="Hemolysis — 795 technical indicators built with Blood">
 <meta name="twitter:description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
-<meta name="twitter:image" content="https://hemolysis.dev/hemolysis-share.png">
-<meta name="twitter:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
-<meta name="application-name" content="Hemolysis"><link rel="icon" href="anarki/mark.svg">
+<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta name="application-name" content="Hemolysis">
 <link rel="stylesheet" href="anarki/ui.css">
 <link rel="stylesheet" href="anarki/product.css">
 <link rel="stylesheet" href="anarki/hemolysis.css">
 <link rel="stylesheet" href="anarki/fields.css">
 <link rel="stylesheet" href="anarki/forms.css">
+<script defer src="anarki/choices.js"></script>
 <script defer src="anarki/ui.js"></script>
 <script defer src="anarki/fields.js"></script>
 <script defer src="anarki/benchmark.js"></script>
@@ -62,7 +70,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 </section>
 <section id="charts" aria-label="Indicator explorer">
 <div class="indicator-header">
-<h2 class="a-section"><button id="studyJump" aria-controls="studies" aria-expanded="false"><span id="active-study">Bollinger Bands</span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v16m-7-7 7 7 7-7"/></svg></button></h2>
+<h2 class="a-section"><button class="a-button ghost" id="studyJump" aria-controls="studies" aria-expanded="false"><span id="active-study">Bollinger Bands</span><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v16m-7-7 7 7 7-7"/></svg></button></h2>
 <span id="feed-empty" hidden></span>
 <details id="performance"><summary aria-label="Live timing details">
 <span>Study + draw <b id="study-ms">—</b></span><span>Tick to draw <b id="tick-ms">—</b></span>
@@ -71,9 +79,9 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 </details>
 <div class="controls">
 <label class="a-choice" title="Show each of the 795 indicators for three seconds"><input id="rotate" role="switch" type="checkbox" checked>Auto switch</label>
-<button id="advance-study" aria-label="Next indicator" title="Next indicator"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 5l10 6-10 6zM17 4v14"/></svg>Next</button>
+<button class="a-button ghost" id="advance-study" aria-label="Next indicator" title="Next indicator"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 5l10 6-10 6zM17 4v14"/></svg>Next</button>
 <button id="play-market" class="a-button secondary" aria-controls="market">Pause</button>
-<button id="expand" aria-controls="frame" aria-label="Expand chart" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button>
+<button class="a-button ghost" id="expand" aria-controls="frame" aria-label="Expand chart" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button>
 </div>
 <div class="feed-info"><span id="position"></span><span id="feed-state">Simulated live</span></div>
 <div id="rotation-track" aria-hidden="true"><i></i></div>
@@ -93,8 +101,8 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 <div class="pick" id="tabs">
 <span id="view-label">View</span>
 <div role="tablist" aria-labelledby="view-label">
-<button role="tab" id="speed" aria-controls="bench" aria-selected="true">Benchmarks</button>
-<button role="tab" id="checks" tabindex="-1" aria-controls="parity" aria-selected="false">Verification</button></div>
+<button class="a-button ghost" role="tab" id="speed" aria-controls="bench" aria-selected="true">Benchmarks</button>
+<button class="a-button ghost" role="tab" id="checks" tabindex="-1" aria-controls="parity" aria-selected="false">Verification</button></div>
 
 </div>
 <div class="bench-study">
@@ -116,7 +124,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 
 <a download href="benchmarks.csv">Download results ↓</a></details></div>
 <div id="parity" role="tabpanel" aria-labelledby="checks" hidden>
-<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px">
+<div class="review-controls">
 <label class="a-field"><span class="a-select-label">Flagged studies</span><span class="a-select"><select name="review" id="pending" aria-label="Review flagged studies"></select></span></label>
 <small id="auditCounts"></small></div>
 <div id="reviewNote" ></div><div id="results"></div>

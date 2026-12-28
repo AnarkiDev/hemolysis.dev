@@ -18,6 +18,20 @@ At the apex root, `worker.mjs` redirects npm GET and HEAD requests to `/latest.t
 
 The [docs](https://hemolysis.dev/docs) also link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `node .refs/hemolysis.dev/sdk/pack.mjs` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
 
+## Interface
+
+After `npm ci`, read `.agents/skills/anarki-design/SKILL.md` and the installed `@anarkidev/design/kit/AGENTS.md`. The website uses Anarki Design 0.7.1. Run `npm run sync:design` to refresh the shared files in `public/anarki/` from the pinned kit. Keep local behavior separate. For example, `choices.js` connects the kit's select control to filtered lists of studies and outputs.
+
+| Route | Kit template | Main components |
+| --- | --- | --- |
+| `/` | hemograph_page | product_intro, split_wordmark, expandable_viewport, inline_selector, benchmark_panel, product_footer |
+| `/chart` | hemograph_page, settings_page | chart_workspace, expandable_viewport, workspace_editor, select_pair, segments |
+| `/hemograph` | hemograph_page, settings_page | chart_workspace, inline_selector, performance_indicator, comparison_metrics, technical_disclosure |
+| `/visual/` | help_page, settings_page | search_hero, support_search, topic_filters, select_pair, dialog |
+| `/docs` | docs_page | site_header, site_nav, api_intro, api_schema, segments, site_footer |
+
+Run `npm run check:design` to check the UI source, five public HTML heads, installed assets and Hemolysis images in `public/identity/`. Both predeploy and verification include these checks. Review the matching template screenshots and walkthroughs, then test at 375, 768 and 1440 pixels with keyboard navigation and reduced motion.
+
 ## Release checks
 
 Use Node.js 22.14 or newer. From the repository root, install the pinned toolchain with `npm ci`. Validate the static assets and deployment configuration locally with `npm run deploy -- --dry-run`. Run `git diff --stat` and review any new files before pushing.

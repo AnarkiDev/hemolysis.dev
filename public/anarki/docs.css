@@ -1,7 +1,7 @@
 /* Let long install URLs and code wrap inside the Anarki docs template. */
 html{scroll-padding-top:var(--space-6)}
 .stack,.codebox{min-width:0}
-.codebox pre{font:var(--type-mono);font-size:15px;margin:0;padding-bottom:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.codebox pre{font:var(--type-mono);margin:0;padding-bottom:0;white-space:pre-wrap;overflow-wrap:anywhere}
 code{font:var(--type-mono);color:var(--color-text);overflow-wrap:anywhere}
 .lineitem{flex-wrap:wrap;gap:var(--space-2);padding-bottom:0}
 .lineitem span{font:var(--type-label)}

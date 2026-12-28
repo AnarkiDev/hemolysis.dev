@@ -1,19 +1,27 @@
-/* Anarki 0.5.0 draft · Technical indicator explorer */
+/* Anarki 0.7.1 · Technical indicator explorer */
 :root{--rule:var(--shape-line) solid var(--color-line)}
 /* Keep section links and keyboard focus below the pinned logo. */
-:root{--brand-height:clamp(76px,6.6vw,120px);scroll-padding-top:calc(var(--brand-height) + 28px)}
+:root{--brand-height:clamp(76px,6.6vw,120px);scroll-padding-top:calc(var(--brand-height) + var(--space-6))}
 @media(min-width:950px) and (min-aspect-ratio:8/5){:root{--brand-height:5.7vw}}
 .hg>header{position:sticky;top:0;z-index:4;height:var(--brand-height);pointer-events:none;color:var(--color-text)}
-.hg>header::before{
- content:"";position:absolute;inset:0 0 -28px;z-index:-1;
+.hg>header::before,.hg>header::after{
+ content:"";position:absolute;inset:0 0 calc(-1 * var(--space-6));z-index:-1;
  background:var(--color-ink);
- -webkit-mask:linear-gradient(black 55%,transparent);
- mask:linear-gradient(black 55%,transparent)
+ -webkit-mask:linear-gradient(var(--color-ink) 55%,transparent);
+ mask:linear-gradient(var(--color-ink) 55%,transparent)
+}
+.hg>header::after{display:none}
+.hg>header.over-benchmarks{
+ --signal-band:0 calc(var(--red-top) + var(--shape-slope)),100% var(--red-top),100% calc(var(--red-bottom) - var(--shape-slope)),0 var(--red-bottom)
 }
 .hg>header.over-benchmarks::before{
- background:linear-gradient(175.916deg,var(--color-ink) var(--red-start),
-  var(--color-signal) var(--red-start) var(--red-end),var(--color-ink) var(--red-end))
+ clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,var(--signal-band))
 }
+.hg>header.over-benchmarks::after{
+ display:block;background:var(--color-signal);
+ clip-path:polygon(var(--signal-band))
+}
+.review-controls{display:flex;align-items:center;gap:var(--space-4);flex-wrap:wrap;margin-bottom:var(--space-3)}
 .hg>header.on-red{color:var(--color-ink)}
 .hg>header .brand{color:inherit;pointer-events:auto}
 .header-actions{display:flex;align-items:center;gap:var(--space-5)}
@@ -33,7 +41,7 @@
 }
 .hg .hero{padding-bottom:clamp(var(--space-16),5vw,120px)}
 #charts{scroll-margin-top:0}
-.hg .intro p{font:var(--type-section);font-size:clamp(21px,2.1vw,42px);letter-spacing:-.03em}
+.hg .intro p{font:var(--type-section)}
 .hg .intro a.primary:hover{background:var(--color-text);color:var(--color-ink)}
 #frame{position:relative}
 #market{position:absolute;inset:0}
@@ -48,14 +56,15 @@
 #studies[aria-hidden=false]{margin-top:var(--space-3);border-top:var(--rule)}
 #studyJump[aria-expanded=true] svg{transform:rotate(180deg)}
 [data-blood-studies]{font:var(--type-label)!important}
-[data-blood-studies] [role=separator]{background:linear-gradient(var(--color-control),var(--color-control)) center/var(--space-12) var(--shape-focus) no-repeat!important}
+[data-blood-studies] [role=separator]{display:grid;place-items:center;background:none!important}
+[data-blood-studies] [role=separator]::before{content:'';width:var(--space-12);height:var(--shape-focus);background:var(--color-control)}
 [data-blood-studies] aside{font:var(--type-label)!important;font-weight:450!important;padding:var(--space-3)!important;border:0!important;border-radius:var(--shape-small)}
 [data-blood-studies] output{font:var(--type-compact)!important;font-variant-numeric:tabular-nums!important;line-height:1.55!important;white-space:normal!important;padding:var(--space-2) 0!important;overflow:visible!important}
 [data-blood-studies] output span{display:inline-block;margin-right:var(--space-4);overflow-wrap:anywhere;max-width:100%}
 [data-blood-studies] output span::before{content:'';display:inline-block;vertical-align:middle;border-top:var(--shape-focus) solid;width:var(--space-4);margin-right:var(--space-2)}
 [data-blood-studies] output [data-stroke=dashed]::before{border-top-style:dashed}
 [data-blood-studies] output [data-stroke=dotted]::before{border-top-style:dotted}
-#benchmarks{overflow:clip;--color-line:color-mix(in srgb,var(--color-ink) 24%,var(--color-signal))}
+#benchmarks{overflow:clip}
 #benchmarks #tabs [aria-selected=true]{background:var(--color-ink);color:var(--color-signal)}
 #benchmarks #tabs button:hover:not([aria-selected=true]){background:var(--color-fill)}
 #comparison{font-weight:500}
@@ -70,7 +79,7 @@
 #duel .metrics:not(:first-child){border-top:var(--rule);padding-top:var(--space-8)}
 #local{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-5);margin-top:var(--space-8);padding-top:var(--space-6);border-top:var(--rule)}
 #latency{flex:1 1 60%;font:var(--type-compact)}
-#latency b{font:var(--type-section);letter-spacing:-.03em}
+#latency b{font:var(--type-section)}
 #liveResult{font:var(--type-label)}
 #liveResult:empty{display:none}
 #results,#benchRows{overflow:auto;margin-block:var(--space-6)}
@@ -96,7 +105,7 @@ footer nav{color:var(--color-muted)}
  #choose-study{max-width:100%}
 }
 @media(max-width:720px){
- .hg .intro p{font-size:clamp(17px,4.4vw,25px)}
+ .hg .intro p{font:var(--type-title)}
  .time{display:none}
  #ranges{gap:var(--space-3)}
  #charts.large{padding-block:var(--space-2)}
@@ -117,7 +126,7 @@ footer nav{color:var(--color-muted)}
 #replay[hidden]{display:none}
 @media(max-width:600px){
  .bench-header,.bench-study{gap:var(--space-2)}
- #benchmarks #bench-heading{font-size:clamp(29px,8.5vw,46px)}
+ #benchmarks #bench-heading{font:var(--type-display)}
  #replay{padding-inline:var(--space-2)}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -132,8 +141,8 @@ footer nav{color:var(--color-muted)}
  display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name actions" "timing status";
  align-items:center;column-gap:var(--space-5);position:relative;padding-bottom:var(--space-2)
 }
-#charts .indicator-header h2{grid-area:name;min-width:0;margin:0;font:var(--type-section);letter-spacing:-.03em}
-#studyJump{max-width:100%;text-align:left;letter-spacing:inherit}
+#charts .indicator-header h2{grid-area:name;min-width:0;margin:0;font:var(--type-section)}
+#studyJump{max-width:100%;color:inherit;font:inherit;padding-inline:0;text-align:left;letter-spacing:inherit}
 #active-study{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #studyJump svg{color:var(--color-signal);flex:none}
 #charts .controls{grid-area:actions;position:static;font:var(--type-label);white-space:nowrap}
@@ -166,7 +175,7 @@ footer nav{color:var(--color-muted)}
  #charts #studyJump{min-height:var(--space-12);gap:var(--space-1)}
  #charts #studyJump svg{width:var(--space-4)}
  #charts .controls{justify-content:space-between;gap:var(--space-2)}
- #charts .controls button{font:var(--type-label)}
+ #charts .controls button{font:var(--type-label);padding-inline:var(--space-2)}
  #charts #plot{margin-top:var(--space-3)}
  #charts #performance{width:100%}
  #charts #performance summary{justify-content:space-between;gap:var(--space-1)}

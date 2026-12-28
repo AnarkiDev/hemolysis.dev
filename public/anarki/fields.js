@@ -9,7 +9,7 @@
    const {label,shell,menu}=fields.get(control)
    control.before(label)
    shell.append(control)
-   if(menu)label.after(menu)
+   if(menu)label.after(menu())
    return label
   }
   control.removeAttribute('style')
@@ -29,8 +29,14 @@
    label.append(shell)
    shell.append(control)
    control.hidden=false
-   enhanceSelect(control)
-   if(control.refreshChoice)menu=label.nextElementSibling
+   if(name==='study'||name==='output')menu=mountChartChoice(control)
+   else{
+    enhanceSelect(control)
+    if(control.refreshChoice){
+     const popup=label.nextElementSibling
+     menu=()=>popup
+    }
+   }
   }else label.append(control)
   fields.set(control,{label,shell,menu})
   return label

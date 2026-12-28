@@ -4,18 +4,18 @@
  const logo=header.querySelector('.brand svg')
  const actions=header.querySelectorAll('.header-actions > *')
  const benchmarks=document.getElementById('benchmarks')
- const slope=0.0714 // --shape-slope: 7.14vw
- const projection=1/Math.hypot(1,slope)
+ const tokens=getComputedStyle(document.documentElement)
+ const slope=parseFloat(tokens.getPropertyValue('--shape-slope'))/100
+ const fade=parseFloat(tokens.getPropertyValue('--space-6'))
  function syncHeader(){
   const section=benchmarks.getBoundingClientRect()
   const bar=header.getBoundingClientRect()
-  const overlaps=section.top<bar.bottom+28 && section.bottom>bar.top
+  const overlaps=section.top<bar.bottom+fade && section.bottom>bar.top
   if(!overlaps){
    header.classList.remove('over-benchmarks','on-red')
    for(const action of actions)action.classList.remove('on-red')
    return
   }
-  // Project the left edge of the clipped section onto the gradient axis.
   const start=section.top-bar.top+innerWidth*slope
   const end=section.bottom-bar.top
   function overRed(element){
@@ -24,8 +24,8 @@
    return start<=center && center<end
   }
   const darkLogo=overRed(logo), darkActions=Array.from(actions,overRed)
-  header.style.setProperty('--red-start',start*projection+'px')
-  header.style.setProperty('--red-end',end*projection+'px')
+  header.style.setProperty('--red-top',section.top-bar.top+'px')
+  header.style.setProperty('--red-bottom',end+'px')
   header.classList.add('over-benchmarks')
   header.classList.toggle('on-red',darkLogo)
   actions.forEach((action,index)=>action.classList.toggle('on-red',darkActions[index]))

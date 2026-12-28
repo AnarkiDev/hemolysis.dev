@@ -1,4 +1,11 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hemolysis</title>
+<!doctype html><html lang="en" data-anarki-ui="0.7.1"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hemolysis — Interactive indicator charts</title>
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" type="image/png" sizes="16x16" href="identity/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="identity/favicon-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="identity/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="identity/apple-touch-icon.png">
+<link rel="manifest" href="identity/manifest.json">
+<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square.png">
 <link rel="canonical" href="https://hemolysis.dev/chart">
 <meta name="description" content="Try Hemolysis indicators on sample market data. Adjust periods, compare overlays and replay candles.">
 <meta property="og:type" content="website">
@@ -6,24 +13,25 @@
 <meta property="og:url" content="https://hemolysis.dev/chart">
 <meta property="og:title" content="Hemolysis — Interactive indicator charts">
 <meta property="og:description" content="Try Hemolysis indicators on sample market data. Adjust periods, compare overlays and replay candles.">
-<meta property="og:image" content="https://hemolysis.dev/hemolysis-share.png">
-<meta property="og:image:secure_url" content="https://hemolysis.dev/hemolysis-share.png">
+<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
+<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@AnarkiDeveloper">
 <meta name="twitter:title" content="Hemolysis — Interactive indicator charts">
 <meta name="twitter:description" content="Try Hemolysis indicators on sample market data. Adjust periods, compare overlays and replay candles.">
-<meta name="twitter:image" content="https://hemolysis.dev/hemolysis-share.png">
-<meta name="twitter:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
-<meta name="application-name" content="Hemolysis"><link rel="icon" href="anarki/mark.svg">
+<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta name="application-name" content="Hemolysis">
 <link rel="stylesheet" href="anarki/ui.css">
 <link rel="stylesheet" href="anarki/templates.css">
 <link rel="stylesheet" href="anarki/workspace.css">
 <link rel="stylesheet" href="anarki/fields.css">
 <link rel="stylesheet" href="anarki/forms.css">
+<script defer src="anarki/choices.js"></script>
 <script defer src="anarki/ui.js"></script>
 <script defer src="anarki/fields.js"></script>
 <body class="a-page a-form-black">
@@ -32,18 +40,18 @@
 <h1 class="a-display" aria-label="Hemolysis"><img src="anarki/mark.svg" alt=""><span class="split-logo"><span>HEMOLYSIS</span><span aria-hidden="true">HEMOLYSIS</span></span></h1>
 <span class="muted">Sample data</span>
 <nav aria-label="Workspace"><a id="guide" href="visual/index.html">Study guide ↗</a><a href="hemograph.html">Stream ↗</a><a href="/">Benchmarks ↗</a></nav>
-<button id="expand" title="Toggle full screen" aria-label="Toggle full screen"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6V1H6M10 1h5v5M1 10v5h5M10 15h5v-5"/></svg></button></header>
+<button class="a-button ghost" id="expand" title="Toggle full screen" aria-label="Toggle full screen"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6V1H6M10 1h5v5M1 10v5h5M10 15h5v-5"/></svg></button></header>
 <nav class="toolbar" aria-label="Chart controls">
 <label class="a-field"><span class="a-select-label">Market</span><span class="a-select"><select name="market" id="symbol" aria-label="Market"></select></span></label><div class="a-segments" role="group" aria-label="Interval" id="intervals"></div>
 <div class="group"><label class="a-field"><span class="a-select-label">Chart style</span><span class="a-select"><select name="style" id="style" aria-label="Chart style"><option value="candlestick">Candles</option><option value="hollow">Hollow</option><option value="ohlc-bars">OHLC bars</option><option value="volume-candles">Volume candles</option><option value="hlc">HLC</option><option value="high-low">High–low</option><option value="line">Line</option><option value="area">Area</option><option value="step">Step</option><option value="spline">Spline</option></select></span></label>
-<button id="volume" aria-pressed="true">Volume</button><button id="rsi" aria-pressed="false">RSI</button>
+<button class="a-button ghost" id="volume" aria-pressed="true">Volume</button><button class="a-button ghost" id="rsi" aria-pressed="false">RSI</button>
 <details id="overlay"><summary>+ Overlay</summary><form class="pop a-form-white"><label class="a-field"><span class="a-select-label">Type</span><span class="a-select"><select name="type" id="type"><option value="9">EMA</option><option value="26">SMA</option><option value="346">Bollinger</option><option value="study">Selected study</option></select></span></label><label class="a-field">Period<input required name="length" id="length" type="number" min="2" max="512" value="20"></label><button type="submit" class="a-button primary">Add to price chart</button><small id="issue"></small></form></details>
 </div>
-<div class="group"><button id="log" aria-pressed="false">Log</button><button id="flip" aria-pressed="false">Invert</button><button id="grid" aria-pressed="true">Grid</button></div>
-<div class="group push"><button id="multi" aria-pressed="false">⊞ 4 charts</button><button id="play" class="a-button primary">▶ Replay</button><button id="next" title="Advance one candle" aria-label="Advance one candle">▸|</button></div>
+<div class="group"><button class="a-button ghost" id="log" aria-pressed="false">Log</button><button class="a-button ghost" id="flip" aria-pressed="false">Invert</button><button class="a-button ghost" id="grid" aria-pressed="true">Grid</button></div>
+<div class="group push"><button class="a-button ghost" id="multi" aria-pressed="false">⊞ 4 charts</button><button id="play" class="a-button primary">▶ Replay</button><button class="a-button ghost" id="next" title="Advance one candle" aria-label="Advance one candle">▸|</button></div>
 </nav>
 <div id="failure" role="alert"></div><section id="plots"></section>
-<div class="bar"><button id="left" aria-label="Pan left">←</button><button id="right" aria-label="Pan right">→</button><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">＋</button><button id="reset">Reset</button><button id="latest">Latest ⇥</button><div id="indicators"></div><span class="push muted" id="range"></span></div>
+<div class="bar"><button class="a-button ghost" id="left" aria-label="Pan left">←</button><button class="a-button ghost" id="right" aria-label="Pan right">→</button><button class="a-button ghost" id="out" aria-label="Zoom out">−</button><button class="a-button ghost" id="in" aria-label="Zoom in">＋</button><button class="a-button ghost" id="reset">Reset</button><button class="a-button ghost" id="latest">Latest ⇥</button><div id="indicators"></div><span class="push muted" id="range"></span></div>
 <section id="studies"></section>
 <footer><span><b>Drag</b> to pan</span><span><b>Scroll or pinch</b> to zoom</span><span><b>Drag price axis</b> to stretch</span><span><b>Double-click</b> to reset</span><span class="push" id="clock"></span></footer>
 </main><script src="chart-1.js"></script></html>

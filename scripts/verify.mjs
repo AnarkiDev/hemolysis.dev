@@ -1,7 +1,7 @@
 // Confirm a checkout reached the production domains without inspecting private credentials.
 import { readFile, readdir } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { join } from 'node:path'
+import { join, extname } from 'node:path'
 import assert from 'node:assert/strict'
 
 const root = fileURLToPath(new URL('../public/', import.meta.url))
@@ -14,6 +14,7 @@ const targets = entries.filter(entry => entry.isFile()).map(entry => {
 })
 targets.push({path:join(root, 'index.html'), url:new URL('https://www.hemolysis.dev/')})
 const total = targets.length
+const identityTypes = {'.png':'image/png', '.svg':'image/svg+xml', '.json':'application/json'}
 let failures = 0
 
 async function checkFiles() {
@@ -30,6 +31,10 @@ async function checkFiles() {
       }
       const response = await fetch(url, {signal:AbortSignal.timeout(25000)})
       if (!response.ok) throw new Error('HTTP ' + response.status)
+      if (url.pathname.startsWith('/identity/')) {
+        const type = response.headers.get('content-type')?.split(';')[0].trim()
+        assert.equal(type, identityTypes[extname(path)], 'Unexpected identity asset type ' + type)
+      }
       if (!Buffer.from(await response.arrayBuffer()).equals(expected)) throw new Error('response differs from checkout')
     } catch (error) {
       console.error(url.href, error.message)
