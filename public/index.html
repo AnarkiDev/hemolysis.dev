@@ -58,7 +58,7 @@
 <p id="agent-prompt">Read https://hemolysis.dev/docs and inspect this app’s chart components. In the package that owns the charts, run:
 npm install https://hemolysis.dev
 
-Import @anarki/hemolysis and initialize createHemolysis() once per app or worker. Connect the catalog to the shared indicator picker across all compatible charts. Preserve the existing chart renderer, settings and interactions. Use each chart’s full, ordered OHLCV history with Unix seconds. Check requiredInputs(id, output) and show missing feeds. Keep warm-up gaps. Calculate on data or settings changes, including live updates, and align by timestamp. Keep each chart’s series separate and clean up on unmount. Test two charts with different symbols, pan, zoom and live updates. Run the project’s tests and build. Report any charts that could not be connected.</p>
+Import @anarki/hemolysis and initialize createHemolysis() once per app or worker. Connect the catalog to the shared indicator picker across all compatible charts. Preserve the existing chart renderer, settings and interactions. Use each chart’s full, ordered OHLCV history with Unix seconds. Check requiredInputs(id, output) and show missing feeds. Keep warm-up gaps. Restore saved presets with studioPreset. Pass visibleRange with an exclusive end for IDs 798 and 799 and recalculate these two studies on pan and zoom. Calculate on data or settings changes, including live updates, and align by timestamp. Keep each chart’s series separate and clean up on unmount. Test two charts with different symbols, pan, zoom and live updates. Run the project’s tests and build. Report any charts that could not be connected.</p>
 <button class="a-button secondary">Done</button>
 </form>
 </dialog>

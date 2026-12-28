@@ -10,13 +10,24 @@ const studies = JSON.parse(read('live/studyCatalog.json'))
 assert.equal(studies.length, 795)
 assert.equal(studies.flatMap(s => s.outputs).length, 1701)
 assert.ok(studies.every((s, i) => s.id === i+1 && s.inputs.every(key => columns.includes(key))))
-const wasm = read('studies.wasm')
+for (const [id, name, outputs] of [
+  [796, 'Configurable Line and Channel', ['Center', 'Upper', 'Lower']],
+  [797, 'Raw Traded Volume', ['Volume']],
+  [798, 'Visible Range Regression Channel', ['Fitted', 'Upper', 'Lower']],
+  [799, 'Visible Range Arithmetic Mean', ['Mean']]
+]) {
+  assert.equal(id, studies.length + 1)
+  studies.push({id, name, outputs, inputs: [], verification: outputs.map(() => 'studio')})
+}
+const wasm = read(process.argv[2] || 'studies.wasm')
+assert.ok(WebAssembly.Module.exports(new WebAssembly.Module(wasm)).some(e=>e.name==='hemolysis_studio'),
+  'Build with sdk/blood/studio.blood before packaging')
 assert.ok(WebAssembly.validate(wasm))
 const dest = resolve('results/releases')
 const staging = mkdtempSync(join(tmpdir(), 'hemolysis-pack-'))
 try {
   mkdirSync(dest, {recursive:true})
-  for (const name of ['package.json','README.md','index.js','index.d.ts'])
+  for (const name of ['package.json','README.md','index.js','options.js','index.d.ts'])
     copyFileSync(new URL(name,import.meta.url),join(staging,name))
   mkdirSync(join(staging,'licenses'))
   for (const name of ['PANDAS-TA','QUANTALIB','TA-LIB','WICKRA'])
