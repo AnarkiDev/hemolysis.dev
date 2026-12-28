@@ -1,0 +1,307 @@
+namespace studies;
+
+// The two sides of a rule share a signed output. Conflicting events cancel.
+priv fn sig_pair(up: bool, down: bool) -> f64 {
+    if up == down { 0.0 } else if up { 1.0 } else { -1.0 }
+}
+priv fn sig_flag(hit: bool) -> f64 { if hit { 1.0 } else { 0.0 } }
+priv fn sig_sign(v: f64) -> f64 { sig_pair(v>0.0,v<0.0) }
+priv fn sig_cross(a: f64, b: f64) -> f64 {
+    sig_pair(a<=0.0 && b>0.0,a>=0.0 && b<0.0)
+}
+priv fn sig_body(o: f64,c: f64,level: f64) -> f64 {
+    sig_pair(o<level && c>level,o>level && c<level)
+}
+priv fn sig_first(id: u64,p: u64) -> u64 {
+    match id {
+        814 | 815 | 816 | 817 => 0
+        857 | 865 | 866 | 868 | 869 => 2
+        858 | 867 => 1
+        855 | 856 | 870 | 874 | 875 | 876 => p+1
+        879 => p-1
+        871 => p+2
+        _ => if id<820 { 1 } else if id<830 { 2 } else { p }
+    }
+}
+
+priv fn sig_bar(id: u64,i: u64,o: [f64],h: [f64],l: [f64],c: [f64]) -> f64 {
+    let a=o[i]
+    let b=c[i]
+    let top=h[i]
+    let bottom=l[i]
+    let span=top-bottom
+    let body=abs(b-a)
+    let side=sig_sign(b-a)
+    if id==814 { return sig_pair(b==top,b==bottom) }
+    if id==815 { return sig_pair(2.0*(lo(a,b)-bottom)>span,2.0*(top-hi(a,b))>span) }
+    if id==816 { return side*sig_flag(body*4.0>=span*3.0) }
+    if id==817 { return sig_pair(4.0*(top-b)<=span,4.0*(b-bottom)<=span) }
+
+    let j=i-1
+    let up=h[j]
+    let dn=l[j]
+    let prev=c[j]
+    let mid=(up+dn)*0.5
+    let shift=(top+bottom)*0.5-mid
+    let inside=b>dn && b<up
+    let prior=abs(prev-o[j])
+    if id<820 {
+        match id {
+            800 => sig_pair(a>up,a<dn)
+            801 => sig_pair(bottom>up,top<dn)
+            802 => sig_pair(a<dn && top>=prev,a>up && bottom<=prev)
+            803 => sig_pair(a>up && b>a,a<dn && b<a)
+            804 => sig_pair(a<dn && inside,a>up && inside)
+            805 => sig_body(a,b,prev)
+            806 => sig_body(a,b,mid)
+            807 => {
+                let x=lo(prev,o[j])
+                let z=hi(prev,o[j])
+                if a>=x && a<=z { sig_pair(b>z,b<x) } else { 0.0 }
+            }
+            808 => sig_pair(inside && bottom<dn && top<=up,inside && top>up && bottom>=dn)
+            809 => sig_pair(bottom<dn && b>up,top>up && b<dn)
+            810 => sig_pair(top>up && bottom>dn,top<up && bottom<dn)
+            811 => sig_flag(top>up && bottom<dn)
+            812 => side*sig_flag(body>2.0*prior)
+            813 => sig_flag(body*2.0<prior)
+            818 => sig_pair(b>prev && shift<0.0,b<prev && shift>0.0)
+            _ => {
+                let overlap=lo(top,up)-hi(bottom,dn)
+                sig_sign(shift)*sig_flag(overlap>0.0 && 2.0*overlap<lo(span,up-dn))
+            }
+        }
+    } else {
+        let k=i-2
+        let hh=h[k]
+        let ll=l[k]
+        let d=b-prev
+        let last=prev-c[k]
+        let nested=up<hh && dn>ll
+        match id {
+            820 => sig_pair(dn<ll && dn<bottom,up>hh && up>top)
+            821 => sig_pair(nested && b>hh,nested && b<ll)
+            822 => sig_pair(up>hh && dn<ll && b>up,up>hh && dn<ll && b<dn)
+            823 => sig_pair(top>up && up>hh && bottom>dn && dn>ll,top<up && up<hh && bottom<dn && dn<ll)
+            824 => sig_pair(last<0.0 && b>c[k],last>0.0 && b<c[k])
+            825 => sig_pair(d>last && last>0.0,d<last && last<0.0)
+            826 => sig_pair(last>d && d>0.0,last<d && d<0.0)
+            827 => sig_pair(prev<ll && b>ll && b<hh,prev>hh && b<hh && b>ll)
+            828 => sig_pair(prev>hh && bottom<=hh && b>hh,prev<ll && top>=ll && b<ll)
+            _ => sig_flag(nested && top<up && bottom>dn)
+        }
+    }
+}
+
+priv fn sig_channel(id: u64,i: u64,p: u64,o: [f64],h: [f64],l: [f64],c: [f64],v: [f64]) -> f64 {
+    let upper=if id==836 || id==837 { highest(c,i-1,p) } else { highest(h,i-1,p) }
+    let lower=if id==836 || id==837 { lowest(c,i-1,p) } else { lowest(l,i-1,p) }
+    let a=o[i]
+    let b=c[i]
+    let escape=sig_pair(b>upper,b<lower)
+    let inside=b>lower && b<upper
+    match id {
+        830 => escape
+        831 => sig_pair(inside && l[i]<lower && h[i]<=upper,inside && h[i]>upper && l[i]>=lower)
+        832 => sig_pair(a>upper,a<lower)
+        833 => sig_body(a,b,(upper+lower)*0.5)
+        834 => {
+            let width=(upper-lower)/5.0
+            sig_pair(b<=upper && b>=upper-width,b>=lower && b<=lower+width)
+        }
+        835 => sig_flag(h[i]>upper && l[i]<lower)
+        836 => escape*sig_flag(a>=lower && a<=upper)
+        837 => sig_pair(inside && a<lower,inside && a>upper)
+        838 => escape*sig_flag(v[i]>sig_mean(v,i-1,p))
+        _ => escape*sig_flag(h[i]-l[i]<h[i-1]-l[i-1])
+    }
+}
+
+// Express the mean relative to the newest close so a flat series
+// (including a fractional price) stays exactly on its own mean.
+priv fn sig_mean(x: [f64],i: u64,p: u64) -> f64 {
+    let displacement: f64=0.0
+    for j in i+1-p..i { displacement+=x[j]-x[i] }
+    x[i]+displacement/p.to_f64()
+}
+
+priv fn sig_average(id: u64,i: u64,p: u64,o: [f64],h: [f64],l: [f64],c: [f64],v: [f64]) -> f64 {
+    let a=o[i]
+    let b=c[i]
+    let m=sig_mean(c,i-1,p)
+    let count=p.to_f64()
+    if id==840 { return sig_body(a,b,m) }
+    if id==841 { return sig_pair(a>m && b>m && l[i]<=m,a<m && b<m && h[i]>=m) }
+    if id==842 { return sig_pair(l[i]>m,h[i]<m) }
+    if id==843 { return sig_cross(c[i-1]-m,b-sig_mean(c,i,p)) }
+    if id==844 {
+        let fast=p/2
+        return sig_cross(sig_mean(c,i-1,fast)-m,sig_mean(c,i,fast)-sig_mean(c,i,p))
+    }
+    if id==845 || id==846 {
+        let width=2.0*sd(c,i-1,p)
+        if id==845 { return sig_pair(b>m+width,b<m-width) }
+        let inside=b>m-width && b<m+width
+        return sig_pair(inside && a<m-width,inside && a>m+width)
+    }
+    let numerator: f64=0.0
+    let denominator: f64=0.0
+    let center=(count-1.0)*0.5
+    for j in i-p..i {
+        let k=(j-(i-p)).to_f64()
+        if id==849 {
+            let t=k-center
+            numerator+=t*(c[j]-m)
+            denominator+=t*t
+        } else {
+            let weight=if id==847 { k+1.0 } else { v[j] }
+            numerator+=weight*c[j]
+            denominator+=weight
+        }
+    }
+    if denominator==0.0 { return 0.0 }
+    let value=numerator/denominator
+    if id==849 { return sig_body(a,b,m+(count-center)*value) }
+    if id==881 { return sig_pair(b>m && b<value,b<m && b>value) }
+    sig_body(a,b,value)
+}
+
+priv fn sig_extent(id: u64,i: u64,o: [f64],h: [f64],l: [f64],c: [f64]) -> f64 {
+    if id==852 { return abs(c[i]-o[i]) }
+    if id==855 || id==856 { return hi(h[i],c[i-1])-lo(l[i],c[i-1]) }
+    if id==874 || id==875 { return abs(c[i]-c[i-1]) }
+    h[i]-l[i]
+}
+
+priv fn sig_range(id: u64,i: u64,p: u64,o: [f64],h: [f64],l: [f64],c: [f64]) -> f64 {
+    let r=h[i]-l[i]
+    let prev=h[i-1]-l[i-1]
+    if id==857 {
+        let before=h[i-2]-l[i-2]
+        return sig_pair(r>prev && prev>before,r<prev && prev<before)
+    }
+    if id==858 {
+        return sig_sign(c[i]-o[i])*sig_flag(prev>0.0 && r>0.0 && abs(c[i]-o[i])*prev>abs(c[i-1]-o[i-1])*r)
+    }
+    let now=sig_extent(id,i,o,h,l,c)
+    let total: f64=0.0
+    let record=sig_extent(id,i-1,o,h,l,c)
+    for j in i-p..i {
+        let value=sig_extent(id,j,o,h,l,c)
+        record=if id==851 { lo(record,value) } else { hi(record,value) }
+        total+=value
+    }
+    let mean=total/p.to_f64()
+    let move_sign=sig_sign(c[i]-c[i-1])
+    match id {
+        850 => sig_flag(now>record)
+        851 => sig_flag(now<record)
+        852 => sig_sign(c[i]-o[i])*sig_flag(now>record)
+        853 | 855 => sig_flag(now>2.0*mean)
+        854 | 856 => sig_flag(2.0*now<mean)
+        859 => move_sign*sig_flag(abs(c[i]-c[i-1])>mean)
+        874 => move_sign*sig_flag(now>record)
+        _ => move_sign*sig_flag(now>2.0*mean)
+    }
+}
+
+priv fn sig_volume(id: u64,i: u64,p: u64,h: [f64],l: [f64],c: [f64],v: [f64]) -> f64 {
+    let a=v[i]
+    let b=v[i-1]
+    if id==860 { return sig_flag(a>highest(v,i-1,p)) }
+    if id==861 { return sig_flag(a<lowest(v,i-1,p)) }
+    if id==862 { return sig_flag(a>2.0*sig_mean(v,i-1,p)) }
+    if id==863 { return sig_flag(a*2.0<sig_mean(v,i-1,p)) }
+    if id==864 { return sig_cross(b-sig_mean(v,i-1,p),a-sig_mean(v,i,p)) }
+    if id==867 {
+        let change=(h[i]-l[i])-(h[i-1]-l[i-1])
+        return sig_pair(a>b && change<0.0,a<b && change>0.0)
+    }
+    let rising=a>b && b>v[i-2]
+    let falling=a<b && b<v[i-2]
+    if id==865 { return sig_pair(rising,falling) }
+    let d=sig_sign(c[i]-c[i-1])
+    let last=sig_sign(c[i-1]-c[i-2])
+    if id==866 { return d*sig_flag(b>a && b>v[i-2] && d == -last) }
+    d*sig_flag(d==last && (if id==868 { rising } else { falling }))
+}
+
+priv fn sig_momentum(id: u64,i: u64,p: u64,h: [f64],l: [f64],c: [f64],v: [f64]) -> f64 {
+    if id==879 {
+        let pressure: f64=0.0
+        for j in i+1-p..=i {
+            pressure+=div(v[j]*(2.0*c[j]-h[j]-l[j]),h[j]-l[j])
+        }
+        return sig_sign(pressure)
+    }
+    let net=c[i]-c[i-p]
+    if id==870 || id==871 {
+        let prev=c[i-1]-c[i-1-p]
+        if id==870 { return sig_cross(prev,net) }
+        return sig_cross(prev-(c[i-2]-c[i-2-p]),net-prev)
+    }
+    let pos: u64=0
+    let neg: u64=0
+    let flow: f64=0.0
+    let distance: f64=0.0
+    let end=if id==876 { i-1 } else { i }
+    for j in end-p+1..=end {
+        let change=c[j]-c[j-1]
+        if change>0.0 { pos+=1; flow+=v[j] }
+        if change<0.0 { neg+=1; flow-=v[j] }
+        distance+=abs(change)
+    }
+    match id {
+        872 => sig_pair(pos*2>p,neg*2>p)
+        873 => sig_pair(pos==p,neg==p)
+        876 => sig_pair(neg*2>p && c[i]>c[i-1],pos*2>p && c[i]<c[i-1])
+        877 => sig_sign(flow)
+        878 => sig_pair(net>0.0 && flow<0.0,net<0.0 && flow>0.0)
+        _ => sig_sign(net)*sig_flag(4.0*abs(net)>3.0*distance)
+    }
+}
+
+// Same column order as hemolysis_output. A missing history is a gap,
+// distinct from a valid observation on which the rule did not fire.
+@export("hemolysis_signal")
+pub fn signal_output(code: u32,channel: u32,period: u32,x: [f64],mut y: [f64]) -> u32 {
+    let id=code.to_u64()
+    let p=period.to_u64()
+    let n=y.len()
+    if id<800 || id>881 || channel!=0 || p<2 || p>512 || n==0 || x.len()!=40*n { return 0 }
+    let o=x[0..n]
+    let h=x[n..2*n]
+    let l=x[2*n..3*n]
+    let c=x[3*n..4*n]
+    let v=x[4*n..5*n]
+    let first=std.num.min(n,sig_first(id,p))
+    for i in 0..first { y[i]=std.f64.NAN }
+    for i in first..n {
+        let result=if id<830 { sig_bar(id,i,o,h,l,c) }
+        else if id<840 { sig_channel(id,i,p,o,h,l,c,v) }
+        else if id<850 || id==881 { sig_average(id,i,p,o,h,l,c,v) }
+        else if id<860 || id==874 || id==875 { sig_range(id,i,p,o,h,l,c) }
+        else if id<870 { sig_volume(id,i,p,h,l,c,v) }
+        else { sig_momentum(id,i,p,h,l,c,v) }
+        y[i]=if result==0.0 { 0.0 } else { result }
+    }
+    1
+}
+
+test "signal bounds, signed gaps and a delayed pivot" {
+    let x: [f64;120]=[0.0;120]
+    let y: [f64;3]=[0.0;3]
+    x[0]=10.0; x[1]=7.0; x[2]=13.0
+    x[3]=11.0; x[4]=9.0; x[5]=14.0
+    x[6]=9.0; x[7]=6.0; x[8]=10.0
+    x[9]=10.0; x[10]=8.0; x[11]=11.0
+    assert signal_output(800,0,14,x,mut y)==1
+    assert std.f64.is_nan(y[0]) && y[1]== -1.0 && y[2]==1.0
+    assert signal_output(820,0,14,x,mut y)==1
+    assert std.f64.is_nan(y[1]) && y[2]==1.0
+    for id in 800..882 { assert signal_output(id.to_u32(),0,2,x,mut y)==1 }
+    assert signal_output(799,0,14,x,mut y)==0
+    assert signal_output(882,0,14,x,mut y)==0
+    assert signal_output(800,1,14,x,mut y)==0
+    assert signal_output(800,0,14,x[0..119],mut y)==0
+}

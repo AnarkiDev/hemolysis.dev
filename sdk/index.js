@@ -8,6 +8,11 @@ export const catalog = Object.freeze(studies.map(study => {
   return Object.freeze(study)
 }))
 
+// The original signal category is contiguous but the Studio studies sit
+// between it and the new rules. Keep every previously assigned ID intact.
+export const signalStudies = Object.freeze(catalog.filter(({id}) =>
+  (id >= 694 && id <= 711) || (id >= 800 && id <= 881)))
+
 // A subset of the outputs of these studies can run without the other feeds.
 const perOutput = {
   479: [['bidQty', 'askQty']],
@@ -38,7 +43,7 @@ export async function createHemolysis() {
     if (!Array.isArray(bars)) throw new TypeError('Expected an array of bars')
     const n = bars.length
     const { period, args } = parameters(options, n)
-    const single = id >= 796
+    const single = id >= 796 && id <= 799
     const columns = single ? 1 : fields.length
     if (!n) return new Float64Array()
     const size = (columns + 1) * n * 8
@@ -76,7 +81,9 @@ export async function createHemolysis() {
         }
       }
       const result = ptr + input.byteLength
-      const ok = args
+      const ok = id >= 800
+        ? e.hemolysis_signal(id, output, period, ptr, input.length, result, n)
+        : args
         ? e.hemolysis_studio(id, output, period, ...args, ptr, input.length, result, n)
         : e.hemolysis_output(id, output, period, ptr, input.length, result, n)
       if (!ok)

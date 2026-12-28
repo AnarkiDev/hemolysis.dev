@@ -2,9 +2,9 @@
 
 [Installation and chart integration](https://hemolysis.dev/docs) · [Study guide](https://hemolysis.dev/visual/)
 
-Run `npm install https://hemolysis.dev` in the JS or TS app. This ES module includes the Blood WebAssembly engine, types, 799 studies and 1,709 outputs. No runtime network requests or install scripts.
+Run `npm install https://hemolysis.dev` in the JS or TS app. This ES module includes the Blood WebAssembly engine, types, 881 studies and 1,791 outputs. No runtime network requests or install scripts.
 
-Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.2.1.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
+Run the domain command again to upgrade, then review and commit the updated lockfile. For reproducible CI installs, pin the archive with `npm install https://hemolysis.dev/releases/hemolysis-0.3.0.tgz`. If a proxy strips npm headers, use `npm install https://hemolysis.dev/latest.tgz`.
 
 ```js
 import { createHemolysis, catalog, requiredInputs } from '@anarki/hemolysis'
@@ -20,6 +20,20 @@ Initialize once per app or worker. Call the shared function for each chart with 
 Bars have numeric time (Unix seconds), open, high, low, close and volume. Add numeric fields from `requiredInputs(id, output)` at each timestamp. Inspect `catalog` for names and output order. Optional period, weight and anchor fields default to the selected period, 1 and 0. The standard period is 2–512 (default 14), output is zero-based (default 0).
 
 `engine.calculate(bars, options)` returns a Float64Array. `engine.series(bars, options)` returns {time, value} or {time} for gaps. Keep gaps, including warm-up. Study 689 can revise past values. Check [study exceptions](https://hemolysis.dev/study-review.csv) before relying on library equivalence. Third-party notices are in licenses/.
+
+## Signals and comparison functions in 0.3.0
+
+Import `signalStudies` to enumerate 100 studies with 106 outputs. IDs 694–711 retain their original semantics and input requirements. IDs 800–881 are 82 new OHLCV rules implemented in Blood. Each produces one output. Read `description` and `firstValid` on each new catalog entry for the exact rule and zero-based warm-up boundary. Here p is the requested period, default 14. Fixed-length rules ignore p.
+
+```js
+import { createHemolysis, signalStudies } from '@anarki/hemolysis'
+
+const engine = await createHemolysis()
+const swing = signalStudies.find(study => study.id === 820)
+const flags = engine.series(bars, { id: swing.id })
+```
+
+A Flag is 1 when true and 0 otherwise. A Direction is +1 or −1 as defined in the rule, or 0 when neither side or both sides apply. Signs can describe volume or volatility as well as price. Strict crosses exclude equality unless the definition says otherwise. Missing history returns NaN in calculate and a timestamp without a value in series. A prior window excludes the current bar. Confirmations appear on the confirming bar. Changes to an unfinished candle can change its own signal. These are condition detectors, with no claims about trading performance.
 
 ## Recursive least squares in 0.2.1
 

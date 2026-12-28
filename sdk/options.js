@@ -86,7 +86,7 @@ export function parameters(options, n) {
   if (id !== 796) {
     if (['inputFilter', 'smoothing', 'center', 'spread', 'width'].some(k => options[k] !== undefined))
       throw new RangeError('Recipe options require study 796')
-    if (id < 796 && period <= 512 && deviation === 'population' && warmup === 'native')
+    if ((id < 796 || id >= 800) && period <= 512 && deviation === 'population' && warmup === 'native')
       return { period }
     return { period, args: [0, 5, 0, Number(deviation === 'sample'), 2, start, end] }
   }

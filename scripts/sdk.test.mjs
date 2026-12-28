@@ -26,8 +26,8 @@ const values = (rows,options) => Array.from(h.calculate(rows,options))
 test('the installed SDK matches its tracked implementation and preserves prior releases outside the RLS correction', async () => {
   for (const name of ['index.js','options.js','index.d.ts','README.md','package.json'])
     assert.deepEqual(readFileSync(join(dir,'package',name)),readFileSync('sdk/'+name))
-  assert.equal(catalog.length,799)
-  assert.equal(catalog.flatMap(s=>s.outputs).length,1709)
+  assert.equal(catalog.length,881)
+  assert.equal(catalog.flatMap(s=>s.outputs).length,1791)
   const rows = sample.slice(0,512).map(({time,...rest})=>({
     ...rest, time:1700000000+time*3600, benchmark:0.6+time/5000, period:14, weight:1, anchor:0,
     advances:12, declines:8, upVol:100, downVol:80, highs:5, lows:4, bullish:10, universe:20,
@@ -36,7 +36,7 @@ test('the installed SDK matches its tracked implementation and preserves prior r
     futures:rest.close+0.005, reserves:900, longLiq:11, shortLiq:10, longs:12, shorts:10,
     sell:45, bucket:400, bidDepth2:44, askDepth2:47
   }))
-  for (const [version, studies, count] of [['0.1.0',795,1701], ['0.2.0',799,1709]]) {
+  for (const [version, studies, count] of [['0.1.0',795,1701], ['0.2.0',799,1709], ['0.2.1',799,1709]]) {
     const previous = await load(unpack('public/releases/hemolysis-'+version+'.tgz'))
     const old = await previous.createHemolysis()
     assert.deepEqual(catalog.slice(0,studies),previous.catalog)
@@ -46,7 +46,7 @@ test('the installed SDK matches its tracked implementation and preserves prior r
         const options = {id,output}
         const actual = h.calculate(rows,options)
         const expected = old.calculate(rows,options)
-        if (id === 141 && output === 0) {
+        if (version !== '0.2.1' && id === 141 && output === 0) {
           // The old recursion is accurate on this low-price fixture.
           assert.equal(actual.length, expected.length)
           assert.ok(actual.every((v,i) => Math.abs(v-expected[i]) < 1e-10))

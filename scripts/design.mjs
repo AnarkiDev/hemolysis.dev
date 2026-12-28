@@ -21,7 +21,7 @@ assert.equal(manifest.name,'Hemolysis')
 for (const key of ['start_url','scope']) assert.equal(new URL(manifest[key],manifestURL).href,origin+'/')
 const icons = new Map([
   ['favicon-16.png',16],['favicon-32.png',32],['apple-touch-icon.png',180],
-  ['hemolysis-macd.png',1200],['hemolysis-square.png',1080]
+  ['hemolysis-macd-030.png',1200],['hemolysis-square-030.png',1080]
 ])
 for (const [size,purpose] of [[192,'any'],[512,'any'],[512,'maskable']]) {
   const icon = manifest.icons.find(i=>i.sizes===size+'x'+size && (i.purpose||'any')===purpose)
@@ -63,7 +63,7 @@ for (const [file,path] of [['index','/'],['docs','/docs'],['chart','/chart'],['h
     if(url.hash) assert.ok(destination.includes('id="'+url.hash.slice(1)+'"'),file+' → '+href)
   }
   const links=[...head.matchAll(/<link [^>]*href="([^"]+)"/g)].map(m=>new URL(m[1],origin+path).href)
-  for(const name of ['favicon.svg','favicon-16.png','favicon-32.png','apple-touch-icon.png','manifest.json','hemolysis-square.png'])
+  for(const name of ['favicon.svg','favicon-16.png','favicon-32.png','apple-touch-icon.png','manifest.json','hemolysis-square-030.png'])
     assert.ok(links.includes(origin+'/identity/'+name),file+' '+name)
   const title=head.match(/<title>(.+?)<\/title>/)[1]
   assert.match(title,/^Hemolysis — /)
@@ -71,7 +71,7 @@ for (const [file,path] of [['index','/'],['docs','/docs'],['chart','/chart'],['h
   const tags=Object.fromEntries([...head.matchAll(/<meta (?:name|property)="([^"]+)" content="([^"]+)"/g)].map(m=>[m[1],m[2]]))
   assert.equal(tags['og:title'],title)
   assert.equal(tags['og:description'],tags.description)
-  assert.equal(tags['og:image'],origin+'/identity/hemolysis-macd.png')
+  assert.equal(tags['og:image'],origin+'/identity/hemolysis-macd-030.png')
   assert.match(tags['og:image:alt'],/Hemolysis.+MACD/)
   for(const key of ['title','description','image','image:alt'])assert.equal(tags['twitter:'+key],tags['og:'+key])
 }

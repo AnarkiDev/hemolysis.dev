@@ -1,6 +1,6 @@
 {
   "name": "@anarki/hemolysis",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
   "description": "Hemolysis technical indicators for JavaScript and TypeScript charts, compiled from Blood to WebAssembly",
   "homepage": "https://hemolysis.dev/docs",

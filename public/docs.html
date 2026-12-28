@@ -9,26 +9,26 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="identity/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="identity/apple-touch-icon.png">
 <link rel="manifest" href="identity/manifest.json">
-<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square.png">
+<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square-030.png">
 <link rel="canonical" href="https://hemolysis.dev/docs">
-<meta name="description" content="Install 799 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta name="description" content="Install 881 studies in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hemolysis">
 <meta property="og:url" content="https://hemolysis.dev/docs">
 <meta property="og:title" content="Hemolysis — Install Hemolysis">
-<meta property="og:description" content="Install 799 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
-<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
-<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta property="og:description" content="Install 881 studies in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
+<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 881 studies including 100 signals built with Blood.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@AnarkiDeveloper">
 <meta name="twitter:title" content="Hemolysis — Install Hemolysis">
-<meta name="twitter:description" content="Install 799 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
-<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
-<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta name="twitter:description" content="Install 881 studies in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
+<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 881 studies including 100 signals built with Blood.">
 
 
 <link rel="stylesheet" href="anarki/ui.css">
@@ -55,9 +55,9 @@
 <a href="#install">Install</a><a href="#charts">All charts</a><a href="#inputs">Inputs</a><a href="#outputs">Outputs</a><a href="#errors">Troubleshooting</a>
 </div>
 <div class="stack" id="install">
-<div class="kicker">Developer guide / v0.2.1</div>
+<div class="kicker">Developer guide / v0.3.0</div>
 <h1 class="a-display">Install Hemolysis</h1>
-<p>Use 799 indicators in your JavaScript or TypeScript charts. Run the command in the folder with your app’s <code>package.json</code>, or copy the agent prompt to have an agent connect every chart.</p>
+<p>Use 881 studies, including 100 signal and comparison studies, in your JavaScript or TypeScript charts. Run the command in the folder with your app’s <code>package.json</code>, or copy the agent prompt to have an agent connect every chart.</p>
 <div class="codebox">
 <div class="between">
 <div class="a-segments" role="group" aria-label="Installation instructions">
@@ -78,8 +78,8 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 <p>Run the domain command again to upgrade to the latest stable SDK. Review and commit the updated lockfile. Existing installs stay on their current version until you upgrade.</p>
 <p>For reproducible builds, pin a release. When the latest archive changes, <code>npm ci</code> can reject it because the lockfile still has the previous integrity hash.</p>
 <div class="codebox">
-<div class="between"><span class="endpoint">Pin v0.2.1</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
-<pre id="pinned">npm install https://hemolysis.dev/releases/hemolysis-0.2.1.tgz</pre>
+<div class="between"><span class="endpoint">Pin v0.3.0</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
+<pre id="pinned">npm install https://hemolysis.dev/releases/hemolysis-0.3.0.tgz</pre>
 </div>
 <p>If a proxy strips npm’s request headers and you get HTML, install the latest archive directly.</p>
 <div class="codebox">
@@ -126,8 +126,8 @@ export function updateIndicator(line, bars,
 <h2 class="a-section">Inputs</h2>
 <div class="stack">
 <div class="lineitem"><code>bars</code><span>Array</span></div>
-<p>For studies 1–795, each bar needs finite numbers for <code>time</code>, <code>open</code>, <code>high</code>, <code>low</code>, <code>close</code> and <code>volume</code>. Use unique, increasing Unix timestamps in seconds. Convert milliseconds by dividing by 1,000.</p>
-<div class="lineitem"><code>id</code><span>1–799</span></div>
+<p>For studies 1–795 and 800–881, each bar needs finite numbers for <code>time</code>, <code>open</code>, <code>high</code>, <code>low</code>, <code>close</code> and <code>volume</code>. Use unique, increasing Unix timestamps in seconds. Convert milliseconds by dividing by 1,000.</p>
+<div class="lineitem"><code>id</code><span>1–881</span></div>
 <p>Import <code>catalog</code> for your study picker. Each entry has an ID, a name and a list of outputs. Try 26 for SMA, 173 for RSI or 346 for Bollinger Bands.</p>
 <div class="lineitem"><code>period</code><span>2–512 · default 14</span></div>
 <p>Choose a whole number of bars. Studies 6, 9, 26, 37 and 346 accept up to 1,000 bars. Study 142 supports <code>warmup: 'full'</code> to hide partial windows. Some studies use fixed windows. Optional per-bar fields <code>period</code>, <code>weight</code> and <code>anchor</code> default to the selected period, 1 and 0.</p>
@@ -155,7 +155,9 @@ const [center, upper, lower] = [0, 1, 2].map(output =&gt;
 <div class="lineitem"><code>798 / 799</code><span>Visible range</span></div>
 <p>Pass time and close. Study 798 returns a fitted line and upper and lower bands two residual standard errors away. Study 799 repeats the mean. Both use the entire history unless you supply a range.</p>
 <p>Use <code>visibleRange: { start: 100, end: 147 }</code> for bars 100 through 146. Results outside that window are gaps. There is no 512-bar limit on a viewport.</p>
-<a href="visual/index.html">Browse the original 795 studies ↗</a>
+<div class="lineitem"><code>800–881</code><span>Signals</span></div>
+<p>Import <code>signalStudies</code> for <a href="visual/index.html#signals">all 100 signal and comparison studies</a>, including IDs 694–711. The 82 new rules need only OHLCV bars with timestamps. A flag is 1 when true. A direction is +1 or −1 as explained in the study description. Zero means no event. Warm-up bars are gaps.</p>
+<a href="visual/index.html">Browse all 881 studies ↗</a>
 </div>
 </section>
 <section class="chapter split" id="outputs">
@@ -165,7 +167,7 @@ const [center, upper, lower] = [0, 1, 2].map(output =&gt;
 <p>Returns one <code>{ time, value }</code> point per bar. Gaps contain only <code>{ time }</code>. Map gaps to your renderer’s empty-point format and keep the original timestamps.</p>
 <div class="lineitem"><code>engine.calculate(bars, options)</code></div>
 <p>Returns a <code>Float64Array</code> aligned to the input. Treat non-finite values as gaps. Each result is an independent copy, so the next chart can reuse the same engine.</p>
-<p>Check the reference conventions before comparing the 1,709 outputs with other libraries. Study 689 can revise past values when a new bar arrives.</p>
+<p>Check the reference conventions before comparing the 1,791 outputs with other libraries. Study 689 can revise past values when a new bar arrives.</p>
 <a href="study-review.csv">Download study review ↓</a>
 </div>
 </section>
@@ -179,5 +181,5 @@ const [center, upper, lower] = [0, 1, 2].map(output =&gt;
 </div>
 </section>
 </main>
-<footer class="wrap base"><a href="/">Hemolysis</a><a href="releases/hemolysis-0.2.1.tgz" download>Package v0.2.1 ↓</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap base"><a href="/">Hemolysis</a><a href="releases/hemolysis-0.3.0.tgz" download>Package v0.3.0 ↓</a><a href="#top">Back to top ↑</a></footer>
 </body></html>

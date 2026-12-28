@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 import { strict as assert } from 'node:assert'
+import { signals } from './signals.mjs'
 const { columns } = await import(pathToFileURL(resolve('bench/fixture.mjs')))
 const studies = JSON.parse(read('live/studyCatalog.json'))
 assert.equal(studies.length, 795)
@@ -19,9 +20,15 @@ for (const [id, name, outputs] of [
   assert.equal(id, studies.length + 1)
   studies.push({id, name, outputs, inputs: [], verification: outputs.map(() => 'studio')})
 }
+assert.equal(signals.length,82)
+for (const signal of signals) {
+  assert.equal(signal.id, studies.length+1)
+  studies.push(signal)
+}
 const wasm = read(process.argv[2] || 'studies.wasm')
 assert.ok(WebAssembly.Module.exports(new WebAssembly.Module(wasm)).some(e=>e.name==='hemolysis_studio'),
   'Build with sdk/blood/studio.blood before packaging')
+assert.ok(WebAssembly.Module.exports(new WebAssembly.Module(wasm)).some(e=>e.name==='hemolysis_signal'))
 assert.ok(WebAssembly.validate(wasm))
 const dest = resolve('results/releases')
 const staging = mkdtempSync(join(tmpdir(), 'hemolysis-pack-'))
@@ -45,6 +52,7 @@ try {
   if (existsSync(published) && !read(published).equals(packed))
     throw new Error('Already published ' + release + '. Bump the SDK version before repacking.')
   writeFileSync(join(dest,release),packed)
+  writeFileSync('live/additional.json',JSON.stringify(studies.slice(795),null,2)+'\n')
   console.log(release)
 } finally {
   rmSync(staging,{recursive:true,force:true})

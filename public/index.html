@@ -2,33 +2,33 @@
 <html lang="en" data-anarki-ui="0.8.0">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hemolysis — 795 technical indicators built with Blood</title>
+<title>Hemolysis — 881 studies including 100 signals built with Blood</title>
 <meta name="theme-color" content="#0c0c0c">
 <link rel="icon" type="image/png" sizes="16x16" href="identity/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="identity/favicon-32.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="identity/favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="identity/apple-touch-icon.png">
 <link rel="manifest" href="identity/manifest.json">
-<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square.png">
+<link rel="alternate" type="image/png" title="Hemolysis square thumbnail" href="identity/hemolysis-square-030.png">
 <link rel="canonical" href="https://hemolysis.dev/">
-<meta name="description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
+<meta name="description" content="Explore 881 studies on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hemolysis">
 <meta property="og:url" content="https://hemolysis.dev/">
-<meta property="og:title" content="Hemolysis — 795 technical indicators built with Blood">
-<meta property="og:description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
-<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
-<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd.png">
+<meta property="og:title" content="Hemolysis — 881 studies including 100 signals built with Blood">
+<meta property="og:description" content="Explore 881 studies on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
+<meta property="og:image" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
+<meta property="og:image:secure_url" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta property="og:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 881 studies including 100 signals built with Blood.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@AnarkiDeveloper">
-<meta name="twitter:title" content="Hemolysis — 795 technical indicators built with Blood">
-<meta name="twitter:description" content="Explore 795 indicators on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
-<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd.png">
-<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 795 technical indicators built with Blood.">
+<meta name="twitter:title" content="Hemolysis — 881 studies including 100 signals built with Blood">
+<meta name="twitter:description" content="Explore 881 studies on a simulated live chart. Compare calculation times, chart redraws and numerical results against reference libraries.">
+<meta name="twitter:image" content="https://hemolysis.dev/identity/hemolysis-macd-030.png">
+<meta name="twitter:image:alt" content="The Hemolysis mark and wordmark above a red and white MACD chart. 881 studies including 100 signals built with Blood.">
 <meta name="application-name" content="Hemolysis">
 <link rel="stylesheet" href="anarki/ui.css">
 <link rel="stylesheet" href="anarki/product.css">
@@ -67,7 +67,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 <main>
 <section class="hero">
 <h1 class="a-display" aria-label="Hemolysis"><span>HEMOLYSIS</span><span aria-hidden="true">HEMOLYSIS</span></h1>
-<div class="intro"><p>795 technical indicators built with <a href="https://blood-lang.org/">Blood</a></p>
+<div class="intro"><p>881 studies, including 100 signals, built with <a href="https://blood-lang.org/">Blood</a></p>
 <a class="a-button primary" href="#benchmarks">See benchmarks</a></div>
 </section>
 <section id="charts" aria-label="Indicator explorer">
@@ -80,7 +80,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 <p>Mean of the last <b id="samples">0</b> updates to the selected study in this browser. Study time includes input preparation, Blood calculation and indicator drawing. Tick time also includes chart updates and frame scheduling. Both end before screen presentation. The benchmarks below use a separate fixed sample.</p>
 </details>
 <div class="controls">
-<label class="a-choice" title="Show each of the 795 indicators for three seconds"><input id="rotate" role="switch" type="checkbox" checked>Auto switch</label>
+<label class="a-choice" title="Show each of the 881 studies for three seconds"><input id="rotate" role="switch" type="checkbox" checked>Auto switch</label>
 <button class="a-button ghost" id="advance-study" aria-label="Next indicator" title="Next indicator"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 5l10 6-10 6zM17 4v14"/></svg>Next</button>
 <button id="play-market" class="a-button secondary" aria-controls="market">Pause</button>
 <button class="a-button ghost" id="expand" aria-controls="frame" aria-label="Expand chart" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button>
@@ -121,7 +121,7 @@ Import @anarki/hemolysis and initialize createHemolysis() once per app or worker
 </div>
 <details class="method"><summary id="method"></summary>
 <p>Paired calculation tests use identical synthetic inputs and preallocated buffers. Each result is the median of 11 batches of 16 calls after five warmups. Each TA-Lib function runs once per call. Blood combines mapped lines when the engine advertises an exact shared calculation. Other functions request each mapped line separately. Every bar must match within the numerical test tolerance, including gaps. Multi-output comparisons cover the entire named function even when one line is selected. Unpaired outputs have no TA-Lib comparison.</p>
-<p>Every output has a native Blood control. Individual native times use 11 batches of four calls after five warmups. Only functions with corresponding TA-Lib outputs have a TA-Lib comparison. The chart runs Blood Wasm. Speedup divides previous by current Wasm time for the same output over 4,096 bars. Below 1× means slower. Both builds alternate over 11 batches. The chart columns measure one output at a time from selection through the next animation frame with the study drawn. These 11 warmed samples include input preparation and canvas commands, with Chromium’s frame limit disabled. They exclude screen presentation. Redraw forces recalculation. Reused validates unchanged inputs and redraws saved values. The streaming sample uses a separate simulated feed.</p>
+<p>Every output has a native Blood control. Studies 796–881 were measured separately on the same synthetic feed at period 14. They have no prior build comparison. Native checked means that all 4,096 values agreed with the native Blood build. Individual native times use 11 batches of four calls after five warmups. Only functions with corresponding TA-Lib outputs have a TA-Lib comparison. The chart runs Blood Wasm. Speedup divides previous by current Wasm time for the same output over 4,096 bars. Below 1× means slower. Both builds alternate over 11 batches. The chart columns measure one output at a time from selection through the next animation frame with the study drawn. These 11 warmed samples include input preparation and canvas commands, with Chromium’s frame limit disabled. They exclude screen presentation. Redraw forces recalculation. Reused validates unchanged inputs and redraws saved values. The streaming sample uses a separate simulated feed.</p>
 <p>Test current view reuses results only if all inputs match. It measures all selected lines together, including any enabled study overlay, using this browser’s frame scheduling and the current settings. It cannot establish a rendering speedup over another chart engine.</p>
 
 <a download href="benchmarks.csv">Download results ↓</a></details></div>

@@ -15,6 +15,9 @@ export interface Study {
   readonly name: string
   readonly outputs: readonly string[]
   readonly inputs: readonly string[]
+  /** Study IDs 800–881. First valid zero-based index as a function of period p. */
+  readonly firstValid?: string
+  readonly description?: string
   readonly verification: readonly string[]
 }
 export const studioChoices: {
@@ -61,6 +64,8 @@ export interface Hemolysis {
   series<T extends Bar>(bars: readonly T[], options: Options): Series
 }
 export const catalog: readonly Study[]
+/** Signal and comparison studies, preserving their catalog IDs. */
+export const signalStudies: readonly Study[]
 /** Additional numeric fields required on each bar beyond the base Bar fields. */
 export function requiredInputs(id: number, output?: number): string[]
 export function createHemolysis(): Promise<Hemolysis>
