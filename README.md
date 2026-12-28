@@ -2,6 +2,10 @@
 
 The Cloudflare Worker `hemolysis` serves the contents of `public/` on [hemolysis.dev](https://hemolysis.dev/) and [www.hemolysis.dev](https://www.hemolysis.dev/). Only the contents of that directory are public. Keep credentials, raw research, build tools and local paths out of it.
 
+## Indicator package
+
+The [docs](https://hemolysis.dev/docs) link to a versioned npm tarball served from `public/releases/`. Its ES module and TypeScript definitions live in `sdk/`. Build from the research workspace with `node .refs/hemolysis.dev/sdk/pack.mjs` to include the verified Wasm binary, catalog, field order and third-party notices. Run `node bench/check-sdk.mjs` there and use the printed consumer path with `node bench/check-sdk-charts.mjs`. Then run `node bench/production.mjs`. Keep released tarballs immutable so existing lockfiles continue to work. Use a new version and update the docs for changes.
+
 ## Release checks
 
 Use Node.js 22.14 or newer. From the repository root, install the pinned toolchain with `npm ci`. Validate the static assets and deployment configuration locally with `npm run deploy -- --dry-run`. Run `git diff --stat` and review any new files before pushing.

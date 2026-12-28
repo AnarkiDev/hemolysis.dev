@@ -1,0 +1,36 @@
+// Run from the research workspace with the verified engine and catalog.
+import { readFileSync as read, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
+import { execFileSync } from 'node:child_process'
+import { pathToFileURL } from 'node:url'
+import { strict as assert } from 'node:assert'
+const { columns } = await import(pathToFileURL(resolve('bench/fixture.mjs')))
+const studies = JSON.parse(read('live/studyCatalog.json'))
+assert.equal(studies.length, 795)
+assert.equal(studies.flatMap(s => s.outputs).length, 1701)
+assert.ok(studies.every((s, i) => s.id === i+1 && s.inputs.every(key => columns.includes(key))))
+const wasm = read('studies.wasm')
+assert.ok(WebAssembly.validate(wasm))
+const dest = resolve('results/releases')
+const staging = mkdtempSync(join(tmpdir(), 'hemolysis-pack-'))
+try {
+  mkdirSync(dest, {recursive:true})
+  for (const name of ['package.json','README.md','index.js','index.d.ts'])
+    copyFileSync(new URL(name,import.meta.url),join(staging,name))
+  mkdirSync(join(staging,'licenses'))
+  for (const name of ['PANDAS-TA','QUANTALIB','TA-LIB','WICKRA'])
+    copyFileSync(name+'-LICENSE',join(staging,'licenses',name+'.txt'))
+  writeFileSync(join(staging,'engine.js'), [
+    'export const wasm = "' + wasm.toString('base64') + '"',
+    'export const studies = ' + JSON.stringify(studies),
+    'export const fields = ' + JSON.stringify(columns)
+  ].join('\n'))
+  const file = execFileSync('npm',['pack','--offline','--silent','--ignore-scripts','--cache',join(staging,'.cache')],{cwd:staging,encoding:'utf8'}).trim()
+  const { version } = JSON.parse(read(join(staging,'package.json')))
+  const release = 'hemolysis-' + version + '.tgz'
+  writeFileSync(join(dest,release),read(join(staging,file)))
+  console.log(release)
+} finally {
+  rmSync(staging,{recursive:true,force:true})
+}

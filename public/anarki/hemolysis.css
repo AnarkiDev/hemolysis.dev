@@ -16,7 +16,10 @@
 }
 .hg>header.on-red{color:var(--color-ink)}
 .hg>header .brand{color:inherit;pointer-events:auto}
-.hg>header.on-red .brand:focus-visible{outline-color:var(--color-ink)}
+.hg>header .docs-link{font:var(--type-label);justify-content:center;pointer-events:auto;color:var(--color-text)}
+.hg>header .docs-link:hover{text-decoration:underline;text-underline-offset:var(--space-1)}
+.hg>header .docs-link.on-red{color:var(--color-ink)}
+.hg>header.on-red .brand:focus-visible,.hg>header .docs-link.on-red:focus-visible{outline-color:var(--color-ink)}
 .hg .hero{padding-bottom:clamp(var(--space-16),5vw,120px)}
 #charts{scroll-margin-top:0}
 .hg .intro p{font:var(--type-section);font-size:clamp(21px,2.1vw,42px);letter-spacing:-.03em}

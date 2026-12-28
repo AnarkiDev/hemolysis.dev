@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-anarki-ui="0.5.0-draft-f9eae53ab3912321">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Hemolysis · Developer docs</title>
+<link rel="canonical" href="https://hemolysis.dev/docs">
+<meta name="description" content="Install 795 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hemolysis">
+<meta property="og:url" content="https://hemolysis.dev/docs">
+<meta property="og:title" content="Hemolysis — Install Hemolysis">
+<meta property="og:description" content="Install 795 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta property="og:image" content="https://hemolysis.dev/hemolysis-share.png">
+<meta property="og:image:secure_url" content="https://hemolysis.dev/hemolysis-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@AnarkiDeveloper">
+<meta name="twitter:title" content="Hemolysis — Install Hemolysis">
+<meta name="twitter:description" content="Install 795 indicators in JavaScript and TypeScript apps. Copy a command or agent prompt and connect the Blood engine to your charts.">
+<meta name="twitter:image" content="https://hemolysis.dev/hemolysis-share.png">
+<meta name="twitter:image:alt" content="Hemolysis — 795 technical indicators built with Blood. A red and white MACD plot crosses a black background.">
+
+<link rel="icon" href="anarki/mark.svg">
+<link rel="stylesheet" href="anarki/ui.css">
+<link rel="stylesheet" href="anarki/templates.css">
+<link rel="stylesheet" href="anarki/docs.css">
+<script defer src="anarki/ui.js"></script>
+<script defer src="anarki/docs.js"></script>
+</head>
+<body class="a-page" id="top">
+<header class="wrap mast">
+<a class="wordmark" href="/"><svg width="30" height="28" viewBox="0 0 112 102" aria-hidden="true"><path fill="currentColor" d="M12 0H39V39H83V0H110V46L12 54ZM2 60L100 52V102H73V64H29V102H2Z"/></svg>Hemolysis</a>
+<nav aria-label="Hemolysis"><a aria-current="page" href="#top">Docs</a><a href="visual/index.html">Study guide</a><a href="/#benchmarks">Benchmarks</a></nav>
+<a class="a-button secondary" href="chart.html">Try chart ↗</a>
+</header>
+<main class="wrap">
+<div class="manual">
+<div class="toc stack" role="navigation" aria-label="On this page">
+<b>Hemolysis docs</b>
+<a href="#install">Install</a><a href="#charts">All charts</a><a href="#inputs">Inputs</a><a href="#outputs">Outputs</a><a href="#errors">Troubleshooting</a>
+</div>
+<div class="stack" id="install">
+<div class="kicker">Developer guide / v0.1.0</div>
+<h1 class="a-display">Install Hemolysis</h1>
+<p>Use 795 indicators in your JavaScript or TypeScript charts. Run the command in the folder with your app’s <code>package.json</code>, or copy the agent prompt to have an agent connect every chart.</p>
+<div class="codebox">
+<div class="between">
+<div class="a-segments" role="group" aria-label="Installation instructions">
+<button type="button" aria-pressed="true" aria-controls="command">npm</button>
+<button type="button" aria-pressed="false" aria-controls="prompt">Agent prompt</button>
+</div>
+<button type="button" class="a-button ghost" data-copy>Copy</button>
+</div>
+<pre id="command">npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz</pre>
+<pre id="prompt" hidden>Read https://hemolysis.dev/docs and inspect this app’s chart components. In the package that owns the charts, run:
+npm install https://hemolysis.dev/releases/hemolysis-0.1.0.tgz
+
+Import @anarki/hemolysis and initialize createHemolysis() once per app or worker. Connect the catalog to the shared indicator picker across all compatible charts. Preserve the existing chart renderer, settings and interactions. Use each chart’s full, ordered OHLCV history with Unix seconds. Check requiredInputs(id, output) and show missing feeds. Keep warm-up gaps. Calculate on data or settings changes, including live updates, and align by timestamp. Keep each chart’s series separate and clean up on unmount. Test two charts with different symbols, pan, zoom and live updates. Run the project’s tests and build. Report any charts that could not be connected.</pre>
+</div>
+<p>The package includes the Blood engine compiled to WebAssembly and TypeScript types. It runs locally. Your app supplies the data and draws the chart.</p>
+<h2 class="a-section">Check the installation</h2>
+<p>Run this in the same folder with Node.js. The first two bars need more history. The next three averages should be 11, 12 and 13.</p>
+<div class="codebox">
+<div class="between"><span class="endpoint">Terminal</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
+<pre id="smoke">node --input-type=module -e "
+import { createHemolysis } from '@anarki/hemolysis'
+const engine = await createHemolysis()
+const bars = [10, 11, 12, 13, 14].map((close, i) =&gt; ({
+  time: 1704067200 + i * 3600,
+  open: close, high: close + 1, low: close - 1, close, volume: 100
+}))
+console.log(engine.series(bars, { id: 26, period: 3 }))
+"</pre>
+</div>
+</div>
+</div>
+<section class="chapter split" id="charts">
+<h2 class="a-section">Use it on all charts</h2>
+<div class="stack">
+<p>Initialize the engine once in a shared module. Call this helper from each chart with its own indicator line and bars. The example uses a 20-bar simple moving average on the price scale.</p>
+<div class="codebox">
+<div class="between"><span class="endpoint">indicators.js</span><button type="button" class="a-button ghost" data-copy>Copy</button></div>
+<pre id="helper">import { createHemolysis } from '@anarki/hemolysis'
+
+const engine = await createHemolysis()
+
+export function updateIndicator(line, bars,
+  options = { id: 26, period: 20 }) {
+  line.setData(engine.series(bars, options))
+}</pre>
+</div>
+<p>In your chart component, create the line once. Call <code>updateIndicator(line, bars)</code> on load, on each bar update and when settings change. Replace <code>setData</code> with your chart’s series API if needed. Remove the line and subscriptions when the chart closes.</p>
+<p>Pass the full history on each calculation, including a revised last bar. Pan and zoom should only change the viewport. Keep timestamps aligned with the candles and use a separate scale for oscillators such as RSI.</p>
+</div>
+</section>
+<section class="chapter split" id="inputs">
+<h2 class="a-section">Inputs</h2>
+<div class="stack">
+<div class="lineitem"><code>bars</code><span>Array</span></div>
+<p>Each bar needs finite numbers for <code>time</code>, <code>open</code>, <code>high</code>, <code>low</code>, <code>close</code> and <code>volume</code>. Use unique, increasing Unix timestamps in seconds. Convert milliseconds by dividing by 1,000.</p>
+<div class="lineitem"><code>id</code><span>1–795</span></div>
+<p>Import <code>catalog</code> for your study picker. Each entry has an ID, a name and a list of outputs. Try 26 for SMA, 173 for RSI or 346 for Bollinger Bands.</p>
+<div class="lineitem"><code>period</code><span>2–512 · default 14</span></div>
+<p>Choose a whole number of bars. Some studies use fixed windows. Optional per-bar fields <code>period</code>, <code>weight</code> and <code>anchor</code> default to the selected period, 1 and 0.</p>
+<div class="lineitem"><code>output</code><span>Index · default 0</span></div>
+<p>Select one output per call. For study 346, indexes 0, 1 and 2 give the upper, middle and lower bands. Index 3 gives standard deviation on its own scale.</p>
+<div class="lineitem"><code>requiredInputs(id, output)</code><span>Extra fields</span></div>
+<p>Import this function to check which additional feeds each bar needs. Study 479, output 0 needs <code>bidQty</code> and <code>askQty</code>. If feeds are missing, show the field names and leave the study unavailable.</p>
+<a href="visual/index.html">Browse the study guide ↗</a>
+</div>
+</section>
+<section class="chapter split" id="outputs">
+<h2 class="a-section">Outputs</h2>
+<div class="stack">
+<div class="lineitem"><code>engine.series(bars, options)</code></div>
+<p>Returns one <code>{ time, value }</code> point per bar. Gaps contain only <code>{ time }</code>. Map gaps to your renderer’s empty-point format and keep the original timestamps.</p>
+<div class="lineitem"><code>engine.calculate(bars, options)</code></div>
+<p>Returns a <code>Float64Array</code> aligned to the input. Treat non-finite values as gaps. Each result is an independent copy, so the next chart can reuse the same engine.</p>
+<p>Check the reference conventions before comparing the 1,701 outputs with other libraries. Study 689 can revise past values when a new bar arrives.</p>
+<a href="study-review.csv">Download study review ↓</a>
+</div>
+</section>
+<section class="chapter split" id="errors">
+<h2 class="a-section">Troubleshooting</h2>
+<div class="a-accordion">
+<details class="a-details"><summary>Package not found</summary><p>Run the full URL command from Install in the app workspace. Import <code>@anarki/hemolysis</code> as an ES module. Commit the dependency and lockfile with your app.</p></details>
+<details class="a-details"><summary>The chart is blank</summary><p>Check that the chart created a series, enough bars have arrived for the chosen window and the line uses the right scale. The package supplies values and leaves rendering to the chart.</p></details>
+<details class="a-details"><summary>Expected a finite field</summary><p>Check the reported bar and field. Convert numeric strings at the data source and join any required feeds by timestamp. Leave a missing feed unavailable until data arrives.</p></details>
+<details class="a-details"><summary>The line shifts on zoom</summary><p>Calculate over the same full history on every data change. Keep warm-up bars in the result and use the chart’s timestamp mapping for every series.</p></details>
+</div>
+</section>
+</main>
+<footer class="wrap base"><a href="/">Hemolysis</a><a href="releases/hemolysis-0.1.0.tgz" download>Package v0.1.0 ↓</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
